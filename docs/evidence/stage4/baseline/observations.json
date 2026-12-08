@@ -1,0 +1,4240 @@
+{
+  "startedAt": "2026-12-07T05:32:35.284Z",
+  "version": "0.3.0",
+  "packaged": true,
+  "cases": [
+    {
+      "id": "S01",
+      "ms": 521,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 443,
+          "query": "  \"SQLite FTS5\" site:sqlite.org  ",
+          "status": 200
+        }
+      ],
+      "query": "  \"SQLite FTS5\" site:sqlite.org  ",
+      "verbatim": true,
+      "pass": true,
+      "ranks": {
+        "fts": 1
+      },
+      "results": [
+        {
+          "url": "https://www.sqlite.org/fts5.html",
+          "title": "Summary of Technical Differences"
+        },
+        {
+          "url": "https://www.sqlite.org/forum/info/c05a4f300a5f468a?t=h",
+          "title": "SQLite User Forum: SQLite FTS5 match full column?"
+        },
+        {
+          "url": "https://www.sqlite.org/forum/timeline?u=dan&vfx&y=a&b=2024-11-25+10:46:52",
+          "title": "SQLite User Forum"
+        },
+        {
+          "url": "https://www2.sqlite.org/forum/forumpost/a2207a4df7?t=h&unf#1",
+          "title": "SQLite Forum: SQLite FTS5 SELECT doesn’t MATCH Ukrainian ’Усмiшки’"
+        },
+        {
+          "url": "https://sqlite.org/bugs/info/2026-11-20T13:06:16Z#1",
+          "title": "SQLite Bug Forum: SQLite FTS5 pending-data counter overflow bypasses the hash flush threshold and enables memory-exhaustion DoS"
+        },
+        {
+          "url": "https://sqlite.org/forum/info/8a3490658fd9811a?t=c",
+          "title": "SQLite User Forum: FTS5 query related doubts"
+        },
+        {
+          "url": "https://www.sqlite.org/forum/forumpost/73ea77b0face1fd0?raw",
+          "title": "SQLite Forum"
+        },
+        {
+          "url": "https://sqlite.org/forum/forumpost/5e894702565f5033?raw",
+          "title": "SQLite User Forum"
+        },
+        {
+          "url": "https://sqlite.org/forum/forumpost/9786a6ba5a?t=c&unf",
+          "title": "SQLite Forum: Unary NOT in FTS5 MATCH query"
+        },
+        {
+          "url": "https://www.sqlite.org/forum/timeline?advm=0&b=2024-12-06+15:14:17&y=a&u=dan&udc=1&vfx",
+          "title": "SQLite User Forum"
+        },
+        {
+          "url": "https://www.sqlite.org/forum/timeline?u=dan&vfx&y=a&b=2024-12-03+10:41:08",
+          "title": "SQLite User Forum"
+        },
+        {
+          "url": "https://sqlite.org/bugs/info/2026-11-20T12:59:16Z#1",
+          "title": "SQLite Bug Forum: SQLite FTS5 doclist-index integrity check can overflow a signed page accumulator"
+        },
+        {
+          "url": "https://sqlite.org/forum/forumpost/86cee8ecf28ea72f?raw",
+          "title": "SQLite User Forum"
+        },
+        {
+          "url": "https://www.sqlite.org/forum/timeline?u=dan&vfx&y=a&b=2024-07-20+19:02:51#1",
+          "title": "SQLite User Forum"
+        },
+        {
+          "url": "https://sqlite.org/bugs/forumpost/c90e1e4b93",
+          "title": "SQLite Bug Forum: FTS5 Leaf Offset Underflow Causes Heap Buffer Overflow"
+        },
+        {
+          "url": "https://www.sqlite.org/forum/timeline?advm=0&u=dan&udc=1&vfx&y=a&b=2024-10-20+07:21:50",
+          "title": "SQLite User Forum"
+        },
+        {
+          "url": "https://www2.sqlite.org/forum/info/8e9cfb0bcefb831b?t=h#1",
+          "title": "SQLite Forum: Getting started with FTS5 (New to FTS5)"
+        },
+        {
+          "url": "https://sqlite.org/forum/forumpost/43caade7b9?t=c&unf#2",
+          "title": "SQLite User Forum: Creating a unified search using FTS - Well one thing I'll get to"
+        },
+        {
+          "url": "https://sqlite.org/forum/forumpost/4a5f3286b9af9302?t=c&unf#2",
+          "title": "SQLite User Forum: Creating a unified search using FTS - > columns introduced into virtual tables or views, cannot be indexed"
+        },
+        {
+          "url": "https://www.sqlite.org/forum/timeline?u=rogerbinns&vfx&y=a&b=2025-01-09+17:59:35#2",
+          "title": "SQLite User Forum - You can also omit any content table in which case you can't use snippet or highlight, and need to provide all the information to..."
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "ms": 347,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 308,
+          "query": "\"pg_trgm\" \"LIKE\" site:postgresql.org",
+          "status": 200
+        }
+      ],
+      "query": "\"pg_trgm\" \"LIKE\" site:postgresql.org",
+      "verbatim": true,
+      "pass": true,
+      "ranks": {
+        "trgm": 1
+      },
+      "results": [
+        {
+          "url": "https://www.postgresql.org/docs/15/pgtrgm.html",
+          "title": "F.35. pg_trgm"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/19/pgtrgm.html#1",
+          "title": "F.37. pg_trgm — support for similarity of text using trigram matching"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/10/pgtrgm.html",
+          "title": "F.32. pg_trgm"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/9.3/pgtrgm.html",
+          "title": "pg_trgm"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/CA%2BHiwqH2kxZ_K4y5Noj0w2%3D4HPoKNVE4mOryfWXcmoHr9QnGUA%40mail.gmail.com",
+          "title": "Re: pg_trgm module: no convertion into Trigrams on one side when comparing"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/CAKNkYnw4C8MLYqF-L38i2EPoJkWy1UvTo%3Dcm6kHE7zphukex%3Dg%40mail.gmail.com",
+          "title": "Re: BUG #14032: trigram index is not used for '=' operator"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/CAL_0b1stvNt6gdDAkx0WvHspdT%3dPAhcGPGRNe3AHUha9Aapdqg%40mail.gmail.com#1",
+          "title": "Re: like & optimization"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/E1Pk65F-0006aD-I8%40gemulon.postgresql.org",
+          "title": "pgsql: Support LIKE and ILIKE index searches via contrib/pg_trgm indexe"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/CAAXGW-yy_5NjC1b8qJLkGRf-FskSb0aEDrRWdFqw1yq2mxN3EQ%40mail.gmail.com",
+          "title": "Re: Question about trigram GIST index"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/7F8673F7-CFF5-4C3E-B5ED-1C80BE505B5A%40outlook.com",
+          "title": "Re: filter records by substring match of an postgresql array column"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/123557937.571326.1418932993939.JavaMail.yahoo%40jws100182.mail.ne1.yahoo.com",
+          "title": "Re: Question about trigram GIST index"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/42F3BB71.9040204%40yahoo.com.ar",
+          "title": "Re: Búsqueda indexada de substrings"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/CAMkU%3D1wY2JzTJCxvYEzujKMQCB9-PGEZwjZbo7X6EsvnyPh5ZA%40mail.gmail.com",
+          "title": "Re: Index not always being used"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/F6E1E2E9-3BC3-49F3-B513-700D813A7EB2%40elevated-dev.com",
+          "title": "Re: like & optimization"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/CAHyXU0yMCbFCsL_d1rpfX95FEqQ7yvdYn5pv9ckT10FzwSfhMA%40mail.gmail.com",
+          "title": "Re: like & optimization"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/CAPpHfdtGkbXjrPkxziRdc9dNnurGAYgivYLNV0_LoBQ329fS7A%40mail.gmail.com",
+          "title": "Re: Behavior of a pg_trgm index for 2 (or < 3) character LIKE queries"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/y2kdb471ace1004060302qcaa5788fjae649dd93206858f%40mail.gmail.com",
+          "title": "Re: Fuzzy string matching of product names"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/CAJL5ff8gftzFOHcbv_Kb8M1UtWsce5qJ2DiKCbFLWtatfoMMHg%40mail.gmail.com",
+          "title": "Re: [pgsql-ru-general] Re: [pgsql-ru-general] Индекс для автокомплита"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/1381343689.77303.YahooMailNeo%40web162902.mail.bf1.yahoo.com",
+          "title": "Re: Pattern matching operators a index"
+        },
+        {
+          "url": "https://www.postgresql.org/message-id/21195.1204337447@sss.pgh.pa.us",
+          "title": "Re: t1.col like '%t2.col%'"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "ms": 271,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 262,
+          "query": "429 请求过多 Retry-After site:developer.mozilla.org/zh-CN",
+          "status": 200
+        }
+      ],
+      "query": "429 请求过多 Retry-After site:developer.mozilla.org/zh-CN",
+      "verbatim": true,
+      "pass": true,
+      "ranks": {
+        "mdn429": 1
+      },
+      "results": [
+        {
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "title": "429 Too Many Requests"
+        },
+        {
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status#1",
+          "title": "HTTP 响应状态码"
+        },
+        {
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status",
+          "title": "- 跳转到主要内容"
+        },
+        {
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Headers/Retry-After#1",
+          "title": "Retry-After"
+        },
+        {
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Headers#1",
+          "title": "HTTP 标头"
+        },
+        {
+          "url": "https://developer.mozilla.org/zh-CN/docs/Glossary/Rate_limit",
+          "title": "- 跳转到主要内容"
+        },
+        {
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x",
+          "title": "- 跳转到主要内容"
+        },
+        {
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x#1",
+          "title": "HTTP/1.x 的连接管理"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "ms": 344,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 303,
+          "query": "\"RFC 9111\" \"no-store\" site:rfc-editor.org",
+          "status": 200
+        }
+      ],
+      "query": "\"RFC 9111\" \"no-store\" site:rfc-editor.org",
+      "verbatim": true,
+      "pass": true,
+      "ranks": {
+        "rfc9111": 2
+      },
+      "results": [
+        {
+          "url": "https://www.rfc-editor.org/info/rfc9111/#3",
+          "title": "RFC 9111: HTTP Caching RFC Editor - When a cache makes an inbound HEAD request for a target URI and receives a 200 (OK) response, the cache SHOULD update or invalid..."
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9111.html#1",
+          "title": "RFC 9111: HTTP Caching - RFC 9111 HTTP Caching June 2022"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+          "title": "RFC 9111: HTTP Caching"
+        },
+        {
+          "url": "https://www.rfc-editor.org/info/rfc9111/#1",
+          "title": "RFC 9111: HTTP Caching RFC Editor - RFC 9111: STD 98: HTTP Caching"
+        },
+        {
+          "url": "https://www.rfc-editor.org/info/rfc9111/#4",
+          "title": "RFC 9111: HTTP Caching RFC Editor - For example, a history mechanism can display a previous representation even if it has expired, and an application can use cached..."
+        },
+        {
+          "url": "https://www.rfc-editor.org/info/rfc9111/",
+          "title": "RFC 9111: HTTP Caching | RFC Editor"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9111.html#4",
+          "title": "RFC 9111: HTTP Caching - The s-maxage response directive indicates that, for a shared cache, the maximum age specified by this directive overrides the ma..."
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9111.html#3",
+          "title": "RFC 9111: HTTP Caching - - A 304 (Not Modified) response status code indicates that the stored response can be updated and reused; see Section 4.3.4.¶"
+        },
+        {
+          "url": "https://auth48-transition.rfc-editor.org/authors/rfc10103.html#2",
+          "title": "RFC 10103: Supply Chain Integrity, Transparency, and Trust (SCITT) Reference APIs - / signature / h'02d227ed"
+        },
+        {
+          "url": "https://auth48-transition.rfc-editor.org/authors/rfc9919.html#2",
+          "title": "RFC 9919: The Lightweight Online Certificate Status Protocol (OCSP) Profile for High-Volume Environments - If the nextUpdate field is absent, the client MUST reject the response"
+        },
+        {
+          "url": "https://www.rfc-editor.org/errata/eid6279",
+          "title": "RFC Errata Report"
+        },
+        {
+          "url": "https://www.rfc-editor.org/errata/rfc7234",
+          "title": "RFC Errata Report"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9205.html?format=txt#3",
+          "title": "RFC 9205: Building Protocols with HTTP - As the heuristic is not under the control of the application, it is generally preferable to set an explicit freshness lifetime o..."
+        },
+        {
+          "url": "https://auth48-transition.rfc-editor.org/authors/rfc9919-xmldiff1.html#3",
+          "title": "wdiff rfc9919.original.xml rfc9919.xml - This date and time will be the same as the thisUpdate timestamp in the request itself"
+        },
+        {
+          "url": "https://www.rfc-editor.org/info/rfc7234/#4",
+          "title": "RFC 7234: Hypertext Transfer Protocol (HTTP/1.1): Caching RFC Editor - no-transform"
+        },
+        {
+          "url": "https://www.rfc-editor.org/info/rfc9111/#2",
+          "title": "RFC 9111: HTTP Caching RFC Editor - If such a mechanism is not available, or leads to equally preferred responses, the most recent response (as determined by the Da..."
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/inline-errata/rfc9112.html",
+          "title": "rfc9112"
+        },
+        {
+          "url": "https://www.rfc-editor.org/info/rfc7234/#2",
+          "title": "RFC 7234: Hypertext Transfer Protocol (HTTP/1.1): Caching RFC Editor - A"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9111.html#2",
+          "title": "RFC 9111: HTTP Caching - Calculating Cache Keys with the Vary Header Field"
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc9112.html?format=pdf",
+          "title": "RFC 9112: HTTP/1.1"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "ms": 322,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 308,
+          "query": "\"DatabaseSync\" \"node:sqlite\" site:nodejs.org",
+          "status": 200
+        }
+      ],
+      "query": "\"DatabaseSync\" \"node:sqlite\" site:nodejs.org",
+      "verbatim": true,
+      "pass": false,
+      "ranks": {
+        "node": null
+      },
+      "results": [
+        {
+          "url": "https://nodejs.org/download/v8-canary/v25.0.0-v8-canary20250909e9cac5583e/docs/api/sqlite.html#1",
+          "title": "Node.js v25.0.0-v8-canary20250909e9cac5583e documentation - Node.js v25.0.0-v8-canary20250909e9cac5583e documentation"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly20260917e204ae8ce5/docs/api/sqlite.md",
+          "title": ""
+        },
+        {
+          "url": "https://nodejs.org/download/v8-canary/v24.0.0-v8-canary202412116884e26428/docs/api/sqlite.html#1",
+          "title": "Node.js v24.0.0-v8-canary202412116884e26428 documentation"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly202609187c01b98cfa/docs/api/sqlite.md",
+          "title": ""
+        },
+        {
+          "url": "https://nodejs.org/download/release/v25.8.1/docs/api/sqlite.html#2",
+          "title": "SQLite Node.js v25.8.1 Documentation - // This is an *unsafe* example of an untagged template string"
+        },
+        {
+          "url": "https://nodejs.org/download/v8-canary/v23.0.0-v8-canary20240926b9a77a3f1a/docs/api/sqlite.html",
+          "title": "Node.js v23.0.0-v8-canary20240926b9a77a3f1a documentation"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v26.0.0-nightly20260219a73cda9f23/docs/api/sqlite.html#2",
+          "title": "Node.js v26.0.0-nightly20260219a73cda9f23 documentation - // Using the 'run' method to insert data"
+        },
+        {
+          "url": "https://nodejs.org/download/release/v26.10.0/docs/api/sqlite.html#2",
+          "title": "SQLite Node.js v26.10.0 Documentation - // Set up an authorizer that denies all table creation"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly202609187c01b98cfa/docs/api/sqlite.md#1",
+          "title": "SQLite - SQLite"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly20260924a2c8da59f2/docs/api/sqlite.md",
+          "title": ""
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly202608131b2de5e052/docs/api/sqlite.html",
+          "title": "SQLite | Node.js v27.0.0 Documentation"
+        },
+        {
+          "url": "https://nodejs.org/download/release/v24.20.0/docs/api/sqlite.html",
+          "title": "Type conversion between JavaScript and SQLite #"
+        },
+        {
+          "url": "https://nodejs.org/download/v8-canary/v26.0.0-v8-canary20251211cafcf5ba0a/docs/api/sqlite.html#2",
+          "title": "Node.js v26.0.0-v8-canary20251211cafcf5ba0a documentation - // Using the 'all' method to retrieve all rows"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v26.0.0-nightly202601195f982e2879/docs/api/sqlite.html#2",
+          "title": "Node.js v26.0.0-nightly202601195f982e2879 documentation - // Using the 'all' method to retrieve all rows"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly20260925a3bb551ea7/docs/api/sqlite.md#1",
+          "title": "SQLite > Stability: 1.2 - Release candidate. The `node:sqlite` module facilitates working with SQLite databases. To access it: `... - SQLite > Stability: 1.2 - Release candidate. The `node:sqlite` module facilitates working with SQLite databases. To access it: `..."
+        },
+        {
+          "url": "https://nodejs.org/download/v8-canary/v26.0.0-v8-canary202601288ff9d65717/docs/api/sqlite.html#2",
+          "title": "Node.js v26.0.0-v8-canary202601288ff9d65717 documentation - // Using the 'run' method to insert data"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v23.0.0-nightly202407170b1ff6965e/docs/api/sqlite.html#class-statementsync",
+          "title": "Node.js v23.0.0-nightly202407170b1ff6965e documentation"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly2026081813fcd6f3e0/docs/api/sqlite.html#2",
+          "title": "SQLite Node.js v27.0.0 Documentation - // This will work"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly202608154551732bf1/docs/api/sqlite.html#2",
+          "title": "SQLite | Node.js v27.0.0 Documentation - Each property corresponds to an SQLite limit and can be read or written"
+        },
+        {
+          "url": "https://nodejs.org/download/nightly/v27.0.0-nightly202608131b2de5e052/docs/api/sqlite.html#2",
+          "title": "SQLite Node.js v27.0.0 Documentation - // Set a new limit"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "ms": 322,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 312,
+          "query": "\"git reflog\" \"expire-unreachable\" site:git-scm.com",
+          "status": 200
+        }
+      ],
+      "query": "\"git reflog\" \"expire-unreachable\" site:git-scm.com",
+      "verbatim": true,
+      "pass": true,
+      "ranks": {
+        "git": 1
+      },
+      "results": [
+        {
+          "url": "https://git-scm.com/docs/git-reflog/2.45.0.html",
+          "title": "Git - git-reflog Documentation"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-reflog/2.16.6#1",
+          "title": "Git - git-reflog Documentation"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-reflog/2.0.5.html",
+          "title": "Git - git-reflog Documentation"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-reflog/zh_HANS-CN",
+          "title": "Git - git-reflog Documentation"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-reflog/pt_BR.html",
+          "title": "Git - git-reflog Documentation"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-reflog/ru",
+          "title": "Git - git-reflog Documentation"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-reflog/sv.html",
+          "title": "Git - git-reflog Documentation"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-reflog/uk.html",
+          "title": "Git - git-reflog Documentation"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.52.0#10",
+          "title": "Git - git-config Documentation - - gc"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.53.1#10",
+          "title": "Git - git-config Documentation - The value \"now\" may be used to disable the grace period and prune"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.39.0#9",
+          "title": "Git - git-config Documentation - The default is true"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.30.0#8",
+          "title": "Git - git-config Documentation - - gc"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.10.5#6",
+          "title": "Git - git-config Documentation - .autoDetach Make gitgc--auto return immediately and run in background if the system supports it. Default is true. - gc.packRefs"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.38.2#9",
+          "title": "Git - git-config Documentation - - gc"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.29.0#8",
+          "title": "Git - git-config Documentation - With \"<pattern>\" (e"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.31.4#8",
+          "title": "Git - git-config Documentation - - gc"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.12.5#6",
+          "title": "Git - git-config Documentation - despite early commits containing errors that can be safely ignored such as invalid committer email addresses"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.11.4.html#6",
+          "title": "Git - git-config Documentation - -weight garbage collection from time to time"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.33.4#8",
+          "title": "Git - git-config Documentation - Setting this to 0 disables not only automatic packing based on the number of loose objects, but any other heuristic"
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.22.0#7",
+          "title": "Git - git-config Documentation - Setting"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "ms": 340,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 328,
+          "query": "collections deque 両端 site:docs.python.org/ja",
+          "status": 200
+        }
+      ],
+      "query": "collections deque 両端 site:docs.python.org/ja",
+      "verbatim": true,
+      "pass": true,
+      "ranks": {
+        "pythonJa": 1
+      },
+      "results": [
+        {
+          "url": "https://docs.python.org/ja/3.7/library/collections.html?highlight=namedtuple#2",
+          "title": "collections --- コンテナデータ型¶ - これと同じことが、 負や 0 の値を入力と出力に許す update() と subtract() メソッド にも言えます"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.5/library/collections.html#2",
+          "title": "8.3. collections --- コンテナデータ型¶ - Smalltalk の Bag class"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.14/library/collections.html#2",
+          "title": "collections --- コンテナデータ型 - 2})"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.16/library/collections.html#2",
+          "title": "collections --- コンテナデータ型 - 対称差は、対応するカウントの最大値と最小値の差を返します"
+        },
+        {
+          "url": "https://docs.python.org/ja/2/library/collections.html?highlight=collections",
+          "title": "8.3. collections --- 高性能なコンテナ・データ型¶"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.5/library/collections.html#1",
+          "title": "8.3. collections --- コンテナデータ型¶ - これは既にサポートされていない古いバージョンの Python のドキュメントです"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.5/library/collections.html#collections.ChainMap",
+          "title": "8.3. collections --- コンテナデータ型¶"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.12/tutorial/datastructures.html#1",
+          "title": "5. データ構造 - 5. データ構造¶"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.14/tutorial/datastructures.html#looping-techniques",
+          "title": "5. データ構造"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.9/tutorial/datastructures.html#the-del-statement",
+          "title": "5. データ構造¶"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.10/whatsnew/2.5.html#pep-357-the-index-method#4",
+          "title": "What's New in Python 2.5¶ - クラスの"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.14/builtins/time-complexity.html",
+          "title": "組み込み型の操作の時間計算量"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.8/tutorial/datastructures.html?highlight=%e8%be%9e%e6%9b%b8%e5%9e%8b#1",
+          "title": "5. データ構造¶ - これは既にサポートされていない古いバージョンの Python のドキュメントです"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.11/tutorial/datastructures.html#list-comprehensions",
+          "title": "5. データ構造"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.12/whatsnew/2.4.html#3",
+          "title": "What's New in Python 2.4 - いくらかの数値式は、もう 32 ビットや 64 ビットに制限されません (PEP 237)"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.14/whatsnew/3.6.html#3",
+          "title": "What's New In Python 3.6 - (Contributed by Lisa Roach in bpo-12345, see PEP 628 for details"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.11/whatsnew/3.2.html#3",
+          "title": "What's New In Python 3.2 - テーブル phonelist が更新されたのであれば、内容が古くなったキャッシュをクリアできます:"
+        },
+        {
+          "url": "https://docs.python.org/ja/2/library/queue.html",
+          "title": "8.10. Queue --- 同期キュークラス¶"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.16/library/collections.html#1",
+          "title": "collections --- コンテナデータ型 - collections --- コンテナデータ型¶"
+        },
+        {
+          "url": "https://docs.python.org/ja/3.13/tutorial/stdlib2.html",
+          "title": "11. Brief tour of the standard library --- part II"
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "ms": 16942,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 16935,
+          "url": "https://www.sqlite.org/lang_aggfunc.html",
+          "status": 200
+        }
+      ],
+      "url": "https://www.sqlite.org/lang_aggfunc.html",
+      "pass": false,
+      "length": 347,
+      "title": "1. Syntax"
+    },
+    {
+      "id": "W02",
+      "ms": 630,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 626,
+          "url": "https://example.invalid/research-agent-release-eval",
+          "status": 404
+        }
+      ],
+      "url": "https://example.invalid/research-agent-release-eval",
+      "pass": true,
+      "issue": {
+        "code": "unavailable",
+        "status": 404,
+        "message": "DeepSeek 未取得可用的网页正文。"
+      }
+    },
+    {
+      "id": "R01",
+      "ms": 15553,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 287,
+          "query": "SQLite FTS5 trigram 的 MATCH 搜索词少于三个 Unicode 字符时会命中吗？PostgreSQL pg_trgm 能为带前导通配符的 LIKE 做索引搜索吗？分别引用官方文档。",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 89,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 267,
+          "query": "SQLite FTS5 trigram tokenizer documentation fewer than 3 unicode characters match",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 265,
+          "query": "PostgreSQL pg_trgm documentation LIKE leading wildcard index",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 95,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 209,
+          "query": "site:sqlite.org/fts5.html trigram tokenizer \"fewer than 3 unicode characters\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 257,
+          "query": "site:postgresql.org/docs/current/pgtrgm.html \"LIKE\" \"wildcard\" GIN GiST",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 96,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 226,
+          "query": "PostgreSQL 18 pg_trgm F.33 trigram indexes LIKE ILIKE",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 269,
+          "query": "SQLite FTS5 trigram tokenizer official documentation substrings fewer than 3 unicode characters",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 122,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 177,
+          "url": "https://www.sqlite.org/fts5.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 74,
+          "url": "https://www.postgresql.org/docs/current/pgtrgm.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 151,
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 72,
+          "status": 200
+        }
+      ],
+      "query": "SQLite FTS5 trigram 的 MATCH 搜索词少于三个 Unicode 字符时会命中吗？PostgreSQL pg_trgm 能为带前导通配符的 LIKE 做索引搜索吗？分别引用官方文档。",
+      "status": "completed",
+      "terminalMs": 15529,
+      "ranks": {
+        "fts": null,
+        "trgm": null
+      },
+      "recall": {
+        "pooled": {
+          "fts": 23,
+          "trgm": 36
+        },
+        "evidence": {
+          "fts": 1,
+          "trgm": 2
+        },
+        "cited": {
+          "fts": 1,
+          "trgm": 2
+        }
+      },
+      "usage": {
+        "searchAttempts": 7,
+        "searchSuccesses": 6,
+        "fetchAttempts": 2,
+        "fetchSuccesses": 2,
+        "flashAttempts": 6,
+        "reportedCalls": 6,
+        "inputTokens": 39062,
+        "outputTokens": 1757,
+        "cachedInputTokens": 27264
+      },
+      "answer": {
+        "findings": [
+          {
+            "text": "SQLite FTS5 的 trigram 全文查询中，少于 3 个 Unicode 字符的子串不会匹配任何行；若 LIKE/GLOB 模式不含至少一段非通配符 Unicode 字符，则回退为全表线性扫描。",
+            "citations": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "PostgreSQL pg_trgm 的 GiST/GIN 索引算子类支持对 LIKE、ILIKE、~、~* 和 = 查询进行基于三元组的索引搜索。",
+            "citations": [
+              {
+                "id": "E5"
+              }
+            ]
+          },
+          {
+            "text": "pg_trgm 自 PostgreSQL 9.1 起支持 LIKE 与 ILIKE 的索引搜索，文档示例包含带前导及中间通配符的模式（如 '%foo%bar'）。",
+            "citations": [
+              {
+                "id": "E7"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "valid": true,
+          "text": "- Substrings consisting of fewer than 3 unicode characters do not match any rows when used with a full-text query. If a LIKE or GLOB pattern does not contain at least one sequence of non-wildcard unicode characters, FTS5 falls back to a linear scan of the entire table.\n- If the FTS5 table is created with the detail=none or detail=column option specified, full-text queries may not contain any tokens longer than 3 unicode characters. LIKE and GLOB pattern matching may be slightly slower, but still works. If the index is to be used only for LIKE and/or GLOB pattern matching, these options are worth experimenting with to reduce the index size.\n- The index cannot be used to optimize LIKE patterns if the LIKE operator has an ESCAPE clause.",
+          "url": "https://www.sqlite.org/fts5.html",
+          "start": 398,
+          "end": 400
+        },
+        {
+          "id": "E5",
+          "valid": true,
+          "text": "Thepg_trgm module provides GiST and GIN index operator classes that allow you to create an index over a text column for the purpose of very fast similarity searches. These index types support the above-described similarity operators, and additionally support trigram-based index searches for LIKE, ILIKE, ~, ~* and = queries. The similarity comparisons are case-insensitive in a default build of pg_trgm. Inequality operators are not supported. Note that those indexes may not be as efficient as regular B-tree indexes for equality operator.",
+          "url": "https://www.postgresql.org/docs/current/pgtrgm.html",
+          "start": 94,
+          "end": 94
+        },
+        {
+          "id": "E7",
+          "valid": true,
+          "text": "Beginning in PostgreSQL 9.1, these index types also support index searches forLIKE and ILIKE, for example\nSELECT * FROM test_trgm WHERE t LIKE '%foo%bar';",
+          "url": "https://www.postgresql.org/docs/current/pgtrgm.html",
+          "start": 152,
+          "end": 153
+        }
+      ],
+      "steps": [
+        {
+          "kind": "search",
+          "query": "SQLite FTS5 trigram 的 MATCH 搜索词少于三个 Unicode 字符时会命中吗？PostgreSQL pg_trgm 能为带前导通配符的 LIKE 做索引搜索吗？分别引用官方文档。",
+          "goal": "定位问题涉及的原始资料",
+          "results": [
+            {
+              "url": "https://pub.dev/documentation/fts5_query/latest/fts5_query/FtsTokenizer/FtsTokenizer.trigram.html",
+              "title": "FtsTokenizer.trigram constructor"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/280effd7-6294-44c4-813a-0ae171ea61f2/view-source#1",
+              "title": "Revision 280effd7-6294-44c4-813a-0ae171ea61f2 - FTS does not support `LIKE`"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/a8be6c73-7b1a-4b70-a564-dd83593c1e6f/view-source#1",
+              "title": "Revision a8be6c73-7b1a-4b70-a564-dd83593c1e6f - FTS does not support `LIKE`"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/13452528/19#1",
+              "title": "Revision"
+            },
+            {
+              "url": "https://www2.sqlite.org/forum/info/369988dac1f4e1ff?t=h#1",
+              "title": "SQLite Forum: Trigram indexes for SQLite"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/vul-os/gitstate/refs/heads/main/crates/gitstate-search/src/fuzzy.rs#1",
+              "title": "//"
+            },
+            {
+              "url": "https://pkg.go.dev/github.com/hollis-labs/libs/core/store/search#1",
+              "title": "search - search"
+            },
+            {
+              "url": "https://www.volcengine.com/article/369670#1",
+              "title": "SQLite大小写敏感文本的不区分大小写子串查询优化咨询 - SQLite大小写敏感文本的不区分大小写子串查询优化咨询"
+            },
+            {
+              "url": "https://github.com/tachyon-beep/skillpacks/blob/main/plugins/axiom-embedded-database/skills/using-embedded-database/fts5-full-text-search.md#1",
+              "title": "skillpacks/plugins/axiom-embedded-database/skills/using-embedded-database/fts5-full-text-search.md at main · tachyon-beep/skillpacks - Skip to content"
+            },
+            {
+              "url": "https://docs.rs/intent-engine/0.3.4/intent_engine/search/",
+              "title": "Module search Copy item path"
+            },
+            {
+              "url": "https://www.rockdata.net/zh-cn/docs/15/pgtrgm.html",
+              "title": "PostgreSQL 15 文档: F.35. pg_trgm"
+            },
+            {
+              "url": "https://www.rockdata.net/zh-cn/docs/18/pgtrgm.html#PGTRGM-TEXT-SEARCH",
+              "title": "PostgreSQL 18 文档: F.35. pg_trgm — 使用三元组匹配支持文本相似性"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "SQLite FTS5 trigram tokenizer documentation fewer than 3 unicode characters match",
+          "goal": "SQLite 官方文档对 trigram 分词器下少于三个 Unicode 字符的 MATCH 查询的说明",
+          "results": [
+            {
+              "url": "https://pub.dev/documentation/fts5_query/latest/fts5_query/FtsTokenizer/FtsTokenizer.trigram.html",
+              "title": "FtsTokenizer.trigram constructor"
+            },
+            {
+              "url": "https://github.com/jfolcini/agaric/commit/b6bb0328531e783524a203ed6351cc73e226106a#1",
+              "title": "docs: restore trigram tokenizer changes in ARCHITECTURE.md · jfolcini/agaric@b6bb032 - Skip to content"
+            },
+            {
+              "url": "https://docs.rs/intent-engine/0.3.4/intent_engine/search/",
+              "title": "Module search Copy item path"
+            },
+            {
+              "url": "https://github.com/streetwriters/sqlite-better-trigram#1",
+              "title": "GitHub - streetwriters/sqlite-better-trigram: A (better) trigram tokenizer for SQLite3 FTS5 that also handles words less than 3 characters in length. · GitHub - GitHub - streetwriters/sqlite-better-trigram: A (better) trigram tokenizer for SQLite3 FTS5 that also handles words less than 3 ..."
+            },
+            {
+              "url": "https://docs.rs/intent-engine/0.3.4/src/intent_engine/search.rs.html#1",
+              "title": "intent_engine/search.rs - intent_engine/search.rs"
+            },
+            {
+              "url": "https://docs.rs/intent-engine/latest/src/intent_engine/search.rs.html#1-739#1",
+              "title": "intent_engine/search.rs - Skip to main content"
+            },
+            {
+              "url": "https://github.com/tachyon-beep/skillpacks/blob/main/plugins/axiom-embedded-database/skills/using-embedded-database/fts5-full-text-search.md#1",
+              "title": "skillpacks/plugins/axiom-embedded-database/skills/using-embedded-database/fts5-full-text-search.md at main · tachyon-beep/skillpacks - Skip to content"
+            },
+            {
+              "url": "https://chromium.googlesource.com/chromium/deps/sqlite.git/+/a3e619294133c74617c8b2f9d152fd5b2625f455%5e%21#1",
+              "title": "Diff - a3e619294133c74617c8b2f9d152fd5b2625f455^! - chromium/deps/sqlite.git"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/tachyon-beep/skillpacks/refs/heads/main/plugins/axiom-embedded-database/skills/using-embedded-database/fts5-full-text-search.md#1",
+              "title": "name: fts5-full-text-search"
+            },
+            {
+              "url": "http://www.chiark.greenend.org.uk/doc/sqlite3/fts5.html#2",
+              "title": "Summary of Technical Differences - This is not supported"
+            },
+            {
+              "url": "https://www.sqlite.org/fts5.html",
+              "title": "Summary of Technical Differences"
+            },
+            {
+              "url": "https://awesome.ecosyste.ms/projects/github.com%2Fstreetwriters%2Fsqlite-better-trigram#1",
+              "title": "https://github.com/streetwriters/sqlite-better-trigram - https://github.com/streetwriters/sqlite-better-trigram"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "PostgreSQL pg_trgm documentation LIKE leading wildcard index",
+          "goal": "PostgreSQL 官方 pg_trgm 文档关于带前导通配符 LIKE 使用 GiST/GIN 索引的说明",
+          "results": [
+            {
+              "url": "https://www.volcengine.com/article/1822639#1",
+              "title": "如何让PostgreSQL表达式索引支持前置通配符的LIKE查询？"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/90a7e09c-fe92-4dc7-858b-964c85bd1154/view-source#1",
+              "title": "Revision 90a7e09c-fe92-4dc7-858b-964c85bd1154 - FTS does not support `LIKE`"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/cc974a1e-fccd-4e7e-a3f4-ad63ebc1f755/view-source#1",
+              "title": "Revision cc974a1e-fccd-4e7e-a3f4-ad63ebc1f755 - FTS does not support `LIKE`"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/a8be6c73-7b1a-4b70-a564-dd83593c1e6f/view-source#1",
+              "title": "Revision a8be6c73-7b1a-4b70-a564-dd83593c1e6f - FTS does not support `LIKE`"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/damusix/skills/refs/heads/main/postgres/references/93-pg-trgm.md#2",
+              "title": "pg_trgm — Trigram Similarity + Fuzzy Match - -- Default siglen=12, ~good-enough for most workloads"
+            },
+            {
+              "url": "https://github.com/damusix/skills/blob/38d76b3070f0bcb5c8755bd29aa16ab3b2d1a9e9/postgres/references/93-pg-trgm.md",
+              "title": "pg_trgm — Trigram Similarity + Fuzzy Match"
+            },
+            {
+              "url": "https://marc.info/?l=postgresql-general&m=137002281402784&q=mbox#1",
+              "title": "From postgresql-general  Fri May 31 17:53:04 2013"
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/F6E1E2E9-3BC3-49F3-B513-700D813A7EB2%40elevated-dev.com",
+              "title": "Re: like & optimization"
+            },
+            {
+              "url": "https://postgrespro.com/list/id/CAMkU=1wY2JzTJCxvYEzujKMQCB9-PGEZwjZbo7X6EsvnyPh5ZA@mail.gmail.com#head",
+              "title": "Re: Index not always being used - Mailing list pgsql-admin"
+            },
+            {
+              "url": "https://marc.info/?l=postgresql-general&m=137002281402784&w=2#1",
+              "title": "'Re: [HACKERS] Behavior of a pg_trgm index for 2 (or < 3) character LIKE queries' - [prev in list] [next in list] [prev in thread] [next in thread]"
+            },
+            {
+              "url": "https://m.w3cschool.cn/postgresql13_1/postgresql13_1-1v7i3ka6.html#1",
+              "title": "PostgreSQL pg_trgm-PostgreSQL 13.1 中文教程-w3cschool - PostgreSQL pg_trgm"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/pgtrgm.html",
+              "title": "F.37. pg_trgm — support for similarity of text using trigram matching"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "site:sqlite.org/fts5.html trigram tokenizer \"fewer than 3 unicode characters\"",
+          "goal": "SQLite 官方 FTS5 文档中 trigram 对少于三个 Unicode 字符查询的原文",
+          "results": []
+        },
+        {
+          "kind": "search",
+          "query": "site:postgresql.org/docs/current/pgtrgm.html \"LIKE\" \"wildcard\" GIN GiST",
+          "goal": "PostgreSQL 官方 pg_trgm 文档中关于 LIKE/ILIKE 与索引的原文",
+          "results": [
+            {
+              "url": "https://www.postgresql.org/docs/current/functions-matching.html",
+              "title": "9.7. Pattern Matching"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/indexes-types.html",
+              "title": "11.2. Index Types"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/ltree.html",
+              "title": "F.22. ltree — hierarchical tree-like data type"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/gist.html",
+              "title": "65.2. GiST Indexes"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/btree-gist.html",
+              "title": "F.8. btree_gist — GiST operator classes with B-tree behavior"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/spgist.html",
+              "title": "65.3. SP-GiST Indexes"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/xindex.html",
+              "title": "36.16. Interfacing Extensions to Indexes"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/textsearch-indexes.html",
+              "title": "12.9. Preferred Index Types for Text Search"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/gin.html",
+              "title": "65.4. GIN Indexes"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/sql-createindex.html",
+              "title": "CREATE INDEX"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/indexes-opclass.html",
+              "title": "11.10. Operator Classes and Operator Families"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/sql-createopclass.html",
+              "title": "CREATE OPERATOR CLASS"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "PostgreSQL 18 pg_trgm F.33 trigram indexes LIKE ILIKE",
+          "goal": "PostgreSQL 官方 pg_trgm 扩展文档页面",
+          "results": [
+            {
+              "url": "https://github.com/damusix/skills/blob/38d76b3070f0bcb5c8755bd29aa16ab3b2d1a9e9/postgres/references/93-pg-trgm.md",
+              "title": "pg_trgm — Trigram Similarity + Fuzzy Match"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/current/pgtrgm.html",
+              "title": "F.37. pg_trgm — support for similarity of text using trigram matching"
+            },
+            {
+              "url": "https://www.postgrespro.com/docs/postgresql/14/pgtrgm",
+              "title": "PostgreSQL : Documentation: 14: F.33. pg_trgm"
+            },
+            {
+              "url": "https://postgrespro.ru/docs/postgresql/14/pgtrgm?lang=en",
+              "title": "PostgreSQL : Документация: 14: F.33. pg_trgm : Компания Postgres Professional"
+            },
+            {
+              "url": "https://access.crunchydata.com/documentation/postgresql14/14.20/pgtrgm.html#id-1.11.7.42.10#1",
+              "title": "F.33. pg_trgm"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/e-t-y-b/etyb-skills/refs/heads/main/stacks/supabase/pg-trgm.md#1",
+              "title": "title: pg_trgm"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/damusix/skills/refs/heads/main/postgres/references/93-pg-trgm.md#2",
+              "title": "pg_trgm — Trigram Similarity + Fuzzy Match - -- Default siglen=12, ~good-enough for most workloads"
+            },
+            {
+              "url": "https://postgrespro.com/docs/enterprise/18/pgtrgm",
+              "title": "Postgres Pro Enterprise : Documentation: 18: F.66. pg_trgm — support for similarity of text using trigram matching"
+            },
+            {
+              "url": "https://database.diasoft.ru/docs/en/postgresql/versiya-183/pgtrgm/#PGTRGM-INDEX",
+              "title": "PostgreSQL documentation 183: F.35. pg_trgm — support for similarity of text using trigram matching. Digital Q. DataBase"
+            },
+            {
+              "url": "https://docs.postgresql.tw/~gitbook/pdf?page=-MBm0bCuq5CzaAobjqjA&only=yes",
+              "title": "F.31. pg_trgm"
+            },
+            {
+              "url": "https://docs.postgresql.tw/12/~gitbook/pdf?only=yes&page=-MBm0bCuq5CzaAobjqjA#1",
+              "title": "F.31. pg_trgm"
+            },
+            {
+              "url": "https://docs.tantorlabs.ru/tdb/en/17_11/se/pgtrgm.html",
+              "title": "F.66. pg_trgm — support for similarity of text using trigram matching"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "SQLite FTS5 trigram tokenizer official documentation substrings fewer than 3 unicode characters",
+          "goal": "SQLite 官方 FTS5 文档页面",
+          "results": [
+            {
+              "url": "https://raw.githubusercontent.com/tachyon-beep/skillpacks/refs/heads/main/plugins/axiom-embedded-database/skills/using-embedded-database/fts5-full-text-search.md#1",
+              "title": "name: fts5-full-text-search"
+            },
+            {
+              "url": "https://chromium.googlesource.com/chromium/deps/sqlite.git/+/a3e619294133c74617c8b2f9d152fd5b2625f455%5e%21#1",
+              "title": "Diff - a3e619294133c74617c8b2f9d152fd5b2625f455^! - chromium/deps/sqlite.git"
+            },
+            {
+              "url": "https://www.sqlite.org/fts5.html",
+              "title": "Summary of Technical Differences"
+            },
+            {
+              "url": "http://www.chiark.greenend.org.uk/doc/sqlite3/fts5.html#2",
+              "title": "Summary of Technical Differences - This is not supported"
+            },
+            {
+              "url": "https://github.com/charleswiltgen/axiom/blob/ba78722ffff1394f71e52d54a00477b5638d0ef5/axiom-codex/skills/axiom-data/skills/sqlite-fts-ref.md",
+              "title": "SQLite FTS5 Reference"
+            },
+            {
+              "url": "http://www.chinadongda.com/j/?lyfwwb/article/details/137928681#2",
+              "title": "SQLite FTS5 扩展（三十） - MATCH '(one OR two) NOT three'"
+            },
+            {
+              "url": "https://developers.cloudflare.com/d1/best-practices/use-indexes/",
+              "title": "Use indexes"
+            },
+            {
+              "url": "https://docs.rs/intent-engine/0.3.4/intent_engine/search/",
+              "title": "Module search Copy item path"
+            },
+            {
+              "url": "https://www.e-com-net.com/article/1680482492970250240.htm#2",
+              "title": "SQLite FTS5 扩展 - 配置选项由 FTS5 裸词组成 - 选项名称 - 后跟“=”字符，后跟选项值"
+            },
+            {
+              "url": "https://github.com/jfolcini/agaric/commit/b6bb0328531e783524a203ed6351cc73e226106a#1",
+              "title": "docs: restore trigram tokenizer changes in ARCHITECTURE.md · jfolcini/agaric@b6bb032 - Skip to content"
+            },
+            {
+              "url": "https://sqlite.dbms.tw/fts5.html#the_secure_delete_configuration_option#2",
+              "title": "SQLite FTS5 擴充功能 - MATCH 'one OR (two NOT three)'"
+            },
+            {
+              "url": "https://mako.ai/guides/sqlite/full-text-search#1",
+              "title": "Full-Text Search in SQLite with FTS5"
+            }
+          ]
+        }
+      ],
+      "reads": [
+        {
+          "kind": "read",
+          "title": "Summary of Technical Differences",
+          "url": "https://www.sqlite.org/fts5.html",
+          "goal": "trigram tokenizer: substrings consisting of fewer than 3 unicode characters do not match any rows with a full-text query",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "F.37. pg_trgm — support for similarity of text using trigram matching",
+          "url": "https://www.postgresql.org/docs/current/pgtrgm.html",
+          "goal": "index support for LIKE / ILIKE, including leading wildcard patterns; GIN and GiST trigram operator classes",
+          "reused": false
+        }
+      ],
+      "truth": [
+        "SQLite 少于三个 Unicode 字符的 MATCH 不命中。",
+        "PostgreSQL 可索引 LIKE，模式无需左侧锚定。"
+      ],
+      "uniqueSearchUrls": 58,
+      "uniqueHosts": 28
+    },
+    {
+      "id": "R02",
+      "ms": 63935,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 301,
+          "query": "HTTP 429 响应可以带 Retry-After 吗？请对照中文 MDN 和英文 RFC 6585，并指出这个头是必选还是可选。",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 119,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 3215,
+          "url": "http://developer.typescripts.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "status": 404
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 325,
+          "query": "RFC 6585 section 4 429 Too Many Requests Retry-After MAY",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 74,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 2241,
+          "url": "https://dt-main.dev.ietf.org/doc/rfc6585/",
+          "status": 404
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 15649,
+          "url": "https://developer.mozilla.org/zh-TW/docs/Web/HTTP/Reference/Status/429",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 87,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 265,
+          "query": "site:rfc-editor.org/rfc/rfc6585 \"429 Too Many Requests\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 289,
+          "query": "\"The response representations SHOULD include details\" \"MAY include a Retry-After\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 634,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 13633,
+          "url": "https://www.rfc-editor.org/rfc/rfc6585.txt",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 1175,
+          "query": "site:developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 91,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 294,
+          "query": "\"可以提供一个Retry-After\" 429 site:developer.mozilla.org",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 5138,
+          "url": "http://developer.typescripts.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "status": 404
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 129,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 5147,
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 1106,
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 100,
+          "status": 200
+        }
+      ],
+      "query": "HTTP 429 响应可以带 Retry-After 吗？请对照中文 MDN 和英文 RFC 6585，并指出这个头是必选还是可选。",
+      "status": "completed",
+      "terminalMs": 63924,
+      "ranks": {
+        "mdn429": null,
+        "rfc429": null
+      },
+      "recall": {
+        "pooled": {
+          "mdn429": 51,
+          "rfc429": 26
+        },
+        "evidence": {
+          "mdn429": 3,
+          "rfc429": null
+        },
+        "cited": {
+          "mdn429": 1,
+          "rfc429": null
+        }
+      },
+      "usage": {
+        "searchAttempts": 6,
+        "searchSuccesses": 6,
+        "fetchAttempts": 6,
+        "fetchSuccesses": 3,
+        "flashAttempts": 8,
+        "reportedCalls": 8,
+        "inputTokens": 49929,
+        "outputTokens": 2259,
+        "cachedInputTokens": 39296
+      },
+      "answer": {
+        "findings": [
+          {
+            "text": "中文 MDN 说明 429 响应中可以提供 Retry-After 首部，用来提示用户需等待多久再发送新请求。",
+            "citations": [
+              {
+                "id": "E9"
+              }
+            ]
+          },
+          {
+            "text": "中文 MDN 的示例中，429 响应确实包含 Retry-After: 3600。",
+            "citations": [
+              {
+                "id": "E10"
+              }
+            ]
+          },
+          {
+            "text": "RFC 6585 规定 429 响应 MAY 包含 Retry-After 头，用于指示发出新请求前需等待多久。",
+            "citations": [
+              {
+                "id": "E5"
+              }
+            ]
+          },
+          {
+            "text": "RFC 6585 的示例中，429 响应带 Retry-After: 3600。",
+            "citations": [
+              {
+                "id": "E6"
+              }
+            ]
+          },
+          {
+            "text": "因此 Retry-After 是可选头，不是必选：RFC 用 MAY，MDN 用“可以提供一个”。",
+            "citations": [
+              {
+                "id": "E5"
+              },
+              {
+                "id": "E9"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "E9",
+          "valid": true,
+          "text": "在响应中，可以提供一个Retry-After 首部来提示用户需要等待多长时间之后再发送新的请求。",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "id": "E10",
+          "valid": true,
+          "text": "## 示例\nHTTP/1.1 429 Too Many Requests\nContent-Type: text/html\nRetry-After: 3600",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "start": 11,
+          "end": 14
+        },
+        {
+          "id": "E5",
+          "valid": true,
+          "text": "   The response representations SHOULD include details explaining the\n   condition, and MAY include a Retry-After header indicating how long\n   to wait before making a new request.",
+          "url": "https://www.rfc-editor.org/rfc/rfc6585.txt",
+          "start": 118,
+          "end": 120
+        },
+        {
+          "id": "E6",
+          "valid": true,
+          "text": "   HTTP/1.1 429 Too Many Requests\n   Content-Type: text/html\n   Retry-After: 3600",
+          "url": "https://www.rfc-editor.org/rfc/rfc6585.txt",
+          "start": 124,
+          "end": 126
+        }
+      ],
+      "steps": [
+        {
+          "kind": "search",
+          "query": "HTTP 429 响应可以带 Retry-After 吗？请对照中文 MDN 和英文 RFC 6585，并指出这个头是必选还是可选。",
+          "goal": "定位问题涉及的原始资料",
+          "results": [
+            {
+              "url": "https://learn.microsoft.com/zh-cn/microsoft-cloud/dev/dev-proxy/concepts/retry-after-header?url_source=baike.kuaisou.com#1",
+              "title": "Retry-After 标头：重试前等待多长时间 - Dev Proxy"
+            },
+            {
+              "url": "https://learn.microsoft.com/zh-hk/microsoft-cloud/dev/dev-proxy/concepts/retry-after-header#1",
+              "title": "Retry-After 標題：要等多久才會重試 - Dev Proxy"
+            },
+            {
+              "url": "https://botbrowser.io/zh/blog/rate-limiting-and-concurrency-for-scrapers/#1",
+              "title": "抓取限流：429、Retry-After 与并发控制 BotBrowser 知识中心"
+            },
+            {
+              "url": "http://developer.typescripts.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests - HTTP | MDN"
+            },
+            {
+              "url": "https://learn.microsoft.com/th-th/microsoft-cloud/dev/dev-proxy/concepts/retry-after-header#1",
+              "title": "The Retry-After header: how long to wait before you retry - Dev Proxy"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-TW/docs/Web/HTTP/Reference/Status/429#1",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://htmlspecs.com/http/rfc6585.html",
+              "title": "RFC6585"
+            },
+            {
+              "url": "http://developer.typescripts.org/en-US/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests - HTTP | MDN"
+            },
+            {
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429",
+              "title": "- Skip to main content"
+            },
+            {
+              "url": "https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Status/429",
+              "title": "- Skip to main content"
+            },
+            {
+              "url": "https://cloud.tencent.com.cn/developer/article/2786491?policyId=1003#1",
+              "title": "GEO技术引用如何核验？DOI、RFC与Python校验实战 - AB客"
+            },
+            {
+              "url": "https://safeguard.sh/resources/blog/handling-429-too-many-requests-and-retry-after-in-api-clients",
+              "title": "429 Too Many Requests: what API servers and clients should"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "RFC 6585 section 4 429 Too Many Requests Retry-After MAY",
+          "goal": "RFC 6585 英文原文第 4 节关于 Retry-After 的措辞（MAY）",
+          "results": [
+            {
+              "url": "https://dt-main.dev.ietf.org/doc/rfc6585/",
+              "title": "RFC 6585: Additional HTTP Status Codes"
+            },
+            {
+              "url": "https://learn.microsoft.com/ro-ro/microsoft-cloud/dev/dev-proxy/concepts/retry-after-header#1",
+              "title": "The Retry-After header: how long to wait before you retry - Dev Proxy - Salt la conținutul principal Treceți la experiența de chat Ask Learn"
+            },
+            {
+              "url": "https://learn.microsoft.com/en-us/microsoft-cloud/dev/dev-proxy/concepts/retry-after-header#1",
+              "title": "The Retry-After header: how long to wait before you retry - Dev Proxy - Skip to main content Skip to Ask Learn chat experience"
+            },
+            {
+              "url": "https://scrape.do/blog/429-too-many-requests.md#1",
+              "title": "Error 429 Too Many Requests: What It Means and How to Fix It - Error 429 Too Many Requests: What It Means and How to Fix It"
+            },
+            {
+              "url": "https://learn.microsoft.com/th-th/microsoft-cloud/dev/dev-proxy/concepts/retry-after-header#1",
+              "title": "The Retry-After header: how long to wait before you retry - Dev Proxy"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/1940cc94-6c90-4d8b-93d3-d438b3dbf8e2/view-source",
+              "title": "Revision 1940cc94-6c90-4d8b-93d3-d438b3dbf8e2"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/571027dc-58ff-4b48-ac92-a532f1387fc0/view-source#1",
+              "title": "Revision 571027dc-58ff-4b48-ac92-a532f1387fc0"
+            },
+            {
+              "url": "http://developer.typescripts.org/en-US/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests - HTTP | MDN"
+            },
+            {
+              "url": "https://phabricator.wikimedia.org/T376147",
+              "title": "T376147 Retry-After header for \"429 Too Many Requests\" responses"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/22293209/2",
+              "title": "Revision"
+            },
+            {
+              "url": "https://developer.typescripts.org/en-US/docs/Web/HTTP/Reference/Status/429?__cf_chl_f_tk=lfyY0wBtl8au.ttwUiWRkKd4bZ953dvxcfytw6btPdU-1783414848-1.0.1.1-LSPyJwBZUHUs5TvemNNAJgpLpWWuxmajKjHHv_EayP4",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "http://developer.typescripts.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests - HTTP | MDN"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "site:rfc-editor.org/rfc/rfc6585 \"429 Too Many Requests\"",
+          "goal": "RFC 6585 英文原文页面（rfc-editor.org）",
+          "results": [
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc6585.txt",
+              "title": ""
+            },
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc6585.html?format=txt#1",
+              "title": "Internet Engineering Task Force (IETF)                     M"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "\"The response representations SHOULD include details\" \"MAY include a Retry-After\"",
+          "goal": "RFC 6585 第 4 节英文原文措辞",
+          "results": [
+            {
+              "url": "https://dt-main.dev.ietf.org/doc/draft-nottingham-http-new-status/ballot/",
+              "title": "Additional HTTP Status Codes draft-nottingham-http-new-status-04"
+            },
+            {
+              "url": "https://httpstatuses.net/guides/status-code-response-obligations/",
+              "title": "HTTP Status Code Response Obligations"
+            },
+            {
+              "url": "https://www.belgif.be/specification/rest/api-guide/statuscodes.html",
+              "title": "HTTP Status Codes"
+            },
+            {
+              "url": "https://datatracker.ietf.org/doc/pdf/draft-ietf-httpbis-p2-semantics-21.pdf#9#14#9",
+              "title": "An original URI \"http://www"
+            },
+            {
+              "url": "https://svn.apache.org/repos/asf/labs/webarch/tags/draft-fielding-http/draft00/p2-semantics.html#status.codes#4",
+              "title": "HTTP/1.1, part 2: Message Semantics - The actual set of allowed methods is defined by the origin server at the time of each request"
+            },
+            {
+              "url": "https://datatracker.ietf.org/doc/id/draft-ietf-httpbis-p2-semantics-11.html#6",
+              "title": "HTTP/1.1, part 2: Message Semanticsdraft-ietf-httpbis-p2-semantics-11 - This field MAY also be used with any 3xx (Redirection) response to indicate the minimum time the user-agent is asked wait before..."
+            },
+            {
+              "url": "https://www.etsi.org/deliver/etsi_gs/NFV-SOL/001_099/002/02.05.01_60/gs_nfv-sol002v020501p.pdf#6#17#6",
+              "title": "<table><tr><td>Header<br>field name</td><td>Reference</td><td>Example</td><td>Descriptions</td></tr><tr><td>Content-Type</td><td..."
+            },
+            {
+              "url": "https://docs.oracle.com/en/industries/communications/cloud-native-core/3.24.2/sepp_rest_specification_guide_24.2.5/sepp-rest-specification.html#GUID-293BD45F-732F-444C-B927-7845BC5F50A2#42",
+              "title": "Cloud Native Core, Security Edge Protection Proxy REST Specification Guide - retry-after | retry-after field in an errorScenario determines the value in seconds or particular date after which the service s..."
+            },
+            {
+              "url": "https://www.eurocontrol.int/sites/default/files/2023-12/eurocontrol-specification-data-link-ground-distribution-swim-services.pdf#34#54#34",
+              "title": "<table><tr><td>Identifier</td><td>LS-GDS-2410</td></tr><tr><td>Requirement</td><td>The &#x27;badRequestReply&#x27; message may i..."
+            },
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc9457.txt#2",
+              "title": "Internet Engineering Task Force (IETF) M - That said, it is possible to add support for problem details to"
+            },
+            {
+              "url": "https://www.ietf.org/ietf-ftp/rfc/inline-errata/rfc9457.html#2",
+              "title": "rfc9457 - Problem details are"
+            },
+            {
+              "url": "https://apifox.com/apiskills/rest-api-error-handling-best-practices/#%E4%B8%80%E7%A7%8D%E9%94%99%E8%AF%AF%E5%93%8D%E5%BA%94%E4%BD%93%E7%BB%93%E6%9E%84%EF%BC%9Arfc-9457-problem-details#1",
+              "title": "REST API 错误处理最佳实践：状态码、RFC 9457 与可重试错误"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "site:developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "goal": "中文（简体）MDN 429 页面原文",
+          "results": [
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools#1",
+              "title": "什么是浏览器开发者工具？"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/Caching#1",
+              "title": "HTTP 缓存"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/API/Window/setTimeout#1",
+              "title": "Window：setTimeout() 方法"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/Performance/Guides/Lazy_loading#1",
+              "title": "懒加载 - Web 性能"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/Accessibility/Guides/Accessible_web_applications_and_widgets#1",
+              "title": "无障碍 Web 应用和微件概述"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/Content_negotiation#1",
+              "title": "内容协商 - HTTP"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Headers/ETag",
+              "title": "ETag - HTTP"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/Security/Defenses/Same-origin_policy#1",
+              "title": "浏览器的同源策略"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Headers/Accept-Language#1",
+              "title": "Accept-Language"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Glossary/SSR#%e5%8f%82%e8%a7%81#1",
+              "title": "服务器端渲染（SSR）"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Guides/Fonts/WOFF#css.at-rules.font-face.woff_2",
+              "title": "Web 开放字体格式（WOFF）"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/Accessibility/ARIA#1",
+              "title": "ARIA - 无障碍"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "\"可以提供一个Retry-After\" 429 site:developer.mozilla.org",
+          "goal": "中文简体 MDN 429 页面中 Retry-After 的表述",
+          "results": [
+            {
+              "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://developer.mozilla.org/zh-TW/docs/Web/HTTP/Reference/Status/429#1",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After#1",
+              "title": "Retry-After header"
+            },
+            {
+              "url": "https://developer.mozilla.org/ru/docs/Web/HTTP/Reference/Headers/Retry-After",
+              "title": "Retry-After"
+            },
+            {
+              "url": "https://developer.mozilla.org/ru/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Status/429#1",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429?trk=public_post_comment-text#1",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://developer.mozilla.org/ja/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Headers/Retry-After",
+              "title": "- Passer au contenu principal"
+            },
+            {
+              "url": "https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Status/429",
+              "title": "429 Too Many Requests"
+            },
+            {
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After",
+              "title": "- Skip to main content"
+            }
+          ]
+        }
+      ],
+      "reads": [
+        {
+          "kind": "read",
+          "title": "429 Too Many Requests - HTTP | MDN",
+          "url": "http://developer.typescripts.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "goal": "429 响应是否可以/可以提供一个 Retry-After 首部；首部是可选还是必需",
+          "reused": false,
+          "issue": {
+            "code": "unavailable",
+            "status": 404,
+            "message": "DeepSeek 未取得可用的网页正文。"
+          }
+        },
+        {
+          "kind": "read",
+          "title": "RFC 6585: Additional HTTP Status Codes",
+          "url": "https://dt-main.dev.ietf.org/doc/rfc6585/",
+          "goal": "Section 4 429 Too Many Requests: MAY include a Retry-After header; whether optional",
+          "reused": false,
+          "issue": {
+            "code": "unavailable",
+            "status": 404,
+            "message": "DeepSeek 未取得可用的网页正文。"
+          }
+        },
+        {
+          "kind": "read",
+          "title": "429 Too Many Requests",
+          "url": "https://developer.mozilla.org/zh-TW/docs/Web/HTTP/Reference/Status/429",
+          "goal": "429 回應是否可能包含 Retry-After 標頭；標頭是必選還是可選",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "www.rfc-editor.org",
+          "url": "https://www.rfc-editor.org/rfc/rfc6585.txt",
+          "goal": "Section 4 429 Too Many Requests: SHOULD include details; MAY include a Retry-After header",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "429 Too Many Requests - HTTP | MDN",
+          "url": "http://developer.typescripts.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "goal": "在响应中，可以提供一个 Retry-After 首部",
+          "reused": false,
+          "issue": {
+            "code": "unavailable",
+            "status": 404,
+            "message": "DeepSeek 未取得可用的网页正文。"
+          }
+        },
+        {
+          "kind": "read",
+          "title": "429 Too Many Requests",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status/429",
+          "goal": "429 响应中 Retry-After 首部的表述；是否可以/可选",
+          "reused": false
+        }
+      ],
+      "truth": [
+        "Retry-After 可选，两份来源分别支持。"
+      ],
+      "uniqueSearchUrls": 54,
+      "uniqueHosts": 21
+    },
+    {
+      "id": "R03",
+      "ms": 56466,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 294,
+          "query": "Python dict 的插入顺序何时成为语言保证？如何理解“CPython 3.6 已有插入顺序”的说法？请对照 Python 官方 3.7 发布说明和内置类型文档。",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 93,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 4991,
+          "url": "https://docs.python.org/zh-cn/3.14/whatsnew/3.7.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 256,
+          "query": "site:docs.python.org/3/library/stdtypes.html \"Dictionary order is guaranteed to be insertion order\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 104,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 504,
+          "query": "Python 3.7 what's new dictionaries preserve insertion order language specification",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 222,
+          "query": "docs.python.org 3 library stdtypes mapping types dict insertion order 3.7 implementation detail CPython 3.6",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 305,
+          "query": "Python 3.6 what's new dict insertion order implementation detail compact representation",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 88,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 97,
+          "url": "https://github.com/python/cpython/blob/89a25ce4fdb9c2a1a59d8cbfc498a2614b98e9ae/Doc/whatsnew/3.6.rst",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 27442,
+          "url": "https://mail.python.org/pipermail/python-checkins/2018-June/155422.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 290,
+          "query": "\"Changed in version 3.7\" \"Dictionary order is guaranteed to be insertion order\" \"CPython from 3.6\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 126,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 269,
+          "query": "site:docs.python.org/3/whatsnew/3.7.html \"insertion-order preservation nature of dict objects\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 351,
+          "query": "site:docs.python.org/3/library/stdtypes.html dict \"insertion order\" \"3.7\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 229,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 60,
+          "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/refs/tags/v3.13.0b1/Lib/pydoc_data/topics.py",
+          "status": 404
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 99,
+          "url": "https://bugs.python.org/issue39879",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 233,
+          "query": "\"the insertion-order preservation nature of dict objects has been declared\" \"official part\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 105,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 305,
+          "query": "\"order-preserving aspect of this new implementation\" \"implementation detail\" Python 3.6 dict",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 293,
+          "query": "Python 3.6 documentation dict \"insertion order\" \"implementation detail\" docs.python.org",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 147,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 99,
+          "url": "https://github.com/python/cpython/blob/07fbbfde1b300369b4f8d1cfb80045fbb23b7091/Doc/whatsnew/3.6.rst",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 106,
+          "status": 200
+        }
+      ],
+      "query": "Python dict 的插入顺序何时成为语言保证？如何理解“CPython 3.6 已有插入顺序”的说法？请对照 Python 官方 3.7 发布说明和内置类型文档。",
+      "status": "completed",
+      "terminalMs": 56442,
+      "ranks": {
+        "python37": null,
+        "pythonDict": null
+      },
+      "recall": {
+        "pooled": {
+          "python37": null,
+          "pythonDict": null
+        },
+        "evidence": {
+          "python37": null,
+          "pythonDict": null
+        },
+        "cited": {
+          "python37": null,
+          "pythonDict": null
+        }
+      },
+      "usage": {
+        "searchAttempts": 11,
+        "searchSuccesses": 10,
+        "fetchAttempts": 6,
+        "fetchSuccesses": 5,
+        "flashAttempts": 8,
+        "reportedCalls": 8,
+        "inputTokens": 81363,
+        "outputTokens": 2850,
+        "cachedInputTokens": 60160
+      },
+      "answer": {
+        "findings": [
+          {
+            "text": "Python 3.7 的发布说明明确：字典对象会保持插入时的顺序这个特性已被宣布为 Python 语言官方规范的一部分。",
+            "citations": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "内置类型文档的变更记录写明：自 3.7 起，字典顺序被保证为插入顺序；这一行为从 3.6 起就是 CPython 的实现细节。",
+            "citations": [
+              {
+                "id": "E9"
+              }
+            ]
+          },
+          {
+            "text": "“CPython 3.6 已有插入顺序”应理解为 3.6 的实现/实现细节层面已有该行为，而非语言规范保证；规范保证始于 3.7。",
+            "citations": [
+              {
+                "id": "E9"
+              },
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "3.6 的发布说明只记载 dict 类型被重新实现为更紧凑的表示（相比 3.5 节省 20% 到 25% 内存），并单独提到类属性定义顺序被保留、**kwargs 元素顺序与传参顺序对应，并未在所述条目中把 dict 插入顺序列为语言保证。",
+            "citations": [
+              {
+                "id": "E5"
+              }
+            ]
+          },
+          {
+            "text": "后续 issue 也确认 dict 保持插入顺序的性质被宣布为 Python 语言规范的正式组成部分，并记录 3.7 分支更新了 datamodel 文档以包含 dict 顺序。",
+            "citations": [
+              {
+                "id": "E13"
+              },
+              {
+                "id": "E15"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "valid": true,
+          "text": "字典 对象会保持插入时的顺序这个特性 has been declared 作为 Python 语言官方规范的一部分。",
+          "url": "https://docs.python.org/zh-cn/3.14/whatsnew/3.7.html",
+          "start": 32,
+          "end": 32
+        },
+        {
+          "id": "E9",
+          "valid": true,
+          "text": "+      >>> d\n+      {'one': 42, 'three': 3, 'four': 4, 'two': None}\n+\n+   .. versionchanged:: 3.7\n+      Dict order is guaranteed to be insertion order.  This behavior was\n+      implementation detail of CPython from 3.6.\n+\n .. seealso::",
+          "url": "https://mail.python.org/pipermail/python-checkins/2018-June/155422.html",
+          "start": 45,
+          "end": 52
+        },
+        {
+          "id": "E5",
+          "valid": true,
+          "text": "- The :ref:`dict <typesmapping>` type has been reimplemented to use a :ref:`more compact representation <whatsnew36-compactdict>` based on a proposal by Raymond Hettinger and similar to the PyPy dict implementation. This resulted in dictionaries using 20% to 25% less memory when compared to Python 3.5.\n- Customization of class creation has been simplified with the :ref:`new protocol <whatsnew36-pep487>`.\n- The class attribute definition order is :ref:`now preserved <whatsnew36-pep520>`.\n- The order of elements in**kwargs now\n:ref:`corresponds to the order <whatsnew36-pep468>` in which keyword\narguments were passed to the function.\n- DTrace and SystemTap :ref:`probing support <whatsnew36-tracing>` has been added.\n- The new :ref:`PYTHONMALLOC <whatsnew36-pythonmalloc>` environment variable can now be used to debug the interpreter memory allocation and access errors.",
+          "url": "https://github.com/python/cpython/blob/89a25ce4fdb9c2a1a59d8cbfc498a2614b98e9ae/Doc/whatsnew/3.6.rst",
+          "start": 39,
+          "end": 46
+        },
+        {
+          "id": "E13",
+          "valid": true,
+          "text": "  the insertion-order preservation nature of dict\n  objects has been declared to be an official part\n  of the Python language spec.",
+          "url": "https://bugs.python.org/issue39879",
+          "start": 21,
+          "end": 23
+        },
+        {
+          "id": "E15",
+          "valid": true,
+          "text": "New changeset ea0eeb8d3a0544334f8836c98a761b2e3df2bd94 by Miss Islington (bot) in branch '3.7':\nbpo-39879: Update datamodel docs to include dict ordering (GH-19006)\nhttps://github.com/python/cpython/commit/ea0eeb8d3a0544334f8836c98a761b2e3df2bd94",
+          "url": "https://bugs.python.org/issue39879",
+          "start": 78,
+          "end": 80
+        }
+      ],
+      "steps": [
+        {
+          "kind": "search",
+          "query": "Python dict 的插入顺序何时成为语言保证？如何理解“CPython 3.6 已有插入顺序”的说法？请对照 Python 官方 3.7 发布说明和内置类型文档。",
+          "goal": "定位问题涉及的原始资料",
+          "results": [
+            {
+              "url": "https://docs.python.org/zh-cn/3.14/whatsnew/3.7.html",
+              "title": "Python 3.7 有什么新变化"
+            },
+            {
+              "url": "https://mail.python.org/archives/list/python-dev@python.org/message/OGHPOE3COJXA5K5FVGDYI3SERYXAMTHC/",
+              "title": "Re: [Python-Dev] Guarantee ordered dict literals in v3.7?"
+            },
+            {
+              "url": "https://mail.python.org/pipermail/python-dev/attachments/20171215/9cc8e849/attachment.html",
+              "title": ""
+            },
+            {
+              "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/5f3933d61dbff6e2ec659930539da3bced008081%5e%21#5",
+              "title": "Diff - 5f3933d61dbff6e2ec659930539da3bced008081^! - external/github.com/python/cpython - + ' digits are required"
+            },
+            {
+              "url": "https://android.googlesource.com/platform/prebuilts/python/windows-x86/+/refs/heads/emu-33-dev/Lib/pydoc_data/topics.py#32",
+              "title": "Lib/pydoc_data/topics.py - platform/prebuilts/python/windows-x86 - '\\n'"
+            },
+            {
+              "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/refs/tags/v3.13.0b1/Lib/pydoc_data/topics.py#39",
+              "title": "Lib/pydoc_data/topics.py - external/github.com/python/cpython - ' Dictionaries preserve insertion order"
+            },
+            {
+              "url": "https://cloud.tencent.cn/developer/ask/sof/101972323?from=16139#1",
+              "title": "问如何保持键/值与声明的顺序相同？EN - 如何保持键/值与声明的顺序相同"
+            },
+            {
+              "url": "https://marc.info/?l=python-dev&m=151338112506101&w=4#1",
+              "title": "'Re: [Python-Dev] Guarantee ordered dict literals in v3.7?' - [prev in list] [next in list] [prev in thread] [next in thread]"
+            },
+            {
+              "url": "https://cloud.tencent.com.cn/developer/ask/sof/113632287?from=16139",
+              "title": "问字典是用Python 3.6+订购的吗？EN"
+            },
+            {
+              "url": "https://www.volcengine.com/article/3092971",
+              "title": "Python 3.6及以上版本中dict与OrderedDict的键顺序是否一致？"
+            },
+            {
+              "url": "https://cloud.tencent.cn/developer/ask/sof/108563499?from=16139",
+              "title": "问为什么Python已经排序了？EN"
+            },
+            {
+              "url": "https://www.volcengine.com/article/726195",
+              "title": "关于Python 3.6.1+字典有序却不建议依赖的原因及特殊场景咨询"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "site:docs.python.org/3/library/stdtypes.html \"Dictionary order is guaranteed to be insertion order\"",
+          "goal": "Python 内置类型文档中关于 dict 插入顺序保证的原文与版本说明",
+          "results": [
+            {
+              "url": "https://docs.python.org/3/library/tomllib.html?featured_on=talkpython",
+              "title": "tomllib — Parse TOML files"
+            },
+            {
+              "url": "https://docs.python.org/3/library/pprint.html",
+              "title": "pprint — Data pretty printer"
+            },
+            {
+              "url": "https://docs.python.org/3/library/collections.html",
+              "title": "collections — Container datatypes"
+            },
+            {
+              "url": "https://docs.python.org/3/library/json.html",
+              "title": "json — JSON encoder and decoder"
+            },
+            {
+              "url": "https://docs.python.org/3/library/email.message.html#1",
+              "title": "email.message: Representing an email message - email.message: Representing an email message¶"
+            },
+            {
+              "url": "https://docs.python.org/3/library/ast.html#2",
+              "title": "ast — Abstract syntax trees - An f-string, comprising a series of"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "Python 3.7 what's new dictionaries preserve insertion order language specification",
+          "goal": "Python 3.7 官方发布说明中关于 dict 插入顺序成为语言规范的英文原文",
+          "results": [
+            {
+              "url": "https://bugs.python.org/issue39879",
+              "title": "issue 39879: Update language reference to specify that dict is insertion-ordered."
+            },
+            {
+              "url": "https://mail.python.org/pipermail/new-bugs-announce/2020-March/038675.html",
+              "title": "[New-bugs-announce] [issue39879] Update language reference to specify that dict is insertion-ordered."
+            },
+            {
+              "url": "https://mail.python.org/pipermail/python-bugs-list/2020-March/437376.html",
+              "title": "[issue39879] Update language reference to specify that dict is insertion-ordered."
+            },
+            {
+              "url": "https://android.googlesource.com/platform/prebuilts/python/windows-x86/+/refs/heads/emu-33-dev/Lib/pydoc_data/topics.py#32",
+              "title": "Lib/pydoc_data/topics.py - platform/prebuilts/python/windows-x86 - '\\n'"
+            },
+            {
+              "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/41388c9cb160d0886d5ca00d2e6c8782608a4549/Lib/pydoc_data/topics.py#37",
+              "title": "Lib/pydoc_data/topics.py - external/github.com/python/cpython - 'key/value\\n'"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/fa49feb2-d905-41eb-b233-c92ba7268b20/view-source",
+              "title": "Revision fa49feb2-d905-41eb-b233-c92ba7268b20"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/07e2490c-629b-449c-bebb-bed72a7a0a76/view-source#1",
+              "title": "Revision 07e2490c-629b-449c-bebb-bed72a7a0a76 - From Python 3.6 onwards, the standard `dict` type maintains insertion order by default"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/5fddcf07-99d0-4c0b-877c-e239400f81e1/view-source",
+              "title": "Revision 5fddcf07-99d0-4c0b-877c-e239400f81e1"
+            },
+            {
+              "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/refs/tags/v3.13.0b1/Lib/pydoc_data/topics.py#39",
+              "title": "Lib/pydoc_data/topics.py - external/github.com/python/cpython - ' Dictionaries preserve insertion order"
+            },
+            {
+              "url": "https://gitweb-cdn-origin.gentoo.org/fork/cpython.git/commit/Doc?id=59c644eaa72b0cc48302f59d66852c4ea8332eba",
+              "title": "bpo-39879: Update datamodel docs to include dict ordering (GH-19006) - fork/cpython.git"
+            },
+            {
+              "url": "https://gitweb-cdn-origin.gentoo.org/fork/cpython.git/patch/Doc?id=ea0eeb8d3a0544334f8836c98a761b2e3df2bd94",
+              "title": ""
+            },
+            {
+              "url": "https://cloud.tencent.com.cn/developer/article/2420949#1",
+              "title": "在 Python 的哪个版本之后，字典的添加顺序与键的顺序是一致的？"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "docs.python.org 3 library stdtypes mapping types dict insertion order 3.7 implementation detail CPython 3.6",
+          "goal": "内置类型文档 dict 小节关于 3.7 保证及 3.6 CPython 实现细节的原文",
+          "results": [
+            {
+              "url": "https://mail.python.org/pipermail/python-checkins/2018-June/155422.html",
+              "title": "[Python-checkins] bpo-33609: Document dict insertion order guarantee as of 3.7 (GH-7093)"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/3a0dfcbe-2250-4db0-ac69-232dc1d5afa3/view-source#1",
+              "title": "Revision 3a0dfcbe-2250-4db0-ac69-232dc1d5afa3 - TLDR:"
+            },
+            {
+              "url": "https://stackoverflow.com/feeds/question/74456617#1",
+              "title": "How to prevent Python dictionary key ordering reversal? - How to prevent Python dictionary key ordering reversal"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/6ed101df-05c7-4be0-bbb7-4a5d8b429773/view-source#1",
+              "title": "Revision 6ed101df-05c7-4be0-bbb7-4a5d8b429773 - From Python 3.6 onwards, the standard `dict` type maintains insertion order by default"
+            },
+            {
+              "url": "https://github.com/python/python-docs-el/blob/3.13/library/stdtypes.po?plain=1#40",
+              "title": "python-docs-el/library/stdtypes.po at 3.13 · python/python-docs-el · GitHub - \"dictionary is created by calling :meth:`~object"
+            },
+            {
+              "url": "https://github.com/python/python-docs-pt-BR/blob/3.15/library/stdtypes.po?plain=1#26",
+              "title": "python-docs-pt-br/library/stdtypes.po at 3.15 · python/python-docs-pt-br · GitHub - \"searching for an equivalent frozenset, a temporary one is created from \""
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=22266173#1",
+              "title": "Python dicts are now ordered - BDFL declared Python dict to be ordered in 2017 — It can't be more official than that for Python https://mail"
+            },
+            {
+              "url": "https://marc.info/?l=python-ideas&m=139345183816163&w=2#1",
+              "title": "'Re: [Python-ideas] Method chaining notation' - [prev in list] [next in list] [prev in thread] [next in thread]"
+            },
+            {
+              "url": "https://www.pixelstech.net/feed/detail/87039.html?lang=chinese",
+              "title": "常见 Python 数据结构（指南）"
+            },
+            {
+              "url": "https://www.thecodingforums.com/threads/dictionary-sorting.805504/#post-4394034",
+              "title": "Dictionary sorting | Python"
+            },
+            {
+              "url": "https://www.peterbe.com/plog/uniqifiers-benchmark/comment/c1004139181",
+              "title": "Comment by Eddie on \"Fastest way to uniqify a list in Python\" (Warning, this method is not guaranteed to...) - Peterbe.com"
+            },
+            {
+              "url": "https://www.ic.unicamp.br/~celio/inf514-2010/docs/pdf/Built-in-Types-Python.pdf#4#5#4",
+              "title": "9. Starting with Python 2.3, the `sort()` method is guaranteed to be stable"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "Python 3.6 what's new dict insertion order implementation detail compact representation",
+          "goal": "Python 3.6 官方发布说明如何描述 dict 插入顺序",
+          "results": [
+            {
+              "url": "https://mail.python.org/archives/list/python-dev@python.org/message/OOYHB7HZGWVW5XQ6SJXXJE4WJ6FLFGIC/",
+              "title": "Re: [Python-Dev] Python 3.6 dict becomes compact and gets a private version; and keywords become ordered"
+            },
+            {
+              "url": "https://mail.python.org/pipermail/python-dev/2016-September/146327.html",
+              "title": "[Python-Dev] Python 3.6 dict becomes compact and gets a private version; and keywords become ordered"
+            },
+            {
+              "url": "https://mail.python.org/archives/list/python-dev@python.org/message/XLDHJO2R7GYGOZZISR6OQCDNNIN6QZ7J/",
+              "title": "Re: [Python-Dev] Python 3.6 dict becomes compact and gets a private version; and keywords become ordered"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/18abd38b-a593-4506-a560-2527c743ac81/view-source",
+              "title": "Revision 18abd38b-a593-4506-a560-2527c743ac81"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/cf3ec8c3-d136-4ddd-ae8c-794bbe7c8c5d/view-source",
+              "title": "Revision cf3ec8c3-d136-4ddd-ae8c-794bbe7c8c5d"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/6ed101df-05c7-4be0-bbb7-4a5d8b429773/view-source#1",
+              "title": "Revision 6ed101df-05c7-4be0-bbb7-4a5d8b429773 - From Python 3.6 onwards, the standard `dict` type maintains insertion order by default"
+            },
+            {
+              "url": "https://cgit.geodns-global.gentoo.org/fork/cpython.git/commit/?id=742da040db28e1284615e88874d5c952da80344e",
+              "title": "Implement compact dict - fork/cpython.git"
+            },
+            {
+              "url": "https://blog.csdn.net/weixin_34101914/article/details/170940117#1",
+              "title": "Python紧凑字典：有序性、内存优化与底层原理全解析 - Python紧凑字典：有序性、内存优化与底层原理全解析"
+            },
+            {
+              "url": "https://marc.info/?l=python-ideas&m=159624186501167&q=p5",
+              "title": ""
+            },
+            {
+              "url": "https://github.com/python/cpython/blob/89a25ce4fdb9c2a1a59d8cbfc498a2614b98e9ae/Doc/whatsnew/3.6.rst#2",
+              "title": "cpython/Doc/whatsnew/3.6.rst at 89a25ce4fdb9c2a1a59d8cbfc498a2614b98e9ae · python/cpython - This change only applies when using an interactive console, and not when redirecting files or pipes"
+            },
+            {
+              "url": "https://marc.info/?l=python-ideas&m=159624186501167&q=raw#1",
+              "title": "--===============4747969176030926699== - --===============4747969176030926699=="
+            },
+            {
+              "url": "https://marc.info/?l=python-dev&m=157656043813623&q=p5#1",
+              "title": "On 12/16/19 7:43 PM, Tim Peters wrote:"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "\"Changed in version 3.7\" \"Dictionary order is guaranteed to be insertion order\" \"CPython from 3.6\"",
+          "goal": "官方内置类型文档 dict 小节的精确原文与出处",
+          "results": [
+            {
+              "url": "https://stackoverflow.com/revisions/24201a4a-d7d6-4578-aaf8-599ab833193d/view-source#1",
+              "title": "Revision 24201a4a-d7d6-4578-aaf8-599ab833193d - > **Are dictionaries ordered in Python 3.6+"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/71d09743-f688-4ad6-9251-3978e937b8c0/view-source#1",
+              "title": "Revision 71d09743-f688-4ad6-9251-3978e937b8c0 - > **Are dictionaries ordered in Python 3.6+"
+            },
+            {
+              "url": "https://github.com/optuna/optuna/issues/4592",
+              "title": "Remove `OrderedDict` after Python 3.7 · Issue #4592 · optuna/optuna"
+            },
+            {
+              "url": "https://github.com/microformats/mf2py/issues/195",
+              "title": "Replace `dict_class` with standard `dict` · Issue #195 · microformats/mf2py"
+            },
+            {
+              "url": "https://mail.gnu.org/archive/html/bug-gnulib/2024-04/msg00487.html",
+              "title": "Re: gnulib-tool.sh: Match sorting of gnulib-tool.py in output."
+            },
+            {
+              "url": "https://www.ida.liu.se/~729G46/kursmaterial/tentareferens_python_lib_ref_3.11.7.pdf#21#392#21",
+              "title": "Changed in version 3.7: LIFO order is now guaranteed"
+            },
+            {
+              "url": "https://codereview.stackexchange.com/posts/219360/timeline",
+              "title": "Timeline for answer to Convert list/tuple of arguments into just arguments by Maarten Fabré"
+            },
+            {
+              "url": "https://code.ungleich.ch/stephan/cdist/commits/commit/8b915b15b5a969b7de308e2b1b124d28548349dc/cdist/exec/util.py",
+              "title": "stephan/cdist - Gitea: Git with a cup of tea"
+            },
+            {
+              "url": "https://stackoverflow.com/posts/78341624/edit",
+              "title": "Edit - Stack Overflow"
+            },
+            {
+              "url": "https://blog.gslin.org/archives/tag/cpython/#content",
+              "title": "cpython"
+            },
+            {
+              "url": "https://codewithsundeep.com/discussion/solution/2053021#1",
+              "title": "Is the order of a Python dictionary guaranteed over iterations?"
+            },
+            {
+              "url": "https://www.appsloveworld.com/python/19/how-do-you-retrieve-items-from-a-dictionary-in-the-order-that-theyre-inserted",
+              "title": "How do you retrieve items from a dictionary in the order that they're inserted?"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "site:docs.python.org/3/whatsnew/3.7.html \"insertion-order preservation nature of dict objects\"",
+          "goal": "Python 3.7 官方 What's New 中 dict 插入顺序成为语言规范的英文原文",
+          "results": []
+        },
+        {
+          "kind": "supplement",
+          "query": "site:docs.python.org/3/library/stdtypes.html dict \"insertion order\" \"3.7\"",
+          "goal": "官方内置类型文档 dict 条目关于插入顺序的原文",
+          "results": [
+            {
+              "url": "https://docs.python.org/3/library/collections.html#3",
+              "title": "collections — Container datatypes - >>> p"
+            },
+            {
+              "url": "https://docs.python.org/3/library/collections.html",
+              "title": "collections — Container datatypes"
+            },
+            {
+              "url": "https://docs.python.org/3/library/types.html",
+              "title": "types — Dynamic type creation and names for built-in types"
+            },
+            {
+              "url": "https://docs.python.org/3/library/pprint.html#1",
+              "title": "pprint — Data pretty printer"
+            },
+            {
+              "url": "https://docs.python.org/3/library/tomllib.html?featured_on=talkpython",
+              "title": "tomllib — Parse TOML files"
+            },
+            {
+              "url": "https://docs.python.org/3/library/xml.etree.elementtree.html#3",
+              "title": "xml.etree.ElementTree — The ElementTree XML API - Pass"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "\"the insertion-order preservation nature of dict objects has been declared\" \"official part\"",
+          "goal": "3.7 发布说明英文原句及官方来源",
+          "results": [
+            {
+              "url": "https://mail.python.org/archives/list/docs@python.org/thread/HL2U5TT5PNUDDPJG5V5PAF4KTDTWDY2T/",
+              "title": "Mailman 3 [issue39879] Update language reference to specify that dict is insertion-ordered. - docs"
+            },
+            {
+              "url": "https://mail.python.org/pipermail/new-bugs-announce/2020-March/038675.html",
+              "title": "[New-bugs-announce] [issue39879] Update language reference to specify that dict is insertion-ordered."
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/aabb7b28-7889-4409-9c0f-320bcdc1dbd6/view-source",
+              "title": "Revision aabb7b28-7889-4409-9c0f-320bcdc1dbd6"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/ccb955ab-c08f-4f2a-aa94-9d824dc05193/view-source",
+              "title": "Revision ccb955ab-c08f-4f2a-aa94-9d824dc05193"
+            },
+            {
+              "url": "https://www.acmicpc.net/board/view/64270",
+              "title": "글 읽기 - 파이썬 리스트는 맞고 딕셔너리는 틀려요ㅠㅠ"
+            },
+            {
+              "url": "https://python-forum.io/printthread.php?tid=24304#1",
+              "title": "Questions about elements in dict"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/6a08848c-6871-4693-ab32-fd9079eef841/view-source",
+              "title": "Revision 6a08848c-6871-4693-ab32-fd9079eef841"
+            },
+            {
+              "url": "https://realpython.com/videos/ordereddict-vs-dict-python/",
+              "title": "Choosing Between OrderedDict and dict – Real Python"
+            },
+            {
+              "url": "https://mail.python.org/archives/list/docs@python.org/message/G7TCAB2ER2YZMOBTQMQRWSB6M3WJZNZI/",
+              "title": "[docs] [issue33609] Document that dicts preserve insertion order"
+            },
+            {
+              "url": "https://mojolang.org/nightly/docs/std/collections/dict/",
+              "title": "dict | Mojo"
+            },
+            {
+              "url": "https://marc.info/?l=python-ideas&m=159623848200340&w=3#1",
+              "title": "'[Python-ideas] Re: Access (ordered) dict by index; insert slice' - [prev in list] [next in list] [prev in thread] [next in thread]"
+            },
+            {
+              "url": "https://marc.info/?l=python-bugs-list&m=152840811917231&w=3",
+              "title": "'[issue33609] Document that dicts preserve insertion order'"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "\"order-preserving aspect of this new implementation\" \"implementation detail\" Python 3.6 dict",
+          "goal": "CPython 3.6 字典顺序被视为实现细节、不应依赖的原始表述",
+          "results": [
+            {
+              "url": "https://mail.python.org/archives/list/python-checkins@python.org/thread/CCBNURU3NPC6UAA36Q4JBW2LWTY672TN/?noscript",
+              "title": "Mailman 3 cpython: Mention that the order-preserving aspect of the new dict - Python-checkins"
+            },
+            {
+              "url": "https://mail.python.org/archives/list/python-checkins@python.org/message/CCBNURU3NPC6UAA36Q4JBW2LWTY672TN/",
+              "title": "[Python-checkins] cpython: Mention that the order-preserving aspect of the new dict"
+            },
+            {
+              "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/a721abac299bb6529021000a71847486d531b41a/Doc/whatsnew/3.6.rst#2",
+              "title": "Doc/whatsnew/3.6.rst - external/github.com/python/cpython - . \n.. _whatsnew-kwargs: \nPEP 468: Preserving Keyword Argument Order \n========================================== \n``**kwargs`` in"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/a1626693-9b14-460f-9c98-ee81dbdbe208/view-source",
+              "title": "Revision a1626693-9b14-460f-9c98-ee81dbdbe208"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/4d7542ac-c025-45ed-bc20-2789c53c95c3/view-source",
+              "title": "Revision 4d7542ac-c025-45ed-bc20-2789c53c95c3"
+            },
+            {
+              "url": "https://stackoverflow.com/feeds/tag?tagnames=python-3.6%20dictionary%20python&sort=votes#1",
+              "title": "Highest scored questions tagged python-3.6 dictionary python - Highest scored questions tagged python-3.6 dictionary python - Stack Overflowmost recent 30 from stackoverflow"
+            },
+            {
+              "url": "https://python-doc-ja.github.io/py36/whatsnew/3.6.html#2",
+              "title": "What’s New In Python 3.6¶ - - PEP 520 – Preserving Class Attribute Definition Order"
+            },
+            {
+              "url": "https://github.com/pshop/python-docs-fr/blob/3.7/whatsnew/3.6.po#4",
+              "title": "python-docs-fr/whatsnew/3.6.po at 3.7 · pshop/python-docs-fr - \"html>`_"
+            },
+            {
+              "url": "https://github.com/python/cpython/blob/07fbbfde1b300369b4f8d1cfb80045fbb23b7091/Doc/whatsnew/3.6.rst#2",
+              "title": "cpython/Doc/whatsnew/3.6.rst at 07fbbfde1b300369b4f8d1cfb80045fbb23b7091 · python/cpython - This change only applies when using an interactive console, and not when redirecting files or pipes"
+            },
+            {
+              "url": "https://cgit.geodns-global.gentoo.org/fork/cpython.git/commit/Doc/whatsnew?h=gentoo-3.9.5&id=feea6e7bcf1735486a0a53c534b3680e884a8ec6",
+              "title": "Mention that the order-preserving aspect of the new dict - fork/cpython.git"
+            },
+            {
+              "url": "https://github.com/python/cpython/blob/dbaf746b6de0ee431c809d3175ab40ccc18898a8/Doc/whatsnew/3.6.rst#2",
+              "title": "cpython/Doc/whatsnew/3.6.rst at dbaf746b6de0ee431c809d3175ab40ccc18898a8 · python/cpython - This change only applies when using an interactive console, and not when redirecting files or pipes"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/python/python-docs-zh-tw/3.12/whatsnew/3.6.po#3",
+              "title": "msgid \"PEP written and implemented by Eric Snow"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "Python 3.6 documentation dict \"insertion order\" \"implementation detail\" docs.python.org",
+          "goal": "Python 3.6 官方文档是否明确说明插入顺序只是 CPython 实现细节",
+          "results": [
+            {
+              "url": "https://stackoverflow.com/revisions/6ed101df-05c7-4be0-bbb7-4a5d8b429773/view-source#1",
+              "title": "Revision 6ed101df-05c7-4be0-bbb7-4a5d8b429773 - From Python 3.6 onwards, the standard `dict` type maintains insertion order by default"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/71d09743-f688-4ad6-9251-3978e937b8c0/view-source#1",
+              "title": "Revision 71d09743-f688-4ad6-9251-3978e937b8c0 - > **Are dictionaries ordered in Python 3.6+"
+            },
+            {
+              "url": "https://mail.python.org/pipermail/python-checkins/2018-June/155422.html",
+              "title": "[Python-checkins] bpo-33609: Document dict insertion order guarantee as of 3.7 (GH-7093)"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/01cfe3ae-a6c8-46cf-a2a0-72d887a9ba72/view-source#1",
+              "title": "Revision 01cfe3ae-a6c8-46cf-a2a0-72d887a9ba72 - > **Are dictionaries ordered in Python 3.6+"
+            },
+            {
+              "url": "https://android.googlesource.com/platform/prebuilts/python/windows-x86/+/refs/heads/emu-33-dev/Lib/pydoc_data/topics.py#32",
+              "title": "Lib/pydoc_data/topics.py - platform/prebuilts/python/windows-x86 - '\\n'"
+            },
+            {
+              "url": "https://cgit.geodns-global.gentoo.org/fork/cpython.git/diff/?id=59c644eaa72b0cc48302f59d66852c4ea8332eba",
+              "title": "fork/cpython.git"
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=41730857#1",
+              "title": "Didn’t Python tackle a similar problem? I remember that dictionaries were known ... - Didn’t Python tackle a similar problem"
+            },
+            {
+              "url": "https://softwareengineering.stackexchange.com/revisions/1443ae25-a7c2-45b2-a184-f8c92ff2c35a/view-source",
+              "title": "Revision 1443ae25-a7c2-45b2-a184-f8c92ff2c35a"
+            },
+            {
+              "url": "https://softwareengineering.stackexchange.com/revisions/d94391a3-cf5f-4619-9be3-118447876420/view-source",
+              "title": "Revision d94391a3-cf5f-4619-9be3-118447876420"
+            },
+            {
+              "url": "https://discuss.python.org/t/make-dict-return-items-in-the-order-they-were-defined-in/6142/8#1",
+              "title": "Make __dict__ return items in the order they were defined in - Python Help - Discussions on Python.org"
+            },
+            {
+              "url": "https://discuss.python.org/t/can-i-rely-on-dict-insertion-order-as-stated-in-the-release-notes/87682/3",
+              "title": "Can I rely on dict insertion order as stated in the release notes? - Python Help - Discussions on Python.org"
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=22268769#1",
+              "title": "I was under the impression python dict ordering was deterministic, just not in a... - | Hacker Newsnew | past | comments | ask | show | jobs | submit | login"
+            }
+          ]
+        }
+      ],
+      "reads": [
+        {
+          "kind": "read",
+          "title": "Python 3.7 有什么新变化",
+          "url": "https://docs.python.org/zh-cn/3.14/whatsnew/3.7.html",
+          "goal": "字典保持插入顺序 语言规范",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "cpython/Doc/whatsnew/3.6.rst at 89a25ce4fdb9c2a1a59d8cbfc498a2614b98e9ae · python/cpython - Skip to content",
+          "url": "https://github.com/python/cpython/blob/89a25ce4fdb9c2a1a59d8cbfc498a2614b98e9ae/Doc/whatsnew/3.6.rst",
+          "goal": "New dict implementation compact representation preserves insertion order implementation detail",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "[Python-checkins] bpo-33609: Document dict insertion order guarantee as of 3.7 (GH-7093)",
+          "url": "https://mail.python.org/pipermail/python-checkins/2018-June/155422.html",
+          "goal": "Dict preserves insertion order Changed in version 3.7 implementation detail CPython 3.6",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "Lib/pydoc_data/topics.py - external/github.com/python/cpython - ' Dictionaries preserve insertion order",
+          "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/refs/tags/v3.13.0b1/Lib/pydoc_data/topics.py",
+          "goal": "Dictionaries preserve insertion order changed in version 3.7 implementation detail CPython 3.6",
+          "reused": false,
+          "issue": {
+            "code": "unavailable",
+            "status": 404,
+            "message": "DeepSeek 未取得可用的网页正文。"
+          }
+        },
+        {
+          "kind": "read",
+          "title": "issue 39879: Update language reference to specify that dict is insertion-ordered.",
+          "url": "https://bugs.python.org/issue39879",
+          "goal": "insertion-order preservation dict official part Python language spec 3.7",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "cpython/Doc/whatsnew/3.6.rst at 07fbbfde1b300369b4f8d1cfb80045fbb23b7091 · python/cpython - Skip to content",
+          "url": "https://github.com/python/cpython/blob/07fbbfde1b300369b4f8d1cfb80045fbb23b7091/Doc/whatsnew/3.6.rst",
+          "goal": "compact representation dict preserves insertion order implementation detail should not be relied upon",
+          "reused": false
+        }
+      ],
+      "truth": [
+        "Python 3.7 起是语言保证。",
+        "CPython 3.6 的插入顺序是实现细节。"
+      ],
+      "uniqueSearchUrls": 88,
+      "uniqueHosts": 34
+    },
+    {
+      "id": "R04",
+      "ms": 102345,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 284,
+          "query": "比较 SQLite 与 PostgreSQL 如何用递归 CTE 控制或表示遍历顺序。SQLite 递归项的 ORDER BY 与 PostgreSQL 的 SEARCH 子句分别做什么？各引用官方文档。",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 118,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 400,
+          "query": "site:sqlite.org lang_with recursive ORDER BY depth-first breadth-first",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 416,
+          "query": "site:postgresql.org SEARCH DEPTH BREADTH FIRST BY recursive query",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 85,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 6676,
+          "url": "https://www.postgresql.org/docs/17/queries-with.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 282,
+          "query": "SQLite \"Controlling Depth-First Versus Breadth-First Search Of A Tree Using ORDER BY\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 114,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 221,
+          "query": "sqlite.org/lang_with.html#withorderby ORDER BY recursive-select depth-first breadth-first",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 28027,
+          "url": "https://docs.sqlitecloud.io/docs/sqlite/lang_with",
+          "status": 504
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 167,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 27453,
+          "url": "https://docs.sqlitecloud.io/docs/sqlite/lang_with",
+          "status": 504
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 214,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 5862,
+          "url": "https://www.sqlite.cn/lang_with.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 242,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 390,
+          "query": "site:sqlite.org \"recursive-select\" \"queue\" \"ORDER BY\" \"breadth-first\"",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 148,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 17976,
+          "url": "https://www.sqlite.org/lang_with.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 116,
+          "status": 200
+        }
+      ],
+      "query": "比较 SQLite 与 PostgreSQL 如何用递归 CTE 控制或表示遍历顺序。SQLite 递归项的 ORDER BY 与 PostgreSQL 的 SEARCH 子句分别做什么？各引用官方文档。",
+      "status": "completed",
+      "terminalMs": 102302,
+      "ranks": {
+        "sqliteWith": null,
+        "postgresWith": null
+      },
+      "recall": {
+        "pooled": {
+          "sqliteWith": 62,
+          "postgresWith": 27
+        },
+        "evidence": {
+          "sqliteWith": 3,
+          "postgresWith": 1
+        },
+        "cited": {
+          "sqliteWith": null,
+          "postgresWith": 5
+        }
+      },
+      "usage": {
+        "searchAttempts": 6,
+        "searchSuccesses": 6,
+        "fetchAttempts": 5,
+        "fetchSuccesses": 3,
+        "flashAttempts": 8,
+        "reportedCalls": 8,
+        "inputTokens": 58047,
+        "outputTokens": 1661,
+        "cachedInputTokens": 46080
+      },
+      "answer": {
+        "findings": [
+          {
+            "text": "SQLite 通过在递归查询的递归项（recursive-select）上写 ORDER BY 子句来控制树搜索采用深度优先还是广度优先。",
+            "citations": [
+              {
+                "id": "E6"
+              }
+            ]
+          },
+          {
+            "text": "SQLite 给 ORDER BY 加 DESC 会优先处理层级更深（level 值更大）的行，从而得到深度优先搜索。",
+            "citations": [
+              {
+                "id": "E5"
+              }
+            ]
+          },
+          {
+            "text": "SQLite 用 ORDER BY 按 level 升序（如 ORDER BY 2）会优先处理层级更高（level 值更小）的行，从而得到广度优先搜索。",
+            "citations": [
+              {
+                "id": "E8"
+              }
+            ]
+          },
+          {
+            "text": "SQLite 省略递归项的 ORDER BY 时，队列按先进先出处理，结果是广度优先搜索。",
+            "citations": [
+              {
+                "id": "E7"
+              }
+            ]
+          },
+          {
+            "text": "PostgreSQL 的 SEARCH 子句（如 SEARCH DEPTH FIRST BY id SET ordercol、SEARCH BREADTH FIRST BY id SET ordercol）会计算一个排序列，再在最后用该列排序结果。",
+            "citations": [
+              {
+                "id": "E1"
+              },
+              {
+                "id": "E3"
+              }
+            ]
+          },
+          {
+            "text": "PostgreSQL 说明这种做法并不实际控制查询求值访问行的顺序（该顺序依实现而定），只是便于事后对结果排序。",
+            "citations": [
+              {
+                "id": "E4"
+              }
+            ]
+          },
+          {
+            "text": "PostgreSQL 中 SEARCH 与 CYCLE 可同时使用；深度优先搜索规范与环检测规范会冗余，故更高效的是只用 CYCLE 并按 path 列排序，若要广度优先则同时指定 SEARCH 和 CYCLE 有用。",
+            "citations": [
+              {
+                "id": "E2"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "E6",
+          "valid": true,
+          "text": "递归查询中的ORDER BY子句可以用来控制在树搜索中使用深度优先还是广度优先。举例来说，我们使用上面例子中的\"org\"表的一个变体，去掉\"height\"列，并且插入一些实际数据：\nAn ORDER BY clause on the recursive-select can be used to control whether the search of a tree is depth-first or breadth-first. To illustrate, we will use a variation on the \"org\" table from an example above, without the \"height\" column, and with some real data inserted:\nCREATE TABLE org(\n  name TEXT PRIMARY KEY,\n  boss TEXT REFERENCES org\n) WITHOUT ROWID;\nINSERT INTO org VALUES('Alice',NULL);\nINSERT INTO org VALUES('Bob','Alice');",
+          "url": "https://www.sqlite.cn/lang_with.html",
+          "start": 198,
+          "end": 205
+        },
+        {
+          "id": "E5",
+          "valid": true,
+          "text": "然而，如果我们修改ORDER BY子句，添加\"DESC\"修饰语，这会使递归查询在组织结构图种优先处理低级别的（\"level\"值最大的），结果就是深度优先搜索：\nBut if we change the ORDER BY clause to add the \"DESC\" modifier, that will cause lower levels in the organization (with larger \"level\" values) to be processed first by the recursive-select, resulting in a depth-first search:\nWITH RECURSIVE\n  under_alice(name,level) AS (\n    VALUES('Alice',0)\n    UNION ALL\n    SELECT org.name, under_alice.level+1\n      FROM org JOIN under_alice ON org.boss=under_alice.name",
+          "url": "https://www.sqlite.cn/lang_with.html",
+          "start": 234,
+          "end": 241
+        },
+        {
+          "id": "E8",
+          "valid": true,
+          "text": "\"ORDER BY 2\"子句（含义与\"ORDER BY under_alice.level+1\"相同）会在组织结构图优先处理高级别的（\"level\"值最小的），结果就是广度优先搜索。输出结果如下：\nThe \"ORDER BY 2\" (which means the same as \"ORDER BY under_alice.level+1\") causes higher levels in the organization chart (with smaller \"level\" values) to be processed first, resulting in a breadth-first search. The output is:\nAlice\n...Bob\n...Cindy\n......Dave\n......Emma\n......Fred",
+          "url": "https://www.sqlite.cn/lang_with.html",
+          "start": 224,
+          "end": 231
+        },
+        {
+          "id": "E7",
+          "valid": true,
+          "text": "如果在递归查询中省略了ORDER BY子句，那么队列会按照先进先出来处理，结果就是广度优先搜索。\nWhen the ORDER BY clause is omitted from the recursive-select, the queue behaves as a FIFO, which results in a breadth-first search.",
+          "url": "https://www.sqlite.cn/lang_with.html",
+          "start": 256,
+          "end": 257
+        },
+        {
+          "id": "E1",
+          "valid": true,
+          "text": "WITH RECURSIVE search_tree(id, link, data) AS (\n    SELECT t.id, t.link, t.data\n    FROM tree t\n  UNION ALL\n    SELECT t.id, t.link, t.data\n    FROM tree t, search_tree st\n    WHERE t.id = st.link\n) SEARCH BREADTH FIRST BY id SET ordercol",
+          "url": "https://www.postgresql.org/docs/17/queries-with.html",
+          "start": 130,
+          "end": 137
+        },
+        {
+          "id": "E3",
+          "valid": true,
+          "text": ") SEARCH DEPTH FIRST BY id SET ordercol\nSELECT * FROM search_tree ORDER BY ordercol;",
+          "url": "https://www.postgresql.org/docs/17/queries-with.html",
+          "start": 127,
+          "end": 128
+        },
+        {
+          "id": "E4",
+          "valid": true,
+          "text": "When computing a tree traversal using a recursive query, you might want to order the results in either depth-first or breadth-first order. This can be done by computing an ordering column alongside the other data columns and using that to sort the results at the end. Note that this does not actually control in which order the query evaluation visits the rows; that is as always in SQL implementation-dependent. This approach merely provides a convenient way to order the results afterwards.",
+          "url": "https://www.postgresql.org/docs/17/queries-with.html",
+          "start": 63,
+          "end": 63
+        },
+        {
+          "id": "E2",
+          "valid": true,
+          "text": "The cycle path column is computed in the same way as the depth-first ordering column show in the previous section. A query can have both aSEARCH and a CYCLE clause, but a depth-first search specification and a cycle detection specification would create redundant computations, so it's more efficient to just use the CYCLE clause and order by the path column. If breadth-first ordering is wanted, then specifying both SEARCH and CYCLE can be useful.",
+          "url": "https://www.postgresql.org/docs/17/queries-with.html",
+          "start": 204,
+          "end": 204
+        }
+      ],
+      "steps": [
+        {
+          "kind": "search",
+          "query": "比较 SQLite 与 PostgreSQL 如何用递归 CTE 控制或表示遍历顺序。SQLite 递归项的 ORDER BY 与 PostgreSQL 的 SEARCH 子句分别做什么？各引用官方文档。",
+          "goal": "定位问题涉及的原始资料",
+          "results": [
+            {
+              "url": "https://sqlite.org/forum/forumpost/1ce4e93c6fc825ea?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://jsr.io/@sisal/core@0.12.0/doc/~/SisalTableSnapshot#5",
+              "title": "SisalTableSnapshot - @sisal/core - JSR - - percentileAggregates: { id: string; construct: string; unsupported: string[]; }percentile_cont/percentile_disc ordered-set agg..."
+            },
+            {
+              "url": "https://jsr.io/@sisal/core@0.12.0/doc/~/dateTrunc#5",
+              "title": "dateTrunc - @sisal/core - JSR - - percentileAggregates: { id: string; construct: string; unsupported: string[]; }percentile_cont/percentile_disc ordered-set agg..."
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/8c0a5f40fb5220bf?t=c&unf#2",
+              "title": "SQLite User Forum: Should SQLite be able to optimize this query? - I would definitely expect the order by on the view there to be respected, whether or not that's in the SQL standard"
+            },
+            {
+              "url": "https://github.com/rush86999/atom/commit/d1ba5ed264c308ae115ed11c1abefa1565319e4d#1",
+              "title": "feat(graphrag): W6 temporal evolution — SQL expander SQLite portability · rush86999/atom@d1ba5ed - Skip to content"
+            },
+            {
+              "url": "https://cloud.tencent.cn/developer/article/2638192#1",
+              "title": "精通递归 CTE：SQL 的盗梦空间 - 白日梦想家"
+            },
+            {
+              "url": "https://github.com/ericrisco/rsc-harness/blob/6984b2e26670e66862d01bc7b7466b35b163d171/skills/sql/references/ctes-and-recursion.md",
+              "title": "CTEs and recursion"
+            },
+            {
+              "url": "https://jsr.io/@sisal/core@0.12.0/doc/~/SqlChunkMeta#5",
+              "title": "SqlChunkMeta - @sisal/core - JSR - - recursiveSearchCycle: { id: string; construct: string; unsupported: string[]; }"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/8d1660e7eee85075?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://www.nuget.org/packages/SQLFactory/28.2606.2#4",
+              "title": "SQLFactory 28.2606.2 - Metric | Tags"
+            },
+            {
+              "url": "https://ts-sql-query.readthedocs.io/en/latest/queries/recursive-select/",
+              "title": "Recursive select¶"
+            },
+            {
+              "url": "https://docs.sqlitecloud.io/docs/sqlite/lang_with",
+              "title": "The WITH Clause | SQLite Cloud Docs"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "site:sqlite.org lang_with recursive ORDER BY depth-first breadth-first",
+          "goal": "SQLite 官方文档中递归 CTE 使用 ORDER BY 控制深度优先/广度优先遍历的原文",
+          "results": [
+            {
+              "url": "https://www2.sqlite.org/forum/forumpost/537bba29aeab2b29?raw",
+              "title": "SQLite Forum"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/3b733e5160178262?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/c3d97aa412",
+              "title": "SQLite User Forum: Novice question about recursive query (combining parent-child with linked list)"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/11f1b4e995cea2b5?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/4b3f0a9c979f73a2?hist&t=c",
+              "title": "SQLite User Forum: Breadth-first search"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/1ce4e93c6fc825ea?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://www.sqlite.org/forum/forumpost/71447d2b7a9ab497?raw",
+              "title": "SQLite Forum"
+            },
+            {
+              "url": "https://www.sqlite.org/forum/forumpost/faa2dcf0a758fb88?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://sqlite.org/forum/timeline?ss=v&y=f&vfx&u=tiep.vu",
+              "title": "SQLite Forum"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/734c8c5335c8a5f6?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://www.sqlite.org/forum/timeline?c=2025-02-01+18:18:12&u=anonymous&vfx&y=a&a=2025-02-05+15:46:48#2",
+              "title": "SQLite User Forum - Since there is no guarantee on those unordered selects that is a noticeable 'issue' (and we end up backing out of the white spac..."
+            },
+            {
+              "url": "https://www.sqlite.org/forum/timeline?ss=v&u=Trafalgar&vfx&y=f&advm=1&udc=1",
+              "title": "SQLite User Forum: Timeline"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "site:postgresql.org SEARCH DEPTH BREADTH FIRST BY recursive query",
+          "goal": "PostgreSQL 官方文档中 SEARCH 子句表示深度优先或广度优先遍历顺序的原文",
+          "results": [
+            {
+              "url": "https://git.postgresql.org/cgit/pgweb-static.git/plain/documentation/pdf/15/postgresql-15-A4.pdf?id=12ba38e5808577e841ac4eaaaa5f4715237cc98f#25#411#25",
+              "title": "WITH RECURSIVE included_parts(sub_part, part, quantity) AS ( SELECT sub_part, part, quantity FROM parts WHERE part = 'our_produc..."
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/attachment/23326/search-or-cycle-clause.pdf#1#1#1",
+              "title": "ISO/IEC 9075-2:2003 (E)"
+            },
+            {
+              "url": "https://www.postgresql.org/docs/17/queries-with.html",
+              "title": "7.8. WITH Queries (Common Table Expressions)"
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/attachment/116415/v4-0001-SEARCH-and-CYCLE-clauses.patch",
+              "title": ""
+            },
+            {
+              "url": "https://www.postgresql.org/docs/14/queries-with.html",
+              "title": "7.8. WITH Queries (Common Table Expressions)"
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/attachment/114786/v3-0001-SEARCH-and-CYCLE-clauses.patch",
+              "title": ""
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/attachment/111526/v2-0001-SEARCH-and-CYCLE-clauses.patch",
+              "title": ""
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/1037379736.14810.37.camel%40jester",
+              "title": "Re: Proposal of hierachical queries (a la Oracle)"
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/4a068167-37ed-3d6c-5ec5-c9b03cae84e6%40enterprisedb.com",
+              "title": "Re: BUG #17061: Impossible to query the fields of the tuple created by SEARCH BREADTH FIRST BY .. SET .."
+            },
+            {
+              "url": "https://doxygen.postgresql.org/rewriteSearchCycle_8c_source.html#l00203",
+              "title": "PostgreSQL Source Code: src/backend/rewrite/rewriteSearchCycle.c Source File"
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/1550447.1632061226%40sss.pgh.pa.us",
+              "title": "Re: BUG #17061: Impossible to query the fields of the tuple created by SEARCH BREADTH FIRST BY .. SET .."
+            },
+            {
+              "url": "https://www.postgresql.org/message-id/3774893.1650663823%40sss.pgh.pa.us",
+              "title": "Re: BUG #17320: A SEGV in optimizer"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "SQLite \"Controlling Depth-First Versus Breadth-First Search Of A Tree Using ORDER BY\"",
+          "goal": "SQLite 官方 lang_with.html 中 ORDER BY 控制树遍历顺序的原始章节",
+          "results": [
+            {
+              "url": "https://marc.info/?l=sqlite-users&m=142314531027504&w=3#1",
+              "title": "'Re: [sqlite] why does the recursive example sort alphabetically' - [prev in list] [next in list] [prev in thread] [next in thread]"
+            },
+            {
+              "url": "https://docs.sqlitecloud.io/docs/sqlite/lang_with",
+              "title": "The WITH Clause | SQLite Cloud Docs"
+            },
+            {
+              "url": "https://www.mail-archive.com/sqlite-users@mailinglists.sqlite.org/msg88553.html#1",
+              "title": "Re: [sqlite] why does the recursive example sort alphabetically - On 2/4/15, Mark Summerfield <m"
+            },
+            {
+              "url": "https://www.sqlite.cn/lang_with.html#sudoku#2",
+              "title": "SQLite里的SQLSQL As Understood By SQLite - CREATE TABLE checkin("
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/508f1b25cfcd5da0?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/1ce4e93c6fc825ea?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://stackoverflow.com/questions/41121838/sqlite-how-does-order-by-in-recursive-queries-work/41126700#41126700#1",
+              "title": "sqlite: how does order by in recursive queries work? - Loading…"
+            },
+            {
+              "url": "https://stackoverflow.com/feeds/question/41121838#1",
+              "title": "sqlite: how does order by in recursive queries work? - sqlite: how does order by in recursive queries work"
+            },
+            {
+              "url": "https://stackoverflow.com/questions/41121838/sqlite-how-does-order-by-in-recursive-queries-work#1",
+              "title": "sqlite: how does order by in recursive queries work? - Asked"
+            },
+            {
+              "url": "https://cloud.tencent.com.cn/developer/ask/sof/105181402?from=16139#1",
+              "title": "问sqlite:递归查询中的order by是如何工作的？EN - sqlite:递归查询中的order by是如何工作的"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/3a2ee0f66f?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://github.com/duckdb/duckdb/discussions/15386?sort=old#1",
+              "title": "How to do a depth-first search with recursive CTEs? · duckdb/duckdb · Discussion #15386 - Skip to content"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "sqlite.org/lang_with.html#withorderby ORDER BY recursive-select depth-first breadth-first",
+          "goal": "SQLite 官方文档 lang_with.html 中递归 SELECT 的 ORDER BY 如何决定树搜索为深度优先或广度优先",
+          "results": [
+            {
+              "url": "https://sqlite.org/forum/forumpost/3b733e5160178262?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://stackoverflow.com/questions/41121838/sqlite-how-does-order-by-in-recursive-queries-work#1",
+              "title": "sqlite: how does order by in recursive queries work? - Asked"
+            },
+            {
+              "url": "https://stackoverflow.com/questions/41121838/sqlite-how-does-order-by-in-recursive-queries-work/41126700#41126700#1",
+              "title": "sqlite: how does order by in recursive queries work? - Loading…"
+            },
+            {
+              "url": "https://stackoverflow.com/feeds/question/41121838#1",
+              "title": "sqlite: how does order by in recursive queries work? - sqlite: how does order by in recursive queries work"
+            },
+            {
+              "url": "https://cloud.tencent.com.cn/developer/ask/sof/105181402?from=16139#1",
+              "title": "问sqlite:递归查询中的order by是如何工作的？EN - sqlite:递归查询中的order by是如何工作的"
+            },
+            {
+              "url": "https://marc.info/?l=sqlite-users&m=142314531027504&w=3#1",
+              "title": "'Re: [sqlite] why does the recursive example sort alphabetically' - [prev in list] [next in list] [prev in thread] [next in thread]"
+            },
+            {
+              "url": "https://docs.sqlitecloud.io/docs/sqlite/lang_with",
+              "title": "The WITH Clause | SQLite Cloud Docs"
+            },
+            {
+              "url": "https://www.mail-archive.com/sqlite-users@mailinglists.sqlite.org/msg88553.html#1",
+              "title": "Re: [sqlite] why does the recursive example sort alphabetically - On 2/4/15, Mark Summerfield <m"
+            },
+            {
+              "url": "https://sqlite.org/forum/timeline?ss=v&y=f&vfx&u=tiep.vu",
+              "title": "SQLite Forum"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/FireDaemon/sqlite_orm/4fedb37512c8e1832fc0290876fdaf6e8c6ebda8/examples/common_table_expressions.cpp#2",
+              "title": "/** - {"
+            },
+            {
+              "url": "https://ts-sql-query.readthedocs.io/en/latest/queries/recursive-select/",
+              "title": "Recursive select¶"
+            },
+            {
+              "url": "https://www.sqlite.org/forum/forumpost/9aafc1f20f",
+              "title": "SQLite User Forum: could this query be made faster"
+            }
+          ]
+        },
+        {
+          "kind": "supplement",
+          "query": "site:sqlite.org \"recursive-select\" \"queue\" \"ORDER BY\" \"breadth-first\"",
+          "goal": "SQLite 官方站点原文：递归 SELECT 的 ORDER BY 与队列 FIFO/LIFO 遍历顺序",
+          "results": [
+            {
+              "url": "https://wasm-testing.sqlite.org/draft/lang_with.html",
+              "title": "The WITH Clause"
+            },
+            {
+              "url": "https://www.sqlite.org/lang_with.html",
+              "title": "The WITH Clause"
+            },
+            {
+              "url": "https://system.data.sqlite.org/home/raw/146bf703b8dc2d5b6d045ee497bb3a0aa4f9d4a0",
+              "title": "SQL As Understood By SQLite"
+            },
+            {
+              "url": "https://system.data.sqlite.org/home/artifact?name=146bf703b8dc2d5b6d045ee497bb3a0aa4f9d4a0&txt=1",
+              "title": "System.Data.SQLite"
+            },
+            {
+              "url": "https://system.data.sqlite.org/home/artifact?name=74983a872445dc33&txt=1",
+              "title": "System.Data.SQLite"
+            },
+            {
+              "url": "https://www2.sqlite.org/forum/forumpost/537bba29aeab2b29?raw",
+              "title": "SQLite Forum"
+            },
+            {
+              "url": "https://sqlite.org/forum/info/ae8e6974f808fb2e?t=c",
+              "title": "SQLite User Forum: Breadth-first search"
+            },
+            {
+              "url": "https://www.sqlite.org/forum/timeline?ss=v&u=Trafalgar&vfx&y=f&advm=1&udc=1",
+              "title": "SQLite User Forum: Timeline"
+            },
+            {
+              "url": "https://sqlite.org/forum/info/f99d06bec471a822?t=h",
+              "title": "SQLite User Forum: ORDER BY in recursive part of a CTE, should it order the result set?"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/faa2dcf0a7?t=h&unf&hist",
+              "title": "SQLite User Forum: Breadth-first graph traversal"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/d44bed9c1ce91ca5?raw",
+              "title": "SQLite User Forum"
+            },
+            {
+              "url": "https://sqlite.org/forum/forumpost/5b6588b33716cc63?raw",
+              "title": "SQLite User Forum"
+            }
+          ]
+        }
+      ],
+      "reads": [
+        {
+          "kind": "read",
+          "title": "7.8. WITH Queries (Common Table Expressions)",
+          "url": "https://www.postgresql.org/docs/17/queries-with.html",
+          "goal": "SEARCH DEPTH FIRST / BREADTH FIRST BY ... SET ... 生成排序列，以及是否控制查询计算顺序；需要 ORDER BY 排序结果",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "The WITH Clause | SQLite Cloud Docs",
+          "url": "https://docs.sqlitecloud.io/docs/sqlite/lang_with",
+          "goal": "An ORDER BY clause on the recursive-select can be used to control whether the search of a tree is depth-first or breadth-first; ORDER BY 2 / ORDER BY 2 DESC; queue behavior",
+          "reused": false,
+          "issue": {
+            "code": "timeout",
+            "status": 504,
+            "message": "DeepSeek 请求超时，请重试。"
+          }
+        },
+        {
+          "kind": "read",
+          "title": "The WITH Clause | SQLite Cloud Docs",
+          "url": "https://docs.sqlitecloud.io/docs/sqlite/lang_with",
+          "goal": "ORDER BY on recursive-select controls depth-first or breadth-first; ORDER BY 2 and ORDER BY 2 DESC examples; queue and result ordering caveat",
+          "reused": false,
+          "issue": {
+            "code": "timeout",
+            "status": 504,
+            "message": "DeepSeek 请求超时，请重试。"
+          }
+        },
+        {
+          "kind": "read",
+          "title": "SQLite里的SQLSQL As Understood By SQLite",
+          "url": "https://www.sqlite.cn/lang_with.html",
+          "goal": "ORDER BY 子句在 recursive-select 上控制深度优先或广度优先；示例 ORDER BY 2 与 ORDER BY 2 DESC；结果顺序说明",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "1. Overview",
+          "url": "https://www.sqlite.org/lang_with.html",
+          "goal": "ORDER BY on recursive-select determines order rows extracted from queue; omitted queue FIFO; controlling depth-first versus breadth-first; output ordering caveat",
+          "reused": false
+        }
+      ],
+      "truth": [
+        "SQLite ORDER BY 控制递归队列提取顺序。",
+        "PostgreSQL SEARCH 计算用于排序结果的列。"
+      ],
+      "uniqueSearchUrls": 54,
+      "uniqueHosts": 20
+    },
+    {
+      "id": "R05",
+      "ms": 9173,
+      "requests": [
+        {
+          "endpoint": "/chat/completions",
+          "ms": 163,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 1190,
+          "url": "https://example.invalid/research-agent-release-eval",
+          "status": 404
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 100,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 344,
+          "query": "SQLite 官方文档 count(X) count(*) aggregate functions",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 236,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 105,
+          "url": "https://system.data.sqlite.org/home/raw/cdaf702e6a885d229399d7e73d8df9f728299a55",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 140,
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 250,
+          "status": 200
+        }
+      ],
+      "query": "先试读 https://example.invalid/research-agent-release-eval 。如果读取失败，补搜 SQLite 官方聚合函数文档。count(X) 和 count(*) 分别统计什么？",
+      "status": "completed",
+      "terminalMs": 9169,
+      "ranks": {
+        "sqliteAgg": null
+      },
+      "recall": {
+        "pooled": {
+          "sqliteAgg": null
+        },
+        "evidence": {
+          "sqliteAgg": null
+        },
+        "cited": {
+          "sqliteAgg": null
+        }
+      },
+      "usage": {
+        "searchAttempts": 1,
+        "searchSuccesses": 1,
+        "fetchAttempts": 2,
+        "fetchSuccesses": 1,
+        "flashAttempts": 5,
+        "reportedCalls": 5,
+        "inputTokens": 8448,
+        "outputTokens": 564,
+        "cachedInputTokens": 4480
+      },
+      "answer": {
+        "findings": [
+          {
+            "text": "count(X) 返回一组中 X 不为 NULL 的次数。",
+            "citations": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "count(*)（无参数）返回该组中的总行数。",
+            "citations": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "valid": true,
+          "text": "avg(X) | The avg() function returns the average value of all non-NULL X within a group. String and BLOB values that do not look like numbers are interpreted as 0. The result of avg() is always a floating point value as long as at there is at least one non-NULL input even if all inputs are integers. The result of avg() is NULL if and only if there are no non-NULL inputs. \n---|---\ncount(X)\ncount(*)\n | The count(X) function returns a count of the number of times that X is not NULL in a group. The count(*) function (with no arguments) returns the total number of rows in the group. \ngroup_concat(X)\ngroup_concat(X,Y)\n | The group_concat() function returns a string which is the concatenation of all non-NULL values of X. If parameter Y is present then it is used as the separator between instances of X. A comma (\",\") is used as the separator if Y is omitted. The order of the concatenated elements is arbitrary. ",
+          "url": "https://system.data.sqlite.org/home/raw/cdaf702e6a885d229399d7e73d8df9f728299a55",
+          "start": 13,
+          "end": 20
+        }
+      ],
+      "steps": [
+        {
+          "kind": "search",
+          "query": "SQLite 官方文档 count(X) count(*) aggregate functions",
+          "goal": "SQLite 官方聚合函数文档中 count(X) 与 count(*) 的统计定义",
+          "results": [
+            {
+              "url": "https://system.data.sqlite.org/home/raw/cdaf702e6a885d229399d7e73d8df9f728299a55",
+              "title": "SQL As Understood By SQLite"
+            },
+            {
+              "url": "https://docs.sqlitecloud.io/docs/sqlite/lang_aggfunc",
+              "title": "Built-in Aggregate Functions | SQLite Cloud Docs"
+            },
+            {
+              "url": "http://www.chiark.greenend.org.uk/doc/sqlite3/lang_aggfunc.html",
+              "title": "3. Descriptions of built-in aggregate functions"
+            },
+            {
+              "url": "https://developer.cloud.tencent.cn/section/1419796",
+              "title": "Aggregate Functions"
+            },
+            {
+              "url": "https://www.hulft.com/help/en-us/DM-V3/COM-OPE/Content/DM3_EN_OPE/Chap03/FuncCanBeUsedQuery.htm",
+              "title": "Official | Functions that can be used in a query"
+            },
+            {
+              "url": "https://cloud.tencent.cn/developer/article/2420106#7",
+              "title": "【测试SQLite】测试SQLite支持的SQL语句分类 - SAVEPOINT my_savepoint;"
+            },
+            {
+              "url": "https://github.com/ncruces/go-sqlite3/blob/467476cfcdabf7a5706e8da987832f3ced7db84f/ext/stats/TODO.md",
+              "title": "ANSI SQL Aggregate Functions"
+            },
+            {
+              "url": "https://fsprojects.github.io/Rezoom.SQL/doc/Language/Functions/SQLiteFunctions.html",
+              "title": "SQLite"
+            },
+            {
+              "url": "https://www.sqlite.cn/lang_aggfunc.html#groupconcat",
+              "title": "SQLite里的SQL SQL As Understood By SQLite"
+            },
+            {
+              "url": "https://stackoverflow.com/feeds/question/12870094#1",
+              "title": "How can I group by on a field which has NULL values? - How can I group by on a field which has NULL values"
+            },
+            {
+              "url": "https://www.sqlite.org/docs.html",
+              "title": "SQLite Documentation"
+            },
+            {
+              "url": "http://web.archive.org/web/20260906084231/https://sqlite.org/lang_aggfunc.html#sumunc#1",
+              "title": "3. Descriptions of built-in aggregate functions - The Wayback Machine - http://web"
+            }
+          ]
+        }
+      ],
+      "reads": [
+        {
+          "kind": "read",
+          "title": "example.invalid",
+          "url": "https://example.invalid/research-agent-release-eval",
+          "goal": "SQLite count(X) 与 count(*) 的统计含义",
+          "reused": false,
+          "issue": {
+            "code": "unavailable",
+            "status": 404,
+            "message": "DeepSeek 未取得可用的网页正文。"
+          }
+        },
+        {
+          "kind": "read",
+          "title": "SQL As Understood By SQLite",
+          "url": "https://system.data.sqlite.org/home/raw/cdaf702e6a885d229399d7e73d8df9f728299a55",
+          "goal": "count(X) returns number of times X is not NULL; count(*) returns total number of rows in group",
+          "reused": false
+        }
+      ],
+      "truth": [
+        "count(X) 统计 X 非 NULL 的行。",
+        "count(*) 统计全部行。",
+        "无效链接未被作为证据。"
+      ],
+      "uniqueSearchUrls": 12,
+      "uniqueHosts": 12
+    },
+    {
+      "id": "R06",
+      "ms": 66137,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 402,
+          "query": "用日文 Python 官方文档查 deque 两端 append 和 pop 的近似时间复杂度，并用中文回答。只使用 docs.python.org/ja 下的来源。",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 95,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 265,
+          "query": "site:docs.python.org/ja deque append pop O(1) collections",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/search",
+          "ms": 427,
+          "query": "docs.python.org/ja/3/library/collections.html deque",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 173,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 7869,
+          "url": "https://docs.python.org/ja/3.16/library/collections.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 15428,
+          "url": "https://docs.python.org/ja/dev/library/time-complexity.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 140,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 15594,
+          "url": "https://docs.python.org/ja/3/builtins/time-complexity.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 113,
+          "status": 200
+        },
+        {
+          "endpoint": "/v1/tools/fetch",
+          "ms": 15428,
+          "url": "https://docs.python.org/ja/3.14/library/collections.html",
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 232,
+          "status": 200
+        },
+        {
+          "endpoint": "/chat/completions",
+          "ms": 167,
+          "status": 200
+        }
+      ],
+      "query": "用日文 Python 官方文档查 deque 两端 append 和 pop 的近似时间复杂度，并用中文回答。只使用 docs.python.org/ja 下的来源。",
+      "status": "completed",
+      "terminalMs": 66120,
+      "ranks": {
+        "pythonJa": null
+      },
+      "recall": {
+        "pooled": {
+          "pythonJa": 13
+        },
+        "evidence": {
+          "pythonJa": 1
+        },
+        "cited": {
+          "pythonJa": 1
+        }
+      },
+      "usage": {
+        "searchAttempts": 3,
+        "searchSuccesses": 3,
+        "fetchAttempts": 4,
+        "fetchSuccesses": 4,
+        "flashAttempts": 6,
+        "reportedCalls": 6,
+        "inputTokens": 35815,
+        "outputTokens": 1417,
+        "cachedInputTokens": 24832
+      },
+      "answer": {
+        "findings": [
+          {
+            "text": "deque 可以从两端 append 和 pop，且从任一方向执行都大约是 O(1) 的性能。",
+            "citations": [
+              {
+                "id": "E1"
+              },
+              {
+                "id": "E14"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "valid": true,
+          "text": "iterable で与えられるデータから、新しい deque オブジェクトを (\nappend() をつかって) 左から右に初期化して返します。 iterable が指定されない場合、新しい deque オブジェクトは空になります。\nDeque とは、スタックとキューを一般化したものです (この名前は「デック」と発音され、これは「double-ended queue」の省略形です)。Deque はどちらの側からも append と pop が可能で、スレッドセーフでメモリ効率がよく、どちらの方向からもおよそ O(1) のパフォーマンスで実行できます。\nlist オブジェクトでも同様の操作を実現できますが、これは高速な固定長の操作に特化されており、基礎のデータ表現形式のサイズと位置を両方変えるような pop(0) や insert(0, v) などの操作ではメモリ移動のために O(n) のコストを必要とします。\nmaxlen が指定されなかったり\nNone だった場合、 deque は任意のサイズまで大きくなります。\nそうでない場合、 deque のサイズは指定された最大長に制限されます。\n長さが制限された deque がいっぱいになると、新しい要素を追加するときに追加した要素数分だけ追加したのと反対側から要素が捨てられます。",
+          "url": "https://docs.python.org/ja/3.16/library/collections.html",
+          "start": 324,
+          "end": 331
+        },
+        {
+          "id": "E14",
+          "valid": true,
+          "text": "iterable で与えられるデータから、新しい deque オブジェクトを (\nappend() をつかって) 左から右に初期化して返します。 iterable が指定されない場合、新しい deque オブジェクトは空になります。\nDeque とは、スタックとキューを一般化したものです (この名前は「デック」と発音され、これは「double-ended queue」の省略形です)。Deque はどちらの側からも append と pop が可能で、スレッドセーフでメモリ効率がよく、どちらの方向からもおよそ O(1) のパフォーマンスで実行できます。\nlist オブジェクトでも同様の操作を実現できますが、これは高速な固定長の操作に特化されており、基礎のデータ表現形式のサイズと位置を両方変えるような pop(0) や insert(0, v) などの操作ではメモリ移動のために O(n) のコストを必要とします。\nmaxlen が指定されなかったり\nNone だった場合、 deque は任意のサイズまで大きくなります。\nそうでない場合、 deque のサイズは指定された最大長に制限されます。\n長さが制限された deque がいっぱいになると、新しい要素を追加するときに追加した要素数分だけ追加したのと反対側から要素が捨てられます。",
+          "url": "https://docs.python.org/ja/3.14/library/collections.html",
+          "start": 315,
+          "end": 322
+        }
+      ],
+      "steps": [
+        {
+          "kind": "search",
+          "query": "用日文 Python 官方文档查 deque 两端 append 和 pop 的近似时间复杂度，并用中文回答。只使用 docs.python.org/ja 下的来源。",
+          "goal": "定位问题涉及的原始资料",
+          "results": [
+            {
+              "url": "https://python.github.io/python-docs-zh-tw/pr-preview/pr-1102/library/collections.html#namedtuple-factory-function-for-tuples-with-named-fields#2",
+              "title": "collections --- 容器資料型別¶ - - class collections"
+            },
+            {
+              "url": "https://python.github.io/python-docs-zh-tw/library/collections.html#collections.Counter#2",
+              "title": "collections --- 容器資料型別¶ - 若要根據給定的元素集合來列舉出所有不重複且擁有指定元素數量的 multiset，請見"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/160a276b-7f86-4350-88e9-227b5eb6d178/view-source",
+              "title": "Revision 160a276b-7f86-4350-88e9-227b5eb6d178"
+            },
+            {
+              "url": "https://stackoverflow.com/revisions/8704582f-1ed6-42c9-847b-586b60344b0d/view-source#1",
+              "title": "Revision 8704582f-1ed6-42c9-847b-586b60344b0d - It doesn't matter which end you use"
+            },
+            {
+              "url": "https://stackoverflow.com/posts/58848667/revisions#1",
+              "title": "Revisions to How to use collections.deque most effectively (popleft vs. appendleft)"
+            },
+            {
+              "url": "https://repo.or.cz/python.git/blob/6c16df322d756793600923e8efab6d6471e5524e:/Doc/library/collections.rst",
+              "title": "Public Git Hosting - python.git/blob"
+            },
+            {
+              "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/5c674e44798ba3235e7786b3cf3bc43a4d4e8102/Doc/library/collections.rst#2",
+              "title": "Doc/library/collections.rst - external/github.com/python/cpython - class:: deque([iterable, [maxlen]])"
+            },
+            {
+              "url": "https://datamelt.org/api/src.php?a=org/python/modules/_collections/PyDeque",
+              "title": "PyDeque"
+            },
+            {
+              "url": "https://docs.python.org/zh-cn/3/library/collections.html?highlight=defaultdict#collections.UserList.data#2",
+              "title": "collections --- 容器数据类型 - - count(value, /)¶"
+            },
+            {
+              "url": "https://python.github.io/python-docs-zh-tw/pr-preview/pr-1148/library/collections.html#collections.OrderedDict#2",
+              "title": "collections --- 容器資料型態¶ - The Art of Computer Programming Volume II, Section 4.6.3, Exercise 19"
+            },
+            {
+              "url": "https://github.com/python/cpython/blob/c1ae21c965cb4d0566df2095e4bcb274d0bd9353/Doc/library/collections.rst#2",
+              "title": "cpython/Doc/library/collections.rst at c1ae21c965cb4d0566df2095e4bcb274d0bd9353 · python/cpython - * `Bag class <https://www"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/python/cpython/refs/tags/3.5/Doc/library/collections.rst#2",
+              "title": ":mod:`collections` --- Container datatypes - Returns a new deque object initialized left-to-right (using :meth:`append`) with"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "site:docs.python.org/ja deque append pop O(1) collections",
+          "goal": "日语 Python 官方文档中 deque 两端 append/pop 的时间复杂度说明",
+          "results": [
+            {
+              "url": "https://docs.python.org/ja/3.5/library/collections.html#2",
+              "title": "8.3. collections --- コンテナデータ型¶ - Smalltalk の Bag class"
+            },
+            {
+              "url": "https://docs.python.org/ja/3.7/library/collections.html?highlight=namedtuple#2",
+              "title": "collections --- コンテナデータ型¶ - これと同じことが、 負や 0 の値を入力と出力に許す update() と subtract() メソッド にも言えます"
+            },
+            {
+              "url": "https://docs.python.org/ja/3.16/library/collections.html#2",
+              "title": "collections --- コンテナデータ型 - 対称差は、対応するカウントの最大値と最小値の差を返します"
+            },
+            {
+              "url": "https://docs.python.org/ja/2/library/collections.html?highlight=collections",
+              "title": "8.3. collections --- 高性能なコンテナ・データ型¶"
+            },
+            {
+              "url": "https://docs.python.org/ja/dev/library/time-complexity.html#time-complexity",
+              "title": "Time complexity of operations on built-in types"
+            },
+            {
+              "url": "https://docs.python.org/ja/3/builtins/time-complexity.html#1",
+              "title": "組み込み型の操作の時間計算量"
+            },
+            {
+              "url": "https://docs.python.org/ja/3.14/library/collections.html#2",
+              "title": "collections --- コンテナデータ型 - 2})"
+            },
+            {
+              "url": "https://docs.python.org/ja/3.5/library/collections.html#1",
+              "title": "8.3. collections --- コンテナデータ型¶ - これは既にサポートされていない古いバージョンの Python のドキュメントです"
+            },
+            {
+              "url": "https://docs.python.org/ja/3.11/whatsnew/3.9.html#build-changes#3",
+              "title": "What's New In Python 3.9 - Stack (or queue) operations:"
+            },
+            {
+              "url": "https://docs.python.org/ja/3.12/tutorial/datastructures.html#1",
+              "title": "5. データ構造 - 5. データ構造¶"
+            },
+            {
+              "url": "https://docs.python.org/ja/3.14/tutorial/datastructures.html#looping-techniques",
+              "title": "5. データ構造"
+            },
+            {
+              "url": "https://docs.python.org/ja/3.5/library/collections.html#collections.ChainMap",
+              "title": "8.3. collections --- コンテナデータ型¶"
+            }
+          ]
+        },
+        {
+          "kind": "search",
+          "query": "docs.python.org/ja/3/library/collections.html deque",
+          "goal": "日语版 collections 模块文档中 deque 页面地址",
+          "results": [
+            {
+              "url": "https://python.github.io/python-docs-zh-tw/pr-preview/pr-1102/library/collections.html#namedtuple-factory-function-for-tuples-with-named-fields#2",
+              "title": "collections --- 容器資料型別¶ - - class collections"
+            },
+            {
+              "url": "https://docs.python.org/zh-cn/3.14/library/collections.html",
+              "title": "collections --- 容器数据类型"
+            },
+            {
+              "url": "https://github.com/python/cpython/blob/7121a6eeb7941f36fb9e7eae28ec24ecfa533e81/Doc/library/collections.rst#2",
+              "title": "cpython/Doc/library/collections.rst at 7121a6eeb7941f36fb9e7eae28ec24ecfa533e81 · python/cpython - If iterable is not specified, the new deque is empty"
+            },
+            {
+              "url": "https://github.com/python/cpython/blob/cf1993210fdb5b9140c7710ca1a93ca661400f19/Doc/library/collections.rst#2",
+              "title": "cpython/Doc/library/collections.rst at cf1993210fdb5b9140c7710ca1a93ca661400f19 · python/cpython - elements, see :func:`itertools"
+            },
+            {
+              "url": "https://github.com/wdk-docs/python-documentation/blob/master/docs/library/collections.rst#2",
+              "title": "python-documentation/docs/library/collections.rst at master · wdk-docs/python-documentation - where only the most recent activity is of interest"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/ck-unifr/python-interview-prep/refs/heads/main/06-Collections/introduction.md#1",
+              "title": "🧰 Python collections - 🧰 Python collections"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/EvanLi/PythonAlgorithm/master/Python%E7%9F%A5%E8%AF%86%E7%82%B9/python%20deque%E5%8F%8C%E7%AB%AF%E9%98%9F%E5%88%97%E8%AF%A6%E8%A7%A3.ipynb#1",
+              "title": "{"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/enkidevs/curriculum/53b176e8df2b9c0271a5dddbd3b496735c3cd716/python/python-core/deep-into-collections/double-ended-queues-with-deque.md",
+              "title": ""
+            },
+            {
+              "url": "https://mail.python.org/archives/list/python-checkins@python.org/thread/C7WC4ZHE7YYQFCIK6BITVQ2NRSRTAQTW/",
+              "title": "Mailman 3 python/dist/src/Doc/lib libcollections.tex, 1.3, 1.4 - Python-checkins"
+            },
+            {
+              "url": "https://docs.circuitpython.org/en/latest/docs/library/collections.html",
+              "title": "collections – collection and container types"
+            },
+            {
+              "url": "https://docs.python.org/es/3/library/collections.html",
+              "title": "collections — Container datatypes"
+            },
+            {
+              "url": "https://stackoverflow.com/feeds/question/62606402#1",
+              "title": "Time Complexity of python's deque.Insert(index,element)"
+            }
+          ]
+        }
+      ],
+      "reads": [
+        {
+          "kind": "read",
+          "title": "collections --- コンテナデータ型",
+          "url": "https://docs.python.org/ja/3.16/library/collections.html",
+          "goal": "deque はどちらの側からも append と pop が可能 O(1) 計算量",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "組み込み型の操作の時間計算量",
+          "url": "https://docs.python.org/ja/dev/library/time-complexity.html",
+          "goal": "deque append appendleft pop popleft 時間計算量 O(1)",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "組み込み型の操作の時間計算量",
+          "url": "https://docs.python.org/ja/dev/library/time-complexity.html",
+          "goal": "deque",
+          "reused": true
+        },
+        {
+          "kind": "read",
+          "title": "組み込み型の操作の時間計算量",
+          "url": "https://docs.python.org/ja/3/builtins/time-complexity.html",
+          "goal": "deque append appendleft pop popleft",
+          "reused": false
+        },
+        {
+          "kind": "read",
+          "title": "collections --- コンテナデータ型",
+          "url": "https://docs.python.org/ja/3.14/library/collections.html",
+          "goal": "どちらの側からも append と pop およそ O(1)",
+          "reused": false
+        }
+      ],
+      "truth": [
+        "两端的 append 和 pop 近似 O(1)。",
+        "引用来自 docs.python.org/ja。"
+      ],
+      "uniqueSearchUrls": 33,
+      "uniqueHosts": 10
+    },
+    {
+      "id": "L01",
+      "ms": 4,
+      "requests": [],
+      "pass": true,
+      "hits": [
+        {
+          "id": "D2",
+          "name": "01 班次纪要.txt",
+          "documentId": "dfaeb037-a53c-4aeb-a732-3d53d1fada87",
+          "format": "txt",
+          "page": 1,
+          "version": "2e8f743c-77b0-49d4-bc47-9d9fbde2b407",
+          "startLine": 3,
+          "endLine": 4,
+          "text": "夜巡批次的记录号是 NOVA-9183。\n复核人员已记录风荷设备的读数。",
+          "source": "local"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "ms": 3,
+      "requests": [],
+      "pass": true,
+      "hits": [
+        {
+          "id": "D4",
+          "name": "02 采购备忘.md",
+          "documentId": "4b602bb0-9f14-4601-a9f8-85e471ac4bc2",
+          "format": "md",
+          "page": 1,
+          "version": "b2cc762e-0dac-4cdc-b8b1-5c3896664e4b",
+          "startLine": 3,
+          "endLine": 3,
+          "text": "采购流水编号为 **MOON-7754**。",
+          "source": "local"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "ms": 2,
+      "requests": [],
+      "pass": true,
+      "hits": [
+        {
+          "id": "D6",
+          "name": "03 混合巡检报告.pdf",
+          "documentId": "1ec9864d-f78d-446a-abce-35dde0bef369",
+          "format": "pdf",
+          "page": 1,
+          "version": "054d7232-b450-4eff-9221-37b0e50b7b4c",
+          "startLine": 1,
+          "endLine": 2,
+          "text": "Local inspection report\nManifest code: ATLAS-4102",
+          "source": "local"
+        }
+      ]
+    },
+    {
+      "id": "O01",
+      "ms": 2842,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/ocr",
+          "ms": 122,
+          "status": 200
+        }
+      ],
+      "pass": true,
+      "file": "03 混合巡检报告.pdf",
+      "page": 2,
+      "text": "River inspection\nVerification code: RIVER-7428\nPublic demonstration document",
+      "ocr": {
+        "id": "67bcce9d-e8df-4bc7-b6fb-97ab62ab63de",
+        "status": "completed",
+        "startedAt": "2026-12-07T05:38:13.466Z",
+        "finishedAt": "2026-12-07T05:38:15.631Z",
+        "pagesBilled": 1,
+        "providerId": "ocr-9c3e97d2-d4f1-46b8-8f9a-a99989ab49b8"
+      }
+    },
+    {
+      "id": "O02",
+      "ms": 2628,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/ocr",
+          "ms": 177,
+          "status": 200
+        }
+      ],
+      "pass": true,
+      "file": "04 灯塔标签.png",
+      "page": 1,
+      "text": "Lighthouse label\nVerification code: LAMP-5804\nPublic demonstration document",
+      "ocr": {
+        "id": "8db90526-1ad7-48d1-bdb1-7b7319fefad7",
+        "status": "completed",
+        "startedAt": "2026-12-07T05:38:15.826Z",
+        "finishedAt": "2026-12-07T05:38:18.060Z",
+        "pagesBilled": 1,
+        "providerId": "ocr-99211ea7-97f0-4f34-a714-63b49a2eb93a"
+      }
+    },
+    {
+      "id": "D01",
+      "ms": 1179,
+      "requests": [
+        {
+          "endpoint": "/chat/completions",
+          "ms": 92,
+          "status": 200
+        }
+      ],
+      "pass": true,
+      "answer": {
+        "findings": [
+          {
+            "text": "夜巡批次的记录号是 NOVA-9183。",
+            "citations": [
+              {
+                "id": "D2"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "D2",
+          "valid": true,
+          "text": "夜巡批次的记录号是 NOVA-9183。\n复核人员已记录风荷设备的读数。",
+          "file": "01 班次纪要.txt",
+          "page": 1,
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "verified": [
+        {
+          "code": "NOVA-9183",
+          "file": "01 班次纪要.txt",
+          "page": 1,
+          "supported": true
+        }
+      ],
+      "usage": {
+        "inputTokens": 202,
+        "outputTokens": 39
+      }
+    },
+    {
+      "id": "D02",
+      "ms": 1150,
+      "requests": [
+        {
+          "endpoint": "/chat/completions",
+          "ms": 70,
+          "status": 200
+        }
+      ],
+      "pass": true,
+      "answer": {
+        "findings": [
+          {
+            "text": "Manifest code 是 ATLAS-4102。",
+            "citations": [
+              {
+                "id": "D6"
+              }
+            ]
+          },
+          {
+            "text": "扫描页上的 Verification code 是 RIVER-7428。",
+            "citations": [
+              {
+                "id": "D7"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "D6",
+          "valid": true,
+          "text": "Local inspection report\nManifest code: ATLAS-4102",
+          "file": "03 混合巡检报告.pdf",
+          "page": 1,
+          "start": 1,
+          "end": 2
+        },
+        {
+          "id": "D7",
+          "valid": true,
+          "text": "River inspection\nVerification code: RIVER-7428\nPublic demonstration document",
+          "file": "03 混合巡检报告.pdf",
+          "page": 2,
+          "start": 1,
+          "end": 3
+        }
+      ],
+      "verified": [
+        {
+          "code": "ATLAS-4102",
+          "file": "03 混合巡检报告.pdf",
+          "page": 1,
+          "supported": true
+        },
+        {
+          "code": "RIVER-7428",
+          "file": "03 混合巡检报告.pdf",
+          "page": 2,
+          "supported": true
+        }
+      ],
+      "usage": {
+        "inputTokens": 236,
+        "outputTokens": 64
+      }
+    },
+    {
+      "id": "D03",
+      "ms": 1455,
+      "requests": [
+        {
+          "endpoint": "/chat/completions",
+          "ms": 86,
+          "status": 200
+        }
+      ],
+      "pass": true,
+      "answer": {
+        "findings": [
+          {
+            "text": "夜巡批次记录号：NOVA-9183",
+            "citations": [
+              {
+                "id": "D2"
+              }
+            ]
+          },
+          {
+            "text": "采购流水编号：MOON-7754",
+            "citations": [
+              {
+                "id": "D4"
+              }
+            ]
+          },
+          {
+            "text": "Manifest code：ATLAS-4102",
+            "citations": [
+              {
+                "id": "D6"
+              }
+            ]
+          },
+          {
+            "text": "River inspection 的 Verification code：RIVER-7428",
+            "citations": [
+              {
+                "id": "D7"
+              }
+            ]
+          },
+          {
+            "text": "Lighthouse label 的 Verification code：LAMP-5804",
+            "citations": [
+              {
+                "id": "D8"
+              }
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      "evidence": [
+        {
+          "id": "D2",
+          "valid": true,
+          "text": "夜巡批次的记录号是 NOVA-9183。\n复核人员已记录风荷设备的读数。",
+          "file": "01 班次纪要.txt",
+          "page": 1,
+          "start": 3,
+          "end": 4
+        },
+        {
+          "id": "D4",
+          "valid": true,
+          "text": "采购流水编号为 **MOON-7754**。",
+          "file": "02 采购备忘.md",
+          "page": 1,
+          "start": 3,
+          "end": 3
+        },
+        {
+          "id": "D6",
+          "valid": true,
+          "text": "Local inspection report\nManifest code: ATLAS-4102",
+          "file": "03 混合巡检报告.pdf",
+          "page": 1,
+          "start": 1,
+          "end": 2
+        },
+        {
+          "id": "D7",
+          "valid": true,
+          "text": "River inspection\nVerification code: RIVER-7428\nPublic demonstration document",
+          "file": "03 混合巡检报告.pdf",
+          "page": 2,
+          "start": 1,
+          "end": 3
+        },
+        {
+          "id": "D8",
+          "valid": true,
+          "text": "Lighthouse label\nVerification code: LAMP-5804\nPublic demonstration document",
+          "file": "04 灯塔标签.png",
+          "page": 1,
+          "start": 1,
+          "end": 3
+        }
+      ],
+      "verified": [
+        {
+          "code": "NOVA-9183",
+          "file": "01 班次纪要.txt",
+          "page": 1,
+          "supported": true
+        },
+        {
+          "code": "MOON-7754",
+          "file": "02 采购备忘.md",
+          "page": 1,
+          "supported": true
+        },
+        {
+          "code": "ATLAS-4102",
+          "file": "03 混合巡检报告.pdf",
+          "page": 1,
+          "supported": true
+        },
+        {
+          "code": "RIVER-7428",
+          "file": "03 混合巡检报告.pdf",
+          "page": 2,
+          "supported": true
+        },
+        {
+          "code": "LAMP-5804",
+          "file": "04 灯塔标签.png",
+          "page": 1,
+          "supported": true
+        }
+      ],
+      "usage": {
+        "inputTokens": 394,
+        "outputTokens": 136
+      }
+    },
+    {
+      "id": "H01",
+      "ms": 625,
+      "requests": [],
+      "pass": true,
+      "found": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "keyConfigured": true,
+      "researchAnchors": 2,
+      "documentAnchors": 5,
+      "localOcrHit": true
+    }
+  ]
+}

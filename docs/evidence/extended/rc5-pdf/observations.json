@@ -1,0 +1,28 @@
+{
+  "startedAt": "2026-12-07T07:51:06.917Z",
+  "version": "0.4.0-rc.5",
+  "packaged": true,
+  "cases": [
+    {
+      "id": "W08",
+      "name": "Fetch 返回 404 后从 RFC Editor 读取 QUIC PDF",
+      "ms": 5045,
+      "requests": [
+        {
+          "endpoint": "/v1/tools/fetch",
+          "mode": "404",
+          "url": "https://www.rfc-editor.org/rfc/rfc9000.pdf",
+          "status": 404,
+          "ms": 1
+        }
+      ],
+      "pass": true,
+      "url": "https://www.rfc-editor.org/rfc/rfc9000.pdf",
+      "title": "rfc9000.pdf",
+      "chars": 377968,
+      "cached": true
+    }
+  ],
+  "setupRequests": [],
+  "rendererErrors": []
+}

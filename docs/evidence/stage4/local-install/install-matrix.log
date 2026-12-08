@@ -1,0 +1,9 @@
+Microsoft Windows 11 家庭中文版 x64 build 22000 / standard user / preinstalled Node: True
+Installer SHA-256 matches host: BF1B9F91B3E38B5905866952E5D103653D9B09198A461BAA4DE70989063EF003
+Fresh RC installation PASS: desktop and Start menu launch
+v0.3.0 fixture data PASS: Key, search, snapshots, web/PDF citations, FTS, PDF preview
+upgrade data PASS: Key, search, snapshots, web/PDF citations, FTS, PDF preview
+Upgrade v0.3.0 -> RC PASS
+reinstall data PASS: Key, search, snapshots, web/PDF citations, FTS, PDF preview
+Uninstall and reinstall PASS: app removed, workspace retained
+MATRIX PASS

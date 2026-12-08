@@ -1,0 +1,118 @@
+{
+  "search": {
+    "results": 20,
+    "originalQueryPreserved": true,
+    "ms": 1113
+  },
+  "fetch": {
+    "markdownCharacters": 156565,
+    "ms": 12448
+  },
+  "pdf": {
+    "source": "public origin after injected Fetch 504",
+    "pages": 1,
+    "ms": 5620
+  },
+  "ocr": {
+    "codeMatched": true,
+    "billedPages": 1,
+    "ms": 2961
+  },
+  "document": {
+    "citations": 2,
+    "usage": {
+      "inputTokens": 297,
+      "outputTokens": 64
+    },
+    "ms": 861
+  },
+  "research": {
+    "status": "completed",
+    "plannerStatus": 504,
+    "flashMs": 48585,
+    "citations": 1,
+    "usage": {
+      "searchAttempts": 0,
+      "searchSuccesses": 0,
+      "fetchAttempts": 1,
+      "fetchSuccesses": 1,
+      "flashAttempts": 3,
+      "reportedCalls": 1,
+      "inputTokens": 1007,
+      "outputTokens": 217,
+      "cachedInputTokens": 256
+    },
+    "ms": 49056
+  },
+  "requests": [
+    {
+      "endpoint": "/v1/tools/search",
+      "status": 504,
+      "origin": "fixture"
+    },
+    {
+      "endpoint": "/v1/tools/search",
+      "status": 200,
+      "origin": "provider",
+      "stream": false,
+      "ms": 505
+    },
+    {
+      "endpoint": "/v1/tools/fetch",
+      "status": 504,
+      "origin": "fixture"
+    },
+    {
+      "endpoint": "/v1/tools/fetch",
+      "status": 200,
+      "origin": "provider",
+      "stream": false,
+      "ms": 12345
+    },
+    {
+      "endpoint": "/v1/tools/fetch",
+      "status": 504,
+      "origin": "fixture"
+    },
+    {
+      "endpoint": "/v1/tools/ocr",
+      "status": 200,
+      "origin": "provider",
+      "stream": false,
+      "ms": 126
+    },
+    {
+      "endpoint": "/chat/completions",
+      "status": 200,
+      "origin": "provider",
+      "stream": true,
+      "ms": 67
+    },
+    {
+      "endpoint": "/chat/completions",
+      "status": 200,
+      "origin": "fixture",
+      "stream": false
+    },
+    {
+      "endpoint": "/v1/tools/fetch",
+      "status": 200,
+      "origin": "provider",
+      "stream": false,
+      "ms": 96
+    },
+    {
+      "endpoint": "/chat/completions",
+      "status": 504,
+      "origin": "fixture",
+      "stream": false
+    },
+    {
+      "endpoint": "/chat/completions",
+      "status": 200,
+      "origin": "provider",
+      "stream": true,
+      "ms": 74
+    }
+  ]
+}

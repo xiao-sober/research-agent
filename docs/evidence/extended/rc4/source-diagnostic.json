@@ -1,0 +1,211 @@
+[
+  {
+    "id": "R02",
+    "path": "/foreignkeys.html",
+    "snapshots": [
+      {
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "chars": 35801,
+        "matchingClause": true
+      },
+      {
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "chars": 35211,
+        "matchingClause": true
+      },
+      {
+        "url": "https://www.sqlite.org/foreignkeys.html#fk_enable",
+        "chars": 35211,
+        "matchingClause": true
+      }
+    ],
+    "selectedPassages": [
+      {
+        "id": "E1",
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E2",
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E3",
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E4",
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E5",
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "matchingClause": true
+      },
+      {
+        "id": "E6",
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "matchingClause": true
+      },
+      {
+        "id": "E7",
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E8",
+        "url": "https://www.sqlite.org/foreignkeys.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E9",
+        "url": "https://www.sqlite.org/foreignkeys.html#fk_enable",
+        "matchingClause": false
+      },
+      {
+        "id": "E10",
+        "url": "https://www.sqlite.org/foreignkeys.html#fk_enable",
+        "matchingClause": false
+      },
+      {
+        "id": "E11",
+        "url": "https://www.sqlite.org/foreignkeys.html#fk_enable",
+        "matchingClause": false
+      },
+      {
+        "id": "E12",
+        "url": "https://www.sqlite.org/foreignkeys.html#fk_enable",
+        "matchingClause": false
+      }
+    ]
+  },
+  {
+    "id": "R03",
+    "path": "/lang_createtable.html",
+    "snapshots": [
+      {
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "chars": 18584,
+        "matchingClause": true
+      },
+      {
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "chars": 601,
+        "matchingClause": false
+      },
+      {
+        "url": "https://www.sqlite.org/lang_createtable.html#the_primary_key",
+        "chars": 601,
+        "matchingClause": false
+      }
+    ],
+    "selectedPassages": [
+      {
+        "id": "E5",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E6",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E7",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": true
+      },
+      {
+        "id": "E8",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E21",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E22",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E23",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E24",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E25",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E26",
+        "url": "https://www.sqlite.org/lang_createtable.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E27",
+        "url": "https://www.sqlite.org/lang_createtable.html#the_primary_key",
+        "matchingClause": false
+      },
+      {
+        "id": "E28",
+        "url": "https://www.sqlite.org/lang_createtable.html#the_primary_key",
+        "matchingClause": false
+      },
+      {
+        "id": "E29",
+        "url": "https://www.sqlite.org/lang_createtable.html#the_primary_key",
+        "matchingClause": false
+      },
+      {
+        "id": "E30",
+        "url": "https://www.sqlite.org/lang_createtable.html#the_primary_key",
+        "matchingClause": false
+      }
+    ]
+  },
+  {
+    "id": "R03",
+    "path": "/docs/15/ddl-constraints.html",
+    "snapshots": [
+      {
+        "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+        "chars": 21864,
+        "matchingClause": true
+      }
+    ],
+    "selectedPassages": [
+      {
+        "id": "E17",
+        "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+        "matchingClause": true
+      },
+      {
+        "id": "E18",
+        "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E19",
+        "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+        "matchingClause": false
+      },
+      {
+        "id": "E20",
+        "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+        "matchingClause": false
+      }
+    ]
+  }
+]

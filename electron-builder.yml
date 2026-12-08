@@ -1,0 +1,28 @@
+appId: com.researchagent.desktop
+productName: Research Agent
+directories:
+  output: release
+  buildResources: packaging/windows
+files:
+  - dist/**
+  - package.json
+extraResources:
+  - from: packaging/windows/icon.ico
+    to: icon.ico
+asar: true
+asarUnpack:
+  - node_modules/@napi-rs/**/*
+npmRebuild: false
+electronDist: node_modules/electron/dist
+win:
+  icon: packaging/windows/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+nsis:
+  oneClick: false
+  perMachine: false
+  selectPerMachineByDefault: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true

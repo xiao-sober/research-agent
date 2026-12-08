@@ -1,0 +1,199 @@
+{
+  "checks": {
+    "document-before-restart": {
+      "passed": true
+    },
+    "document-after-restart": {
+      "passed": true
+    },
+    "web-before-restart": {
+      "passed": true
+    },
+    "web-after-restart": {
+      "passed": true
+    }
+  },
+  "web": [
+    {
+      "turn": 1,
+      "question": "请查阅 https://www.sqlite.org/fts5.html 的 trigram tokenizer 小节。SQLite FTS5 的 trigram tokenizer 支持哪种字符串匹配？只回答这一点并引用原文。",
+      "id": "39a6a434-f53e-4505-a4da-be1104d38830",
+      "thread": "39a6a434-f53e-4505-a4da-be1104d38830",
+      "status": "completed",
+      "elapsedMs": 5743,
+      "answer": "SQLite FTS5 的 trigram tokenizer 支持一般性的子串匹配（substring matching in general），而非常规的 token 匹配；查询或短语 token 可以匹配行内任意字符序列，而不只是完整 token。 除非设置了 remove_diacritics 选项，使用 trigram tokenizer 的 FTS5 表还支持带索引的 GLOB 和 LIKE 模式匹配。",
+      "unresolved": [],
+      "references": [
+        {
+          "id": "E3",
+          "valid": true,
+          "text": "The trigram tokenizer extends FTS5 to support substring matching in general, instead of the usual token matching. When using the trigram tokenizer, a query or phrase token may match any sequence of characters within a row, not just a complete token. For example:\nCREATE VIRTUAL TABLE tri USING fts5(a, tokenize=\"trigram\");\nINSERT INTO tri VALUES('abcdefghij KLMNOPQRST uvwxyz');",
+          "url": "https://www.sqlite.org/fts5.html",
+          "start": 371,
+          "end": 373
+        },
+        {
+          "id": "E1",
+          "valid": true,
+          "text": "Unless the remove_diacritics option is set, FTS5 tables that use the trigram tokenizer also support indexed GLOB and LIKE pattern matching. For example:\nSELECT * FROM tri WHERE a LIKE '%cdefg%';\nSELECT * FROM tri WHERE a GLOB '*ij klm*xyz';",
+          "url": "https://www.sqlite.org/fts5.html",
+          "start": 390,
+          "end": 392
+        }
+      ],
+      "snapshotId": "d359423b-aca9-4127-adb7-8b3a2747dfda",
+      "usage": {
+        "searchAttempts": 0,
+        "searchSuccesses": 0,
+        "fetchAttempts": 1,
+        "fetchSuccesses": 1,
+        "flashAttempts": 3,
+        "reportedCalls": 3,
+        "inputTokens": 4286,
+        "outputTokens": 826,
+        "cachedInputTokens": 3328
+      }
+    },
+    {
+      "turn": 2,
+      "question": "那它呢？用全文查询搜两个 Unicode 字符能命中吗？只回答这一点并给原文引用。",
+      "id": "eec7301d-43dd-4c2c-8c2b-70783b45c913",
+      "thread": "39a6a434-f53e-4505-a4da-be1104d38830",
+      "status": "completed",
+      "elapsedMs": 7747,
+      "answer": "不能。用全文查询搜索两个 Unicode 字符不会命中任何行：原文规定少于 3 个 Unicode 字符的子串不会匹配任何行，而两个字符属于少于 3 个字符。",
+      "unresolved": [],
+      "references": [
+        {
+          "id": "E4",
+          "valid": true,
+          "text": "- Substrings consisting of fewer than 3 unicode characters do not match any rows when used with a full-text query. If a LIKE or GLOB pattern does not contain at least one sequence of non-wildcard unicode characters, FTS5 falls back to a linear scan of the entire table.\n- If the FTS5 table is created with the detail=none or detail=column option specified, full-text queries may not contain any tokens longer than 3 unicode characters. LIKE and GLOB pattern matching may be slightly slower, but still works. If the index is to be used only for LIKE and/or GLOB pattern matching, these options are worth experimenting with to reduce the index size.\n- The index cannot be used to optimize LIKE patterns if the LIKE operator has an ESCAPE clause.",
+          "url": "https://www.sqlite.org/fts5.html",
+          "start": 398,
+          "end": 400
+        }
+      ],
+      "snapshotId": "d359423b-aca9-4127-adb7-8b3a2747dfda",
+      "usage": {
+        "searchAttempts": 0,
+        "searchSuccesses": 0,
+        "fetchAttempts": 0,
+        "fetchSuccesses": 0,
+        "flashAttempts": 3,
+        "reportedCalls": 3,
+        "inputTokens": 5671,
+        "outputTokens": 777,
+        "cachedInputTokens": 3840
+      }
+    },
+    {
+      "turn": 3,
+      "question": "那它呢？默认区分大小写吗？只回答默认行为，并给原文引用。",
+      "id": "43acc1d4-fe71-4da0-a09d-2e36cef123c8",
+      "thread": "39a6a434-f53e-4505-a4da-be1104d38830",
+      "status": "completed",
+      "elapsedMs": 5742,
+      "answer": "默认不区分大小写：FTS5 trigram tokenizer 的 case_sensitive 选项默认值为 0，此时匹配不区分大小写。",
+      "unresolved": [],
+      "references": [
+        {
+          "id": "E6",
+          "valid": true,
+          "text": " Option  |  Usage  \n---|---\n case_sensitive  |  This value may be set to 1 or 0 (the default). If it is set to 1, then matching is case sensitive. Otherwise, if this option is set to 0, matching is case insensitive.  \n remove_diacritics  |  This value may also be set to 1 or 0 (the default). It may only be set to 1 if the case_sensitive options is set to 0 - setting both options to 1 is an error. If this option is set, then diacritics are removed from the text before matching (e.g. so that \"á\" matches \"a\"). ",
+          "url": "https://www.sqlite.org/fts5.html",
+          "start": 382,
+          "end": 385
+        }
+      ],
+      "snapshotId": "d359423b-aca9-4127-adb7-8b3a2747dfda",
+      "usage": {
+        "searchAttempts": 0,
+        "searchSuccesses": 0,
+        "fetchAttempts": 0,
+        "fetchSuccesses": 0,
+        "flashAttempts": 3,
+        "reportedCalls": 3,
+        "inputTokens": 5837,
+        "outputTokens": 830,
+        "cachedInputTokens": 3840
+      }
+    }
+  ],
+  "documents": [
+    {
+      "turn": 1,
+      "question": "交接表中有 ALDER 和 CEDAR 两个部署。请先报第二个部署的 Record code，给出引用。",
+      "id": "eb56d5c7-e6c2-4694-bfd9-23635ec93474",
+      "thread": "eb56d5c7-e6c2-4694-bfd9-23635ec93474",
+      "elapsedMs": 884,
+      "answer": "第二个部署是 CEDAR，其 Record code 为 C-9724。",
+      "unresolved": [],
+      "references": [
+        {
+          "id": "D2",
+          "valid": true,
+          "text": "CEDAR deployment\nRecord code: C-9724\nAudit team: Night Heron\nHandoff bay: Dock 7B",
+          "file": "合成部署交接表.pdf",
+          "page": 2,
+          "start": 1,
+          "end": 4
+        }
+      ],
+      "usage": {
+        "inputTokens": 293,
+        "outputTokens": 43
+      }
+    },
+    {
+      "turn": 2,
+      "question": "那它呢？由哪个小组负责复核？带上引用。",
+      "id": "96d9026f-af74-4c50-9a5e-d6bbf2a15f35",
+      "thread": "eb56d5c7-e6c2-4694-bfd9-23635ec93474",
+      "elapsedMs": 383,
+      "answer": "CEDAR deployment 的复核小组是 Night Heron（Audit team）。",
+      "unresolved": [],
+      "references": [
+        {
+          "id": "D2",
+          "valid": true,
+          "text": "CEDAR deployment\nRecord code: C-9724\nAudit team: Night Heron\nHandoff bay: Dock 7B",
+          "file": "合成部署交接表.pdf",
+          "page": 2,
+          "start": 1,
+          "end": 4
+        }
+      ],
+      "usage": {
+        "inputTokens": 332,
+        "outputTokens": 42
+      }
+    },
+    {
+      "turn": 3,
+      "question": "那它呢？交接点是哪里？只报交接点并给出引用。",
+      "id": "b30972ce-9b2f-49bd-9dfb-75add273db8d",
+      "thread": "eb56d5c7-e6c2-4694-bfd9-23635ec93474",
+      "elapsedMs": 901,
+      "answer": "交接点是 Dock 7B。",
+      "unresolved": [],
+      "references": [
+        {
+          "id": "D2",
+          "valid": true,
+          "text": "CEDAR deployment\nRecord code: C-9724\nAudit team: Night Heron\nHandoff bay: Dock 7B",
+          "file": "合成部署交接表.pdf",
+          "page": 2,
+          "start": 1,
+          "end": 4
+        }
+      ],
+      "usage": {
+        "inputTokens": 371,
+        "outputTokens": 33
+      }
+    }
+  ],
+  "installerSha256": "E5BADA5F802B2D341EB5A2E9873DE4A3CB7C42F0F5E29940FC3843624A0E842F",
+  "asarSha256": "F5441900D5D276779D5ED341BCEABE222F31D00F07F7856C7A32B90C5A2054C9",
+  "version": "0.4.0-rc.13"
+}
