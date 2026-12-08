@@ -2,11 +2,11 @@
 
 Research Agent 是一个面向个人使用的 Windows 桌面研究工具。可原词搜索、阅读网页、用 DeepSeek Flash 研究问题，也支持导入本地文档、全文检索和带引用的问答。
 
-**当前发布候选 v0.4.0-rc.14** 支持把本地文件拖到输入框导入，延续网页研究和文档问答的重启续聊。 [产品说明](docs/product.md) · [验证记录](docs/windows-development.md#v040-rc14-项目整理和拖拽导入)
+**当前发布候选 v0.4.0-rc.16** 支持一万字符的智能研究和文档问答、展开编辑、长问题逐项取证，以及多文件导入进度。 [产品说明](docs/product.md) · [验证记录](docs/windows-development.md#v040-rc16-长问题和附件进度)
 
 ## 安装与使用
 
-1. 双击 Windows x64 安装程序 `Research Agent Setup 0.4.0-rc.14.exe`。安装向导默认安装到当前用户，并创建桌面和开始菜单快捷方式。本地执行 `pnpm dist:win` 后，安装包和 SHA-256 校验文件会生成在 `release/0.4.0-rc.14/`。 [构建与复测](docs/windows-development.md#构建和复测)
+1. 双击 Windows x64 安装程序 `Research Agent Setup 0.4.0-rc.16.exe`。安装向导默认安装到当前用户，并创建桌面和开始菜单快捷方式。本地执行 `pnpm dist:win` 后，安装包和 SHA-256 校验文件会生成在 `release/0.4.0-rc.16/`。 [构建与复测](docs/windows-development.md#构建和复测)
 2. 左侧栏底部打开「设置」，可以切换外观或配置 DeepSeek API Key。
 3. 在同一个输入框输入关键词、粘贴网页链接或提出研究问题，按 Enter 提交。左下角显示识别的类型，点击可改。显示结果后输入框留在底部。Ctrl+L 聚焦输入，Shift+Enter 换行。
 4. 研究结果可展开「研究过程」查看实际查询与补搜缺口。回答逐段出现，生成结束后点击引用跳到快照中的原文。搜索结果按上游顺序展示。

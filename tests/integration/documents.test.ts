@@ -3,6 +3,7 @@ import { test } from 'node:test'
 import { WorkspaceStore } from '../../src/database/store'
 import { documentBlocks, decodeDocumentText, cleanOcrText } from '../../src/documents/text'
 import { DeepSeekOcr, OcrServiceError } from '../../src/providers/deepseek/ocr'
+import { longQuestion, openingQuestion } from '../fixtures/long-question'
 
 test('full-text and two-character matches retain the correct page and line across OCR versions', () => {
   const db = new WorkspaceStore(':memory:')
@@ -76,6 +77,25 @@ test('a long bilingual question retains later terms and retrieves evidence acros
     for (const code of ['NOVA-9183', 'MOON-7754', 'ATLAS-4102', 'RIVER-7428', 'LAMP-5804']) {
       assert.ok(evidence.some(({ text }) => text.includes(code)), code)
     }
+  } finally { db.close() }
+})
+
+test('separate retrieval for long question focuses gives later evidence a slot within the selected documents', () => {
+  const db = new WorkspaceStore(':memory:')
+  try {
+    const term = (index: number) => `DISTRACTOR-${index}`
+    const [alpha, omega] = ['ALPHA-CHECK APR-1359', 'OMEGA-CHECK RIVER-7428'].map((text) =>
+      db.documents.insert({ name: `${text}.txt`, format: 'txt', mime: 'text/plain', digest: text, pages: [text] }))
+    const noise = db.documents.insert({ name: '背景.txt', format: 'txt', mime: 'text/plain', digest: 'noise',
+      pages: [Array.from({ length: 40 }, (_, index) => term(index)).join(' ')] })
+    const unrelated = db.documents.insert({ name: '范围外.txt', format: 'txt', mime: 'text/plain', digest: 'out',
+      pages: ['OMEGA-CHECK OMEGA-CHECK OMEGA-CHECK SECRET-OUTSIDE'] })
+    const query = longQuestion.replace(openingQuestion, `${openingQuestion}\n${Array.from({ length: 40 }, (_, index) => term(index)).join(' ')}`)
+    const scope = [alpha.id, omega.id, noise.id]
+    assert.ok(!db.documents.evidence(query, scope, []).some(({ documentId }) => documentId === omega.id))
+    const hits = db.documents.evidence(query, scope)
+    assert.deepEqual(hits.slice(0, 2).map(({ documentId }) => documentId), [alpha.id, omega.id])
+    assert.ok(!hits.some(({ documentId }) => documentId === unrelated.id))
   } finally { db.close() }
 })
 

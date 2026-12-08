@@ -1,6 +1,6 @@
 import { contextBridge, ipcRenderer, webUtils, type IpcRendererEvent } from 'electron'
 import { channels, type AnswerPreview, type DesktopApi } from '../shared/contracts'
-import { documentChannels } from '../shared/documents'
+import { documentChannels, type DocumentImportProgress } from '../shared/documents'
 
 const desktop: DesktopApi = {
   documents: {
@@ -10,6 +10,11 @@ const desktop: DesktopApi = {
       const paths = files.map((file) => webUtils.getPathForFile(file)).filter(Boolean)
       if (!paths.length) return { ok: false, issue: { code: 'input', message: '请从文件资源管理器拖入本地文件。' } }
       return ipcRenderer.invoke(documentChannels.importDropped, paths)
+    },
+    onImportProgress: (listener) => {
+      const update = (_event: IpcRendererEvent, progress: DocumentImportProgress) => listener(progress)
+      ipcRenderer.on(documentChannels.importProgress, update)
+      return () => { ipcRenderer.removeListener(documentChannels.importProgress, update) }
     },
     page: (id, page) => ipcRenderer.invoke(documentChannels.page, id, page),
     preview: (id, page) => ipcRenderer.invoke(documentChannels.preview, id, page),

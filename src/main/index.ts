@@ -8,7 +8,7 @@ import { DeepSeekFlash } from '../providers/deepseek/flash'
 import { DeepSeekOcr } from '../providers/deepseek/ocr'
 import { DeepSeekWeb } from '../providers/deepseek/web'
 import { channels, isThemeMode, type Result } from '../shared/contracts'
-import { documentChannels } from '../shared/documents'
+import { documentChannels, type DocumentImportProgress } from '../shared/documents'
 import { Workspace, parseLink } from './workspace'
 
 const rendererPath = join(__dirname, 'renderer', 'index.html')
@@ -58,6 +58,9 @@ async function start() {
     if (!quitting && mainWindow && !mainWindow.webContents.isDestroyed()) mainWindow.webContents.send(channels.answerPreview, preview)
   })
   workspace = service
+  const publishImportProgress = (progress: DocumentImportProgress) => {
+    if (!quitting && mainWindow && !mainWindow.webContents.isDestroyed()) mainWindow.webContents.send(documentChannels.importProgress, progress)
+  }
 
   register(channels.initialize, () => ({ ...service.initialize(), dark: nativeTheme.shouldUseDarkColors }))
   register(channels.history, (before, term) => service.history(before, term))
@@ -86,13 +89,13 @@ async function start() {
       title: '导入本地文档', properties: ['openFile', 'multiSelections'],
       filters: [{ name: '支持的文档和图片', extensions: ['txt', 'md', 'markdown', 'pdf', 'png', 'jpg', 'jpeg', 'webp'] }],
     })
-    return service.documents.importFiles(selection.filePaths)
+    return service.documents.importFiles(selection.filePaths, publishImportProgress)
   })
   register(documentChannels.importDropped, (paths) => {
     if (!Array.isArray(paths) || !paths.every((path): path is string => typeof path === 'string' && isAbsolute(path))) {
       throw new AppError({ code: 'input', message: '拖入的文件路径无效。' })
     }
-    return service.documents.importFiles(paths)
+    return service.documents.importFiles(paths, publishImportProgress)
   })
   register(documentChannels.page, (id, page) => service.documents.page(id, page))
   register(documentChannels.preview, (id, page) => service.documents.preview(id, page))

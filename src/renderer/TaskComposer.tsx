@@ -1,4 +1,4 @@
-import { ArrowUp, BookOpenText, FileSearch, FileText, Link2, LoaderCircle, Plus, Search, WandSparkles, X } from 'lucide-react'
+import { ArrowUp, BookOpenText, FileSearch, FileText, Link2, LoaderCircle, Maximize2, Minimize2, Plus, Search, WandSparkles, X } from 'lucide-react'
 import { useState, type FormEvent, type RefObject } from 'react'
 import { QUERY_LIMIT } from '../shared/contracts'
 import type { LocalDocument } from '../shared/documents'
@@ -37,6 +37,7 @@ interface Props {
 export function TaskComposer({ field, value, mode, task, taskInput, attachments, allDocuments, invalid, busy,
   importing, continuing, onChange, onMode, onAttach, onDropFiles, onOpenFile, onRemove, onAllDocuments, onSubmit }: Props) {
   const [dragging, setDragging] = useState(false)
+  const [expanded, setExpanded] = useState(false)
   const Icon = icons[task]
   const length = [...taskInput].length
   const limit = task === 'search' ? QUERY_LIMIT : task === 'document-search' ? 200 : RESEARCH_LIMIT
@@ -49,8 +50,11 @@ export function TaskComposer({ field, value, mode, task, taskInput, attachments,
     search: '搜索', research: '开始研究', read: '读取', 'document-ask': '提问', 'document-search': '检索',
   } as const)[task]
 
-  return <form className="task-composer" onSubmit={onSubmit} aria-label="统一任务入口">
-    <div className={`task-box${invalid || overLimit ? ' invalid' : ''}`} onDragOver={(event) => {
+  return <form className="task-composer" onSubmit={(event) => {
+    if (value.trim() && !overLimit && !busy) setExpanded(false)
+    onSubmit(event)
+  }} aria-label="统一任务入口">
+    <div className={`task-box${invalid || overLimit ? ' invalid' : ''}${expanded ? ' expanded' : ''}`} onDragOver={(event) => {
       if (!event.dataTransfer.types.includes('Files')) return
       event.preventDefault()
       event.dataTransfer.dropEffect = busy ? 'none' : 'copy'
@@ -70,6 +74,7 @@ export function TaskComposer({ field, value, mode, task, taskInput, attachments,
         placeholder={continuing ? '在当前对话里继续提问' : '搜网页、粘贴链接，或提出一个问题'}
         rows={2} spellCheck={false} onChange={(event) => onChange(event.target.value)}
         onKeyDown={(event) => {
+          if (event.key === 'Escape' && expanded) setExpanded(false)
           if (event.key !== 'Enter' || event.shiftKey || event.nativeEvent.isComposing || event.nativeEvent.keyCode === 229) return
           event.preventDefault()
           event.currentTarget.form?.requestSubmit()
@@ -102,7 +107,13 @@ export function TaskComposer({ field, value, mode, task, taskInput, attachments,
           </Select>
         </div>
         <div className="task-submit">
-          {value && (task === 'search' || overLimit) && <span className="query-count" aria-label={`${length} 个字符`}>{length}/{limit}</span>}
+          {task !== 'read' && (expanded || (value && (task === 'search' || overLimit || length >= 800))) &&
+            <span className="query-count" aria-label={`${length} 个字符，上限 ${limit}`}>{length.toLocaleString('zh-CN')}/{limit.toLocaleString('zh-CN')}</span>}
+          <button type="button" className="icon-button task-expand" aria-label={expanded ? '收起输入区' : '展开输入区'}
+            title={expanded ? '收起输入区' : '展开输入区'} aria-expanded={expanded} aria-controls="task-input" disabled={busy}
+            onClick={() => { setExpanded(!expanded); field.current?.focus() }}>
+            {expanded ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
+          </button>
           <button type="submit" className="primary-button task-send" aria-label={button} title={button}
             disabled={busy || (!value.trim() && !attachments.length)}><ArrowUp size={20} /></button>
         </div>

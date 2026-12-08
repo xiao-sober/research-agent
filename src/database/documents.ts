@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto'
 import type { DatabaseSync } from 'node:sqlite'
 import { documentBlocks, documentKeywords, indexPhrase } from '../documents/text'
+import { questionFocuses } from '../shared/long-question'
 import type { Issue } from '../shared/contracts'
 import type { DocumentAnswer, DocumentEvidence, DocumentFormat, DocumentPage, DocumentScope, LocalDocument, OcrAttempt, OcrState, TextSource } from '../shared/documents'
 
@@ -17,6 +18,7 @@ const listSql = `SELECT d.*, (SELECT count(*) FROM document_pages p WHERE p.docu
 const hitFields = `SELECT b.id, b.document_id AS doc, d.name, d.format, b.page_no, b.version_id, b.start_line, b.end_line, b.text, v.source`
 const hitTables = `JOIN documents d ON b.document_id = d.id JOIN document_versions v ON b.version_id = v.id`
 const scopeFilter = '(? IS NULL OR b.document_id IN (SELECT value FROM json_each(?)))'
+export const evidenceLimit = (focuses: string[]) => focuses.length ? 24 : 12
 
 function scopeJson(scope: DocumentScope | undefined) {
   return scope === undefined ? null : JSON.stringify(typeof scope === 'string' ? [scope] : scope)
@@ -113,7 +115,27 @@ export class DocumentStore {
     return ([...phrase].length >= 3 ? this.fts([phrase], scope, 60) : this.substrings([phrase], scope, 60)).map(hit)
   }
 
-  evidence(question: string, scope?: DocumentScope): DocumentEvidence[] {
+  evidence(question: string, scope?: DocumentScope, focuses = questionFocuses(question)): DocumentEvidence[] {
+    if (!focuses.length) return this.rankedEvidence(question, scope)
+    const limit = evidenceLimit(focuses)
+    const byFocus = focuses.map((focus) => this.rankedEvidence(focus, scope))
+    const selected = new Map<string, DocumentEvidence>()
+    for (let rank = 0; rank < Math.max(...byFocus.map((hits) => hits.length)); rank += 1) {
+      for (const hits of byFocus) {
+        const item = hits[rank]
+        if (!item) continue
+        selected.set(item.id, item)
+        if (selected.size >= limit) return [...selected.values()]
+      }
+    }
+    for (const item of this.rankedEvidence(question, scope)) {
+      selected.set(item.id, item)
+      if (selected.size >= limit) break
+    }
+    return [...selected.values()]
+  }
+
+  private rankedEvidence(question: string, scope?: DocumentScope): DocumentEvidence[] {
     const terms = documentKeywords(question)
     if (!terms.length) return []
     const indexed = this.fts(terms.filter((term) => [...term].length >= 3), scope, 60)

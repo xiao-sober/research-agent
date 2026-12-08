@@ -119,10 +119,11 @@ export class DeepSeekFlash {
     key, signal, Math.min(availableMs, this.timing.planMs), completion)
   }
 
-  write(messages: Message[], key: string, signal: AbortSignal, mode: 'document' | 'research' = 'document', publish?: PublishPreview) {
-    const reasoning = mode === 'research' ? { max_tokens: 4800, thinking: { type: 'enabled' }, reasoning_effort: 'low' }
-      : { max_tokens: 2600, thinking: { type: 'disabled' } }
-    return this.client.stream({ model: 'deepseek-flash', messages, ...reasoning, stream: true,
+  write(messages: Message[], key: string, signal: AbortSignal, mode: 'document' | 'research' = 'document', publish?: PublishPreview, focusCount = 0) {
+    const reasoning = mode === 'research' ? { thinking: { type: 'enabled' }, reasoning_effort: 'low' } : { thinking: { type: 'disabled' } }
+    const additional = Math.min(2400, Math.max(0, focusCount - 1) * 500)
+    const maxTokens = (mode === 'research' ? 4800 : 2600) + additional
+    return this.client.stream({ model: 'deepseek-flash', messages, ...reasoning, max_tokens: maxTokens, stream: true,
       stream_options: { include_usage: true }, response_format: { type: 'json_object' } },
     key, signal, { idleMs: this.timing.writeIdleMs, totalMs: this.timing.writeTotalMs },
     (stream, progress, requestSignal) => readCompletion(stream, progress, requestSignal, publish))

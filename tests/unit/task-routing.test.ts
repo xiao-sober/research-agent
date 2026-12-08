@@ -1,6 +1,35 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { inferTask } from '../../src/renderer/task-routing'
+import { asksForOtherSources, linkedSearchQuery, researchLinks } from '../../src/shared/linked-research'
+import { RESEARCH_LIMIT, researchError } from '../../src/shared/research'
+import { longQuestion } from '../fixtures/long-question'
+
+test('a ten-thousand-character question keeps its full text and the strict search mode', () => {
+  assert.equal([...longQuestion].length, RESEARCH_LIMIT)
+  assert.deepEqual(inferTask(longQuestion, 'auto', false), { kind: 'research', input: longQuestion })
+  assert.deepEqual(inferTask(longQuestion, 'auto', true), { kind: 'document-ask', input: longQuestion })
+  assert.equal(inferTask(longQuestion, 'search', false).kind, 'search')
+  assert.equal(inferTask('搜索' + longQuestion, 'auto', false).kind, 'research')
+  assert.equal(researchError('𠮷'.repeat(9999)), undefined)
+  assert.equal(researchError('𠮷'.repeat(10_000)), undefined)
+  assert.match(researchError('𠮷'.repeat(10_001), '文档问题') ?? '', /文档问题最多 10,000/)
+})
+
+test('auto routes an explicitly requested search around a reference link into research', () => {
+  const mixed = '搜索和 https://guides.example.org/database 类似的网站，需要公开 SQL 教程。'
+  assert.deepEqual(inferTask(mixed, 'auto', false), { kind: 'research', input: mixed })
+  assert.equal(inferTask('请先打开 https://example.org，再搜索博物馆开放时间。', 'auto', false).kind, 'research')
+  assert.equal(inferTask('搜索 "SQL" https://guides.example.org/database', 'search', false).kind, 'search')
+})
+
+test('long linked requests preserve search operators, and source-only requests keep their scope', () => {
+  const query = `请读取 https://example.org/start。${'这是背景材料。'.repeat(32)}再找公开数据库教程的其他来源。 lang:zh after:2025-01-01`
+  const { text } = researchLinks(query)
+  assert.equal(linkedSearchQuery(text), '再找公开数据库教程的其他来源 lang:zh after:2025-01-01')
+  assert.equal(asksForOtherSources('只看这页，列出它提到的同类网站'), false)
+  assert.equal(asksForOtherSources('从这个网页提取它的搜索功能和类似产品'), false)
+})
 
 test('auto dispatch uses one input for raw search, research, links, and document tasks', () => {
   const query = '  "SQLite FTS5" site:sqlite.org  '

@@ -163,10 +163,13 @@ h1, h2, h3, p, ol, ul { margin: 0; }
 .task-box textarea { display: block; width: 100%; min-height: 56px; max-height: 22vh; field-sizing: content; padding: 15px 16px 6px; resize: none; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 16px; line-height: 1.55; overflow-wrap: anywhere; }
 .task-box textarea::placeholder { color: var(--muted); }
 .has-results .task-box textarea { min-height: 43px; padding-top: 11px; max-height: 16vh; }
+.task-box.expanded textarea, .has-results .task-box.expanded textarea { min-height: clamp(132px, 34vh, 300px); max-height: min(58vh, 560px); }
+.composer-inner:has(.task-box.expanded) :is(.welcome, .examples) { display: none; }
 .task-actions, .task-tools, .task-submit { display: flex; align-items: center; gap: 8px; }
 .task-actions { padding: 3px 10px 9px; justify-content: space-between; flex-wrap: wrap; }
 .task-tools { flex-wrap: wrap; min-width: 0; }
 .task-submit { margin-left: auto; }
+.task-expand.icon-button { width: 30px; height: 30px; color: var(--muted); }
 [data-slot='select-trigger'] { display: inline-flex; align-items: center; gap: 5px; min-height: 35px; max-width: 100%; padding: 0 8px; border: 1px solid transparent; border-radius: 99px; color: var(--secondary); background: var(--canvas); font-size: 13px; white-space: nowrap; }
 [data-slot='select-trigger']:hover:not(:disabled), [data-slot='select-trigger'][data-state='open'] { color: var(--accent-dark); background: var(--accent-tint); }
 [data-slot='select-content'] { z-index: 5; min-width: max(144px, var(--radix-select-trigger-width)); max-height: var(--radix-select-content-available-height); border: 1px solid var(--line); border-radius: 16px; color: var(--ink); background: var(--paper); box-shadow: 0 7px 24px var(--lifted); overflow: hidden; }
@@ -196,6 +199,8 @@ h1, h2, h3, p, ol, ul { margin: 0; }
 .feedback.error { border: 1px solid var(--danger-line); color: var(--danger); background: var(--danger-bg); border-radius: 10px; }
 .composer-inner .feedback { margin: 0 0 8px; }
 .composer-inner .feedback.error { max-height: 18vh; overflow: auto; }
+.import-progress { display: flex; align-items: center; gap: 10px; margin: 0 2px 9px; color: var(--muted); font-size: 12px; }
+.import-progress progress { width: min(115px, 24vw); height: 6px; accent-color: var(--accent); }
 .feedback.error span { overflow-wrap: anywhere; white-space: pre-line; }
 .feedback .text-button { margin-left: auto; white-space: nowrap; }
 .examples { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 19px; color: var(--muted); font-size: 13px; }
@@ -206,6 +211,12 @@ kbd { display: inline-block; padding: 1px 4px; margin-right: 3px; border: 1px so
 .prompt-turn { display: flex; justify-content: end; align-items: flex-start; gap: 6px; margin: 0 0 26px; }
 .prompt-turn p { max-width: 82%; padding: 10px 14px; border-radius: 16px 16px 5px 16px; background: var(--accent-tint); color: var(--ink); line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
 .prompt-turn button { margin-top: 2px; color: var(--muted); }
+.prompt-bubble { min-width: 0; max-width: 82%; padding: 10px 14px; border-radius: 16px 16px 5px 16px; background: var(--accent-tint); }
+.prompt-bubble p { max-width: none; padding: 0; background: transparent; }
+.prompt-expand { display: flex; align-items: center; gap: 4px; }
+.prompt-bubble[data-state='open'] .prompt-summary, .prompt-expand[data-state='open'] .prompt-expand-label,
+.prompt-expand[data-state='closed'] .prompt-collapse-label { display: none; }
+.prompt-expand[data-state='open'] svg { transform: rotate(180deg); }
 .earlier-turns { margin-block: 4px 14px; }
 .previous-turn + .previous-turn { margin-top: 6px; }
 .previous-turn-trigger { display: flex; align-items: start; gap: 10px; width: 100%; padding: 11px 13px; border: 1px solid transparent; border-radius: 12px; background: transparent; color: var(--ink); text-align: left; }
@@ -214,6 +225,7 @@ kbd { display: inline-block; padding: 1px 4px; margin-right: 3px; border: 1px so
 .previous-turn-trigger[data-state='open'] svg { transform: rotate(180deg); }
 .previous-turn-trigger span { line-height: 1.5; overflow-wrap: anywhere; }
 .previous-turn-body { padding: 12px 12px 18px; }
+.previous-turn-question { margin: 0 0 16px; color: var(--secondary); white-space: pre-wrap; overflow-wrap: anywhere; }
 .previous-turn + .current-turn { margin-top: 24px; }
 .current-turn { scroll-margin-top: 15px; }
 .read-context { display: grid; gap: 8px; padding: 10px 0; overflow-wrap: anywhere; }

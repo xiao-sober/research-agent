@@ -1,4 +1,5 @@
-import { webUrl } from '../shared/contracts'
+import { QUERY_LIMIT, webUrl } from '../shared/contracts'
+import { asksForOtherSources, researchLinks } from '../shared/linked-research'
 
 export type TaskKind = 'search' | 'research' | 'read' | 'document-ask' | 'document-search'
 export type TaskMode = 'auto' | TaskKind
@@ -27,15 +28,18 @@ export function inferTask(raw: string, mode: TaskMode, hasDocuments: boolean, co
   const input = raw.trim()
   const link = singleLink(input)
   const find = documentFind.exec(input)
+  const long = [...input].length > QUERY_LIMIT
+  const { urls, text } = researchLinks(input)
   let kind: TaskKind
   if (mode !== 'auto') kind = mode
   else if (link) kind = 'read'
   else if (find) kind = 'document-search'
-  else if (webSearch.test(input)) kind = 'search'
+  else if (urls.some((url) => webUrl(url)) && asksForOtherSources(text)) kind = 'research'
+  else if (webSearch.test(input)) kind = long ? 'research' : 'search'
   else if (hasDocuments || localReference.test(input)) kind = 'document-ask'
-  else if (exactSearch.test(input)) kind = 'search'
+  else if (!long && exactSearch.test(input)) kind = 'search'
   else if (continuation) kind = continuation
-  else if (/https?:\/\//iu.test(input) || researchIntent.test(input) || /[？?]$/u.test(input)) kind = 'research'
+  else if (long || /https?:\/\//iu.test(input) || researchIntent.test(input) || /[？?]$/u.test(input)) kind = 'research'
   else kind = 'search'
 
   return { kind, input: kind === 'read' ? link ?? '' : kind === 'document-search' ? input.slice(find?.[0].length ?? 0) : raw }

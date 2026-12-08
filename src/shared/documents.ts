@@ -64,6 +64,7 @@ export const documentChannels = {
   list: 'documents:list',
   import: 'documents:import',
   importDropped: 'documents:import-dropped',
+  importProgress: 'documents:import-progress',
   page: 'documents:page',
   preview: 'documents:preview',
   search: 'documents:search',
@@ -74,11 +75,13 @@ export const documentChannels = {
 } as const
 
 type ImportResult = { imported: LocalDocument[]; duplicates: LocalDocument[]; failures: { name: string; message: string }[] }
+export type DocumentImportProgress = { completed: number; total: number }
 
 export interface DocumentApi {
   list(): Promise<Result<LocalDocument[]>>
   import(): Promise<Result<ImportResult>>
   importDropped(files: File[]): Promise<Result<ImportResult>>
+  onImportProgress(listener: (progress: DocumentImportProgress) => void): () => void
   page(documentId: string, page: number): Promise<Result<DocumentPage>>
   preview(documentId: string, page: number): Promise<Result<string>>
   search(term: string, scope?: DocumentScope): Promise<Result<DocumentHit[]>>

@@ -1,10 +1,10 @@
 import type { Issue, SearchResult } from './contracts'
 
-export const RESEARCH_LIMIT = 2000
+export const RESEARCH_LIMIT = 10_000
 
-export function researchError(value: string): string | undefined {
-  if (!value.trim()) return '请输入研究问题。'
-  if ([...value].length > RESEARCH_LIMIT) return '研究问题最多 2,000 个 Unicode 字符。'
+export function researchError(value: string, label = '研究问题'): string | undefined {
+  if (!value.trim()) return `请输入${label}。`
+  if ([...value].length > RESEARCH_LIMIT) return `${label}最多 10,000 个 Unicode 字符。`
 }
 
 export type ResearchStatus = 'running' | 'completed' | 'partial' | 'failed' | 'cancelled' | 'interrupted'

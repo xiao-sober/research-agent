@@ -7,6 +7,54 @@ import { DeepSeekFlash, type FlashResponse } from '../../src/providers/deepseek/
 import { DeepSeekWeb } from '../../src/providers/deepseek/web'
 import { finalRound, firstSource, firstText, fixturePages, gap, modelRounds, question, secondSource, secondText, supplement } from '../fixtures/research'
 import { flashEvents } from '../fixtures/flash-stream'
+import { archiveScope, closingQuestion, longQuestion, openingQuestion } from '../fixtures/long-question'
+
+test('long research keeps its original question for the first plan and answer and preserves later search constraints', async () => {
+  const store = new WorkspaceStore(':memory:')
+  const record = store.createResearch(longQuestion)
+  const searchQuery = `OMEGA-CHECK ${archiveScope}`
+  const received: { question: string; setup: Record<string, unknown> }[] = []
+  const queries: string[] = []
+  const rounds: FlashResponse[] = [{ choices: [{ finish_reason: 'tool_calls', message: { role: 'assistant', content: null,
+    reasoning_content: 'fixture planning handoff', tool_calls: [{ id: 'long-search', type: 'function', function: {
+      name: 'search_web', arguments: JSON.stringify({ query: searchQuery, gap: '核实末尾的交接代号' }),
+    } }],
+  } }] }, modelRounds[0], modelRounds[3]]
+  try {
+    await new ResearchRun(record, 'fixture', new AbortController().signal, {
+      search: async (query, _key, _signal, _count, options) => {
+        queries.push(query)
+        assert.equal(options?.originalQuestion, undefined)
+        return [firstSource]
+      },
+      read: async () => ({ title: firstSource.title, content: 'OMEGA-CHECK 交接代号为 RIVER-7428。' }),
+    }, {
+      plan: async (messages) => {
+        assert.equal(messages[3]?.role === 'assistant' ? messages[3].reasoning_content : undefined,
+          received.length ? 'fixture planning handoff' : undefined)
+        received.push({ question: messages[1].content ?? '', setup: JSON.parse((messages[2].content ?? '').split('\n')[1]) })
+        return rounds.shift()!
+      },
+      write: async (messages, _key, _signal, _mode, _publish, focusCount) => {
+        const payload = JSON.parse(messages[1].content ?? '{}')
+        assert.equal(payload.question, longQuestion)
+        assert.equal(focusCount, 2)
+        return { choices: [{ finish_reason: 'stop', message: { role: 'assistant', content: JSON.stringify({
+          findings: [{ text: '交接代号为 RIVER-7428。', citations: [{ id: payload.evidence[0].id }] }], unresolved: ['审批代号待核查'],
+        }) } }] }
+      },
+    }, {
+      checkpoint: (state) => store.saveResearch(state), snapshot: (url, title, content) => store.saveSnapshot(url, title, content, record.id),
+    }).run()
+    assert.deepEqual(queries, [searchQuery])
+    assert.equal(received[0].question, longQuestion)
+    assert.deepEqual(received[1].setup.focuses, [openingQuestion, closingQuestion])
+    assert.deepEqual(received[1].setup.searchOperators, archiveScope.split(' '))
+    assert.ok(received[1].question.length < 2500 && received[1].question.endsWith(closingQuestion))
+    assert.equal(store.research(record.id)?.query, longQuestion)
+    assert.equal(record.answer?.findings[0].citations.length, 1)
+  } finally { store.close() }
+})
 
 test('Flash reads, requests a gap search, reads again and writes a grounded answer with preserved protocol fields', async () => {
   const store = new WorkspaceStore(':memory:')
@@ -134,10 +182,79 @@ test('a tool-free planning response starts from a supplied Markdown link and sea
   } finally { store.close() }
 })
 
+test('a linked research run still searches alternatives after Flash reads the link and ends planning', async (context) => {
+  const provided = 'https://guides.example.org/database'
+  const additional = 'https://docs.example.net/sql'
+  const topic = '再找提供公开 SQL 教程的类似网站。'
+  const readProvided: FlashResponse = { choices: [{ finish_reason: 'tool_calls', message: {
+    role: 'assistant', content: null, tool_calls: [{ id: 'linked-read', type: 'function', function: {
+      name: 'read_web', arguments: JSON.stringify({ sourceId: 'S1', focus: 'SQL 教程' }),
+    } }],
+  } }] }
+  const alreadySearched: FlashResponse = { choices: [{ finish_reason: 'tool_calls', message: {
+    role: 'assistant', content: null, tool_calls: [{ id: 'alternative-search', type: 'function', function: {
+      name: 'search_web', arguments: JSON.stringify({ query: 'public SQL guides', gap: '查找其他 SQL 教程' }),
+    } }, { id: 'alternative-read', type: 'function', function: {
+      name: 'read_public_url', arguments: JSON.stringify({ url: additional, focus: 'SQL 教程' }),
+    } }],
+  } }] }
+  const siteLookup: FlashResponse = { choices: [{ finish_reason: 'tool_calls', message: {
+    role: 'assistant', content: null, tool_calls: [{ id: 'linked-site-search', type: 'function', function: {
+      name: 'search_web', arguments: JSON.stringify({ query: 'SQL site:guides.example.org', gap: '查找给定网站的指南' }),
+    } }],
+  } }] }
+  const searchOnly: FlashResponse = { choices: [{ ...alreadySearched.choices[0],
+    message: { ...alreadySearched.choices[0].message, tool_calls: alreadySearched.choices[0].message.tool_calls!.slice(0, 1) } }] }
+  const cases = [
+    { name: 'no search', rounds: [readProvided], queries: [topic] },
+    { name: 'search confined to the same site', rounds: [readProvided, siteLookup], queries: ['SQL site:guides.example.org', topic] },
+    { name: 'model searched and left the result unread', rounds: [readProvided, searchOnly], queries: ['public SQL guides'] },
+    { name: 'model already searched', rounds: [readProvided, alreadySearched], queries: ['public SQL guides'] },
+  ]
+  for (const fixture of cases) await context.test(fixture.name, async () => {
+    const store = new WorkspaceStore(':memory:')
+    const record = store.createResearch(`读取 ${provided}，${topic}`)
+    const calls: string[] = []
+    const queries: string[] = []
+    const rounds = [...fixture.rounds, modelRounds[3]]
+    try {
+      await new ResearchRun(record, 'fixture', new AbortController().signal, {
+        search: async (query) => {
+          queries.push(query)
+          return [{ ...firstSource, url: provided }, { ...secondSource, url: additional }]
+        },
+        read: async (url) => {
+          calls.push(url)
+          return { title: `SQL reference at ${url}`, content: `# SQL reference\n\nPublic SQL teaching materials are available at ${url}.` }
+        },
+      }, {
+        plan: async () => rounds.shift()!,
+        write: async (messages) => {
+          const { evidence } = JSON.parse(messages[1].content ?? '{}') as { evidence: { url: string; id: string }[] }
+          const citation = evidence.find(({ url }) => url === additional)
+          assert.ok(citation)
+          return { choices: [{ finish_reason: 'stop', message: { role: 'assistant', content: JSON.stringify({
+            findings: [{ text: '另一份公开 SQL 教程可供对照。', citations: [{ id: citation.id }] }], unresolved: [],
+          }) } }] }
+        },
+      }, {
+        checkpoint: (state) => store.saveResearch(state),
+        snapshot: (url, title, content) => store.saveSnapshot(url, title, content, record.id),
+      }).run()
+      assert.deepEqual(queries, fixture.queries)
+      assert.deepEqual(calls, [provided, additional])
+      assert.equal(record.status, 'completed')
+      const ref = record.sources.find(({ url }) => url === additional)?.passages
+        .find(({ id }) => id === record.answer?.findings[0].citations[0].id)
+      assert.equal(store.researchSnapshot(record.id, ref?.snapshotId ?? '')?.url, additional)
+    } finally { store.close() }
+  })
+})
+
 test('link recovery leaves explicit source restrictions and provider restrictions in effect', async () => {
   const store = new WorkspaceStore(':memory:')
   let reads = 0
-  const topic = '只使用这个链接，介绍它和类似读物的关系。 https://docs.example.net/guide'
+  const topic = '只使用这个链接，列出原文提到的类似网站。 https://docs.example.net/guide'
   try {
     for (const finish of ['stop', 'content_filter']) {
       const record = store.createResearch(topic)

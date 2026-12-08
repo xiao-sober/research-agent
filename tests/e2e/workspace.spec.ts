@@ -9,8 +9,143 @@ import { originalQuery, page as snapshot, results } from '../fixtures/web'
 import { finalRound, firstSource, firstText, fixturePages, gap, modelRounds, question, secondSource, secondText, supplement } from '../fixtures/research'
 import { imageCode, mdCode, names, pdfCode, scanCode, writeDocumentFixtures } from '../fixtures/documents'
 import { flashEvents } from '../fixtures/flash-stream'
+import { closingQuestion, longQuestion, openingQuestion } from '../fixtures/long-question'
 
 const fixtureKey = 'sk-fixture-only-never-sent-to-deepseek'
+
+test('answers a 10,000-character document question, then resumes its final topic after restart', async ({}, info) => {
+  const profile = await mkdtemp(join(tmpdir(), 'Research Agent long question '))
+  const files = ['审批说明.txt', '交接说明.txt', '格式错误.zip'].map((name) => join(profile, name))
+  await writeFile(files[0], 'ALPHA-CHECK 审批代号是 APR-1359。', 'utf8')
+  await writeFile(files[1], 'OMEGA-CHECK 交接代号是 RIVER-7428。', 'utf8')
+  await writeFile(files[2], '不支持的扩展名', 'utf8')
+  const followup = '最后问的那个编号再给我一次。'
+  let app: ElectronApplication | undefined
+
+  try {
+    for (const reopened of [false, true]) {
+      app = await launch(profile)
+      await app.evaluate(({ dialog, net }, fixture) => {
+        dialog.showOpenDialog = async () => ({ canceled: false, filePaths: fixture.files })
+        net.fetch = async (target, options) => {
+          if (!String(target).endsWith('/chat/completions')) return new Response(null, { status: 400 })
+          const body = JSON.parse(String(options?.body))
+          const payload = JSON.parse(body.messages[1].content)
+          const alpha = payload.evidence.find((item: { text: string }) => item.text.includes('APR-1359'))
+          const omega = payload.evidence.find((item: { text: string }) => item.text.includes('RIVER-7428'))
+          if (!omega || (fixture.reopened
+            ? payload.question !== fixture.followup || !payload.previous?.[0]?.question.endsWith(fixture.tail)
+            : !alpha || payload.question !== fixture.question || payload.focuses.length !== 2 || body.max_tokens <= 2600)) {
+            return new Response(null, { status: 400 })
+          }
+          const findings = [
+            ...(!fixture.reopened ? [{ text: '审批代号是 APR-1359。', citations: [{ id: alpha.id }] }] : []),
+            { text: fixture.reopened ? '末尾的代号是 RIVER-7428。' : '交接代号是 RIVER-7428。', citations: [{ id: omega.id }] },
+          ]
+          const frame = { choices: [{ index: 0, delta: { content: JSON.stringify({ findings, unresolved: [] }) }, finish_reason: 'stop' }] }
+          return new Response(`data: ${JSON.stringify(frame)}\n\ndata: [DONE]\n\n`, { headers: { 'content-type': 'text/event-stream' } })
+        }
+      }, { files, question: longQuestion, tail: closingQuestion, followup, reopened })
+      const window = await app.firstWindow()
+      const input = window.getByRole('textbox', { name: '搜索或提问' })
+      const final = window.getByRole('tabpanel', { name: '问答结果' })
+      if (!reopened) {
+        await window.getByRole('button', { name: '设置', exact: true }).click()
+        await window.getByLabel('API Key', { exact: true }).fill(fixtureKey)
+        await window.getByRole('button', { name: '保存 API Key' }).click()
+        await window.evaluate(() => {
+          const progress: { completed: number; total: number }[] = []
+          self.desktop.documents.onImportProgress((event) => progress.push(event))
+          Reflect.set(window, 'longInputImportProgress', progress)
+        })
+        await window.getByRole('button', { name: '添加文件', exact: true }).click()
+        await expect(window.getByRole('alert')).toContainText('格式错误.zip')
+        await expect(window.getByRole('list', { name: '本次使用的文件' }).getByRole('listitem')).toHaveCount(2)
+        expect(await window.evaluate(() => Reflect.get(window, 'longInputImportProgress'))).toEqual(
+          [0, 1, 2, 3].map((completed) => ({ completed, total: 3 })))
+        await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].setContentSize(690, 740))
+        await input.fill(longQuestion + '外')
+        await input.press('Enter')
+        await expect(window.getByRole('alert')).toContainText('文档问题最多 10,000')
+        await input.fill(longQuestion)
+        await expect(window.getByLabel('任务类型')).toHaveText('自动·问文档')
+        await expect(window.getByLabel('10000 个字符，上限 10000')).toHaveText('10,000/10,000')
+        await window.getByRole('button', { name: '展开输入区' }).click()
+        await expect(window.getByRole('button', { name: '收起输入区' })).toHaveAttribute('aria-expanded', 'true')
+        expect(await window.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+        await input.evaluate((element) => { element.scrollTop = 0 })
+        await window.screenshot({ path: info.outputPath('long-composer.png') })
+        await input.press('Enter')
+        await expect(final.getByText(/审批代号是 APR-1359/)).toBeVisible()
+        await expect(final.getByText(/交接代号是 RIVER-7428/)).toBeVisible()
+      } else {
+        await window.getByRole('button', { name: new RegExp(`^查看文档问答 ${openingQuestion}`) }).click()
+        const reveal = window.getByRole('button', { name: '展开完整问题' })
+        await expect(reveal).toHaveAttribute('aria-expanded', 'false')
+        await reveal.click()
+        await expect(window.locator('.prompt-bubble').getByText(longQuestion, { exact: true })).toBeVisible()
+        await window.getByRole('button', { name: '收起问题' }).click()
+        await input.fill(followup)
+        await input.press('Enter')
+        await expect(final.getByText(/末尾的代号是 RIVER-7428/)).toBeVisible()
+      }
+      await final.getByRole('button', { name: /打开文档引用.*交接说明/ }).click()
+      await expect(window.locator('.doc-line.marked')).toContainText('RIVER-7428')
+      await app.close()
+      app = undefined
+    }
+  } finally {
+    await app?.close()
+    await rm(profile, { recursive: true, force: true, maxRetries: 3 })
+  }
+})
+
+test('a search request with a reference link keeps researching after the planner stops', async () => {
+  const profile = await mkdtemp(join(tmpdir(), 'Research Agent linked search '))
+  let app: ElectronApplication | undefined
+  const prompt = `搜索和 ${firstSource.url} 类似的公开数据库文档。`
+  try {
+    app = await launch(profile)
+    await app.evaluate(({ net }, fixture) => {
+      let round = 0
+      net.fetch = async (target, options) => {
+        const url = String(target)
+        const body = JSON.parse(String(options?.body))
+        if (url.endsWith('/fetch')) return Response.json(fixture.pages[body.url])
+        if (url.endsWith('/search')) return Response.json({ results: [fixture.secondary] })
+        if (body.tools) {
+          if (round++ === 0) return Response.json({ choices: [{ finish_reason: 'tool_calls', message: { role: 'assistant', content: null,
+            tool_calls: [{ id: 'read-provided', type: 'function', function: { name: 'read_web', arguments: '{"sourceId":"S1","focus":"SQLite"}' } }] } }] })
+          return Response.json({ choices: [{ finish_reason: 'stop', message: { role: 'assistant', content: null } }] })
+        }
+        const { evidence } = JSON.parse(body.messages[1].content)
+        const citation = evidence.find((item: { text: string }) => item.text === fixture.quoted)
+        if (!citation) return new Response(null, { status: 400 })
+        const answer = JSON.stringify({ findings: [{ text: '找到了可以对照的 PostgreSQL 官方文档。', citations: [{ id: citation.id }] }], unresolved: [] })
+        const frame = { choices: [{ index: 0, delta: { content: answer }, finish_reason: 'stop' }] }
+        return new Response(`data: ${JSON.stringify(frame)}\n\ndata: [DONE]\n\n`, { headers: { 'content-type': 'text/event-stream' } })
+      }
+    }, { pages: fixturePages, secondary: secondSource, quoted: secondText })
+    const window = await app.firstWindow()
+    await window.getByRole('button', { name: '设置', exact: true }).click()
+    await window.getByLabel('API Key', { exact: true }).fill(fixtureKey)
+    await window.getByRole('button', { name: '保存 API Key' }).click()
+    const input = window.getByRole('textbox', { name: '搜索或提问' })
+    await input.fill(prompt)
+    await expect(window.getByLabel('任务类型')).toHaveText('自动·研究')
+    await input.press('Enter')
+    await expect(window.getByText('找到了可以对照的 PostgreSQL 官方文档。', { exact: false })).toBeVisible()
+    await window.getByRole('button', { name: /^研究过程/ }).click()
+    await expect(window.getByText('按原问题寻找其他来源', { exact: true })).toBeVisible()
+    await expect(window.getByText('搜索 1', { exact: true })).toBeVisible()
+    await expect(window.getByText('正文 2', { exact: true })).toBeVisible()
+    await window.getByRole('button', { name: /打开引用 1 PostgreSQL/ }).click()
+    await expect(window.locator('[data-citation-passage]')).toHaveText(secondText)
+  } finally {
+    await app?.close()
+    await rm(profile, { recursive: true, force: true, maxRetries: 3 })
+  }
+})
 
 test('drops a real Windows file into the composer and indexes it locally', async ({}, info) => {
   const profile = await mkdtemp(join(tmpdir(), 'Research Agent drag and drop '))

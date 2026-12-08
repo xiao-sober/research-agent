@@ -4,7 +4,8 @@ import {
 import { lazy, Suspense, useEffect, useRef, useState, type FormEvent } from 'react'
 import { queryError, webUrl, type AnswerPreview, type ConversationTurn, type HistoryEntry, type Issue, type Operation, type SearchRecord, type Snapshot, type ThemeMode } from '../shared/contracts'
 import { researchError, type ResearchRecord } from '../shared/research'
-import type { DocumentAnswer, LocalDocument } from '../shared/documents'
+import type { DocumentAnswer, DocumentImportProgress, LocalDocument } from '../shared/documents'
+import { edgeExcerpt } from '../shared/long-question'
 import { HistorySidebar } from './HistorySidebar'
 import { HistorySearch } from './HistorySearch'
 import { AnswerProgress } from './AnswerProgress'
@@ -55,6 +56,7 @@ export function App() {
   const [attachments, setAttachments] = useState<LocalDocument[]>([])
   const [allDocuments, setAllDocuments] = useState(false)
   const [localPending, setLocalPending] = useState<'import' | 'read' | 'search'>()
+  const [importProgress, setImportProgress] = useState<DocumentImportProgress>()
   const [research, setResearch] = useState<ResearchRecord>()
   const [documentTurn, setDocumentTurn] = useState<DocumentAnswer>()
   const [previousTurns, setPreviousTurns] = useState<ConversationTurn[]>([])
@@ -128,6 +130,9 @@ export function App() {
   useEffect(() => {
     const unsubscribe = window.desktop.onAppearanceChanged(applyAppearance)
     const cancelPreviewSubscription = window.desktop.onAnswerPreview(setStreamedAnswer)
+    const cancelImportSubscription = window.desktop.documents.onImportProgress((progress) => {
+      setImportProgress(progress.completed < progress.total ? progress : undefined)
+    })
     void request(() => window.desktop.initialize()).then((response) => {
       if (response.ok) {
         setHistory(response.data.history)
@@ -138,7 +143,7 @@ export function App() {
       } else setIssue(response.issue)
       setLoading(false)
     })
-    return () => { unsubscribe(); cancelPreviewSubscription() }
+    return () => { unsubscribe(); cancelPreviewSubscription(); cancelImportSubscription() }
   }, [])
 
   useEffect(() => {
@@ -376,7 +381,7 @@ export function App() {
 
   async function runDocumentTask(kind: 'document-ask' | 'document-search', text: string) {
     const asking = kind === 'document-ask'
-    const error = asking ? researchError(text) : !text.trim() || [...text].length > 200 ? '请输入 1 至 200 个字符的检索词。' : undefined
+    const error = asking ? researchError(text, '文档问题') : !text.trim() || [...text].length > 200 ? '请输入 1 至 200 个字符的检索词。' : undefined
     if (error) {
       setIssue({ code: 'input', message: error })
       return
@@ -588,8 +593,9 @@ export function App() {
               {hasEarlierTurns && <button type="button" className="text-button earlier-turns" disabled={busy}
                 onClick={() => void loadEarlierTurns()}>{loadingTurns ? '正在加载…' : '查看更早的问答'}</button>}
               {previousTurns.map((turn) => <Collapsible className="previous-turn" key={turn.id}>
-                <CollapsibleTrigger className="previous-turn-trigger"><ChevronDown size={16} /><span>{turn.query}</span></CollapsibleTrigger>
+                <CollapsibleTrigger className="previous-turn-trigger"><ChevronDown size={16} /><span>{edgeExcerpt(turn.query, 240)}</span></CollapsibleTrigger>
                 <CollapsibleContent className="previous-turn-body">
+                  {turn.query.length > 240 && <p className="previous-turn-question">{turn.query}</p>}
                   {turn.kind === 'research' ? <ResearchPanel record={turn} onCancel={() => void cancel('research')}
                     onCitation={(id) => void openCitation(turn.id, id)} />
                     : <DocumentAnswerContent answer={turn} disabled={busy} onCitation={(id) => void openEarlierDocumentCitation(turn.id, id)} />}
@@ -599,7 +605,13 @@ export function App() {
               {prompt && <div className="prompt-turn">
                 <button type="button" className="icon-button edit-prompt" aria-label="编辑原始输入" title="编辑原始输入" disabled={busy}
                   onClick={() => { setDraft(prompt.text); setTaskMode(prompt.mode); input.current?.focus() }}><Pencil size={16} /></button>
-                <p>{prompt.text}</p>
+                {prompt.text.length > 400 ? <Collapsible key={prompt.text} className="prompt-bubble">
+                  <p className="prompt-summary">{edgeExcerpt(prompt.text, 240)}</p>
+                  <CollapsibleContent><p>{prompt.text}</p></CollapsibleContent>
+                  <CollapsibleTrigger className="text-button prompt-expand"><ChevronDown size={14} />
+                    <span className="prompt-expand-label">展开完整问题</span><span className="prompt-collapse-label">收起问题</span>
+                  </CollapsibleTrigger>
+                </Collapsible> : <p>{prompt.text}</p>}
               </div>}
               {operation === 'search' && <div role="status" className="feedback"><LoaderCircle className="spinner" size={16} /> 正在搜索…
                 <button type="button" className="text-button" onClick={() => void cancel('search')}>停止搜索</button>
@@ -662,6 +674,10 @@ export function App() {
                 {!populated && <div className="welcome">
                   <img className="hero-mark" src={brandMark} alt="" />
                   <h1>想查些什么？</h1>
+                </div>}
+                {importProgress && <div className="import-progress" role="status">
+                  <span>正在导入 {importProgress.completed}/{importProgress.total} 个文件</span>
+                  <progress aria-label="文件导入进度" max={importProgress.total} value={importProgress.completed} />
                 </div>}
                 {issue && <div role="alert" className="feedback error"><CircleAlert size={17} /><span>{issueLabel(issue)}</span>
                   {(issue.code === 'authentication' || issue.code === 'setup') && <button type="button" className="text-button" onClick={() => setSettings(true)}>打开设置</button>}
